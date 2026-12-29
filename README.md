@@ -5,7 +5,7 @@ Records, decisions, extracted data and analysis code for
 > Rekhert, M. (2026). *Lifetime prevalence of psychotic illness in Prader-Willi syndrome by genetic subtype: a systematic review and meta-analysis* [Manuscript submitted for publication].
 
 - Protocol (OSF Registries, registered 22 December 2026 before the final search): https://doi.org/10.17605/OSF.IO/F3CU6
-- Archived release (Zenodo): forthcoming
+- Archived release (Zenodo): https://doi.org/10.5281/zenodo.25749952
 - Author: Martin Rekhert, Higher School of Psychology, Turan University, Almaty, Kazakhstan (ORCID [0009-0001-2402-2031](https://orcid.org/0009-0001-2402-2031))
 
 ## The review in brief
