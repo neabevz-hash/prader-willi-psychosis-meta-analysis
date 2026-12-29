@@ -1,0 +1,19 @@
+"model","subtype","age","est","lo","hi"
+"post hoc, with interaction of subtype and method (interview or clinical diagnosis)","deletion",15,1.8,0.7,4.5
+"post hoc, with interaction of subtype and method (interview or clinical diagnosis)","mUPD",15,12.2,5.7,24
+"post hoc, with interaction of subtype and method (interview or clinical diagnosis)","deletion",25,5.4,3.2,9
+"post hoc, with interaction of subtype and method (interview or clinical diagnosis)","mUPD",25,29.7,21,40.2
+"post hoc, with interaction of subtype and method (interview or clinical diagnosis)","deletion",35,14.8,9.8,21.6
+"post hoc, with interaction of subtype and method (interview or clinical diagnosis)","mUPD",35,56.3,44.6,67.3
+"pre-specified (interview or clinical diagnosis)","deletion",15,2.3,0.8,6.1
+"pre-specified (interview or clinical diagnosis)","mUPD",15,9.4,4,20.4
+"pre-specified (interview or clinical diagnosis)","deletion",25,6.8,3.8,11.8
+"pre-specified (interview or clinical diagnosis)","mUPD",25,24.3,15.9,35.3
+"pre-specified (interview or clinical diagnosis)","deletion",35,18.4,12,27.3
+"pre-specified (interview or clinical diagnosis)","mUPD",35,49.9,36.7,63.2
+"without method","deletion",15,3.3,1.8,5.9
+"without method","mUPD",15,12.6,7.7,19.9
+"without method","deletion",25,8.1,5.4,11.9
+"without method","mUPD",25,27.2,19.9,36
+"without method","deletion",35,18.6,12.3,27.2
+"without method","mUPD",35,49.2,36.5,62.1

@@ -1,0 +1,453 @@
+[
+ {
+  "job_id": "R0003",
+  "study_id": "ST001",
+  "main": "R0003",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [
+   "Australian samples that may share people: R0003, R1991"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R0009",
+  "study_id": "ST002",
+  "main": "R0009",
+  "attached": [],
+  "samples": "people with PWS of the RDCRN natural history study with deletion or mUPD",
+  "links": [
+   "US samples that may share people: R4031 (NIH RDCRN natural history study, baseline), R0009 (the same study, larger analysis), R9959 (Vanderbilt)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R0415",
+  "study_id": "ST003",
+  "main": "R0415",
+  "attached": [],
+  "samples": "the hospital dataset (n = 30); the online subsample is part of it and is not a separate sample",
+  "links": [
+   "UK samples that may share people: R10186 (population cohort, 1998-2000), R4458 (SPECT study), R0415 (Cambridge, 2018-2023)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R1178",
+  "study_id": "ST004",
+  "main": "R1178",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [],
+  "pages": {}
+ },
+ {
+  "job_id": "R1211",
+  "study_id": "ST005",
+  "main": "R1211",
+  "attached": [],
+  "samples": "all people with PWS rated with the PWS Profile (pilot and registry together)",
+  "links": [
+   "Samples from the Global PWS Registry (FPWR) that may share people: R3040, R1211"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R1228",
+  "study_id": "ST006",
+  "main": "R1228",
+  "attached": [],
+  "samples": "the Irish national carer survey of chapter 3",
+  "links": [
+   "The survey was published as Feighan et al. 2020 (R3351, article not available; reprinted in the thesis)."
+  ],
+  "pages": {
+   "R1228": [
+    [
+     52,
+     80
+    ]
+   ]
+  }
+ },
+ {
+  "job_id": "R1253",
+  "study_id": "ST007",
+  "main": "R1253",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [
+   "Spanish samples that may share people: R1253 (national), R2749 and R4055 (Parc Tauli, Sabadell)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R1569",
+  "study_id": "ST008",
+  "main": "R1569",
+  "attached": [],
+  "samples": "the people with PWS described by carers in the online survey",
+  "links": [],
+  "pages": {}
+ },
+ {
+  "job_id": "R1991",
+  "study_id": "ST009",
+  "main": "R1991",
+  "attached": [
+   "R1466"
+  ],
+  "samples": "the 30 people with PWS of the Australian oxytocin and vasopressin study",
+  "links": [
+   "Australian samples that may share people: R0003, R1991",
+   "Both reports describe the same 30 people, but the numbers by genetic subtype differ between them (deletion 15 and mUPD 11, or the reverse): give the values of the main report and describe the contradiction in consistency_notes."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R2013",
+  "study_id": "ST010",
+  "main": "R2013",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [],
+  "pages": {}
+ },
+ {
+  "job_id": "R2475",
+  "study_id": "ST011",
+  "main": "R2475",
+  "attached": [],
+  "samples": "people with PWS who completed the PQ-B",
+  "links": [
+   "R3180 is the preprint of this article."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R2526",
+  "study_id": "ST012",
+  "main": "R2526",
+  "attached": [],
+  "samples": "adults with PWS of the Rotterdam centre (the literature review in the same article is not a sample)",
+  "links": [
+   "Dutch samples that may share people: R7822 (adults, 2006-2008), R2526 (adults, Rotterdam, 2015-2021), R5933 (children)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R2749",
+  "study_id": "ST013",
+  "main": "R2749",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [
+   "Spanish samples that may share people: R1253 (national), R2749 and R4055 (Parc Tauli, Sabadell)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R2928",
+  "study_id": "ST014",
+  "main": "R2928",
+  "attached": [
+   "R3446"
+  ],
+  "samples": "the 20 children with PWS from Wroclaw",
+  "links": [
+   "Both reports describe the same children; R3446 gives the genetic subtypes and a statement on psychotic symptoms at recruitment."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R3040",
+  "study_id": "ST015",
+  "main": "R3040",
+  "attached": [],
+  "samples": "people with PWS of the registry survey who answered the psychosis questions",
+  "links": [
+   "Samples from the Global PWS Registry (FPWR) that may share people: R3040, R1211"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R4031",
+  "study_id": "ST016",
+  "main": "R4031",
+  "attached": [
+   "R3497"
+  ],
+  "samples": "the baseline sample of the RDCRN natural history study (n = 172)",
+  "links": [
+   "US samples that may share people: R4031 (NIH RDCRN natural history study, baseline), R0009 (the same study, larger analysis), R9959 (Vanderbilt)",
+   "The article R3497 leaves out people with imprinting defects; the thesis gives the whole sample."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R4055",
+  "study_id": "ST017",
+  "main": "R4055",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [
+   "Spanish samples that may share people: R1253 (national), R2749 and R4055 (Parc Tauli, Sabadell)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R4458",
+  "study_id": "ST018",
+  "main": "R4458",
+  "attached": [],
+  "samples": "adults with PWS who were scanned",
+  "links": [
+   "UK samples that may share people: R10186 (population cohort, 1998-2000), R4458 (SPECT study), R0415 (Cambridge, 2018-2023)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R4487",
+  "study_id": "ST019",
+  "main": "R4487",
+  "attached": [],
+  "samples": "the people with PWS in residential care whose diagnoses are reported",
+  "links": [],
+  "pages": {}
+ },
+ {
+  "job_id": "R5933",
+  "study_id": "ST020",
+  "main": "R5933",
+  "attached": [],
+  "samples": "the 61 children of chapter 2 (psychiatric disorders)",
+  "links": [
+   "Dutch samples that may share people: R7822 (adults, 2006-2008), R2526 (adults, Rotterdam, 2015-2021), R5933 (children)",
+   "Chapter 2 is the accepted version of Lo et al. 2015 (R5934)."
+  ],
+  "pages": {
+   "R5933": [
+    [
+     33,
+     52
+    ]
+   ]
+  }
+ },
+ {
+  "job_id": "R7822",
+  "study_id": "ST021",
+  "main": "R7822",
+  "attached": [],
+  "samples": "the adults of chapter 5 (psychiatric illness)",
+  "links": [
+   "Dutch samples that may share people: R7822 (adults, 2006-2008), R2526 (adults, Rotterdam, 2015-2021), R5933 (children)",
+   "Chapter 5 is Sinnema et al. 2011 (R7823); pages 20-32 describe the study population."
+  ],
+  "pages": {
+   "R7822": [
+    [
+     20,
+     32
+    ],
+    [
+     107,
+     120
+    ]
+   ]
+  }
+ },
+ {
+  "job_id": "R9959",
+  "study_id": "ST022",
+  "main": "R9959",
+  "attached": [],
+  "samples": "adolescents and adults with typical deletion or UPD rated with the Reiss Screen",
+  "links": [
+   "US samples that may share people: R4031 (NIH RDCRN natural history study, baseline), R0009 (the same study, larger analysis), R9959 (Vanderbilt)",
+   "The shading of Table I is lost in the text. A reviewer read the PDF: scores of 5 or more on the Psychosis scale are at or above the clinical cut-off, that is 5.0% of 40 with deletion (2) and 4.3% of 23 with UPD (1). Use these for one L1 estimate per subtype and their sum (derived = yes)."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R10109",
+  "study_id": "ST023",
+  "main": "R10109",
+  "attached": [],
+  "samples": "the people with PWS (not Angelman syndrome, not PWS-like) in the Western Australian register",
+  "links": [],
+  "pages": {}
+ },
+ {
+  "job_id": "R10186",
+  "study_id": "ST024",
+  "main": "R10186",
+  "attached": [
+   "R10790"
+  ],
+  "samples": "the UK population-based cohort of chapter 6B: adults, and the children as a separate age group",
+  "links": [
+   "UK samples that may share people: R10186 (population cohort, 1998-2000), R4458 (SPECT study), R0415 (Cambridge, 2018-2023)",
+   "Chapter 6B is the Lancet letter R10790; chapter 2 (pages 37-52) describes how the cohort was found. The thesis text was read by OCR."
+  ],
+  "pages": {
+   "R10186": [
+    [
+     37,
+     52
+    ],
+    [
+     145,
+     150
+    ]
+   ]
+  }
+ },
+ {
+  "job_id": "R10724",
+  "study_id": "ST025",
+  "main": "R10724",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [
+   "R9530 and R10823 describe the same Leuven centre; not available."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R2550",
+  "study_id": "ST026",
+  "main": "R2550",
+  "attached": [],
+  "samples": "people with PWS of the Global PWS Registry with answers on psychosis",
+  "links": [
+   "Samples from the Global PWS Registry (FPWR) that may share people: R2550, R3040, R1211"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R3539",
+  "study_id": "ST027",
+  "main": "R3539",
+  "attached": [],
+  "samples": "the hospitalised people with PWS (n = 480; people, not admissions)",
+  "links": [],
+  "pages": {}
+ },
+ {
+  "job_id": "R4634",
+  "study_id": "ST028",
+  "main": "R4634",
+  "attached": [],
+  "samples": "the 150 adults with PWS of the Hendaye centre",
+  "links": [],
+  "pages": {}
+ },
+ {
+  "job_id": "R7869",
+  "study_id": "ST029",
+  "main": "R7869",
+  "attached": [],
+  "samples": "the people with PWS whose psychiatric status is given (Table 4)",
+  "links": [
+   "UK samples that may share people: R9363 (Cambridge and Birmingham, psychiatric follow-up), R7869 (Cambridge, emotion recognition), R10186 (population cohort, 1998-2000), R4458, R0415, R11675 (PWSA UK carers, 1998), R11652 (Northamptonshire, 1998)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R9141",
+  "study_id": "ST030",
+  "main": "R9141",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [
+   "Dutch samples that may share people: R9356 (Maastricht, adults, pilot questionnaire), R7822 (Maastricht, adults, 2006-2008), R9141 (carer survey), R2526 (adults, Rotterdam), R5933 (children)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R9356",
+  "study_id": "ST031",
+  "main": "R9356",
+  "attached": [],
+  "samples": "the 74 adults with PWS of the questionnaire study",
+  "links": [
+   "Dutch samples that may share people: R9356 (Maastricht, adults, pilot questionnaire), R7822 (Maastricht, adults, 2006-2008), R9141 (carer survey), R2526 (adults, Rotterdam), R5933 (children)"
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R9363",
+  "study_id": "ST032",
+  "main": "R9363",
+  "attached": [],
+  "samples": "all 119 people with PWS who entered the study, by genetic subtype",
+  "links": [
+   "UK samples that may share people: R9363 (Cambridge and Birmingham, psychiatric follow-up), R7869 (Cambridge, emotion recognition), R10186 (population cohort, 1998-2000), R4458, R0415, R11675 (PWSA UK carers, 1998), R11652 (Northamptonshire, 1998)",
+   "Table 1 gives diagnoses only for the people with psychiatric illness (24 with deletion, 22 with mUPD). The denominators for prevalence are all people screened: derive them from the text."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R10401",
+  "study_id": "ST033",
+  "main": "R10401",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [],
+  "pages": {}
+ },
+ {
+  "job_id": "R10823",
+  "study_id": "ST034",
+  "main": "R10823",
+  "attached": [],
+  "samples": "the 53 people with PWS followed in Leuven",
+  "links": [
+   "Belgian samples of the same Leuven centre: R10823, R10724 (Vogels et al. 2003)."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R11652",
+  "study_id": "ST035",
+  "main": "R11652",
+  "attached": [],
+  "samples": "the 23 adults with PWS in Northamptonshire",
+  "links": [
+   "UK samples that may share people: R9363 (Cambridge and Birmingham, psychiatric follow-up), R7869 (Cambridge, emotion recognition), R10186 (population cohort, 1998-2000), R4458, R0415, R11675 (PWSA UK carers, 1998), R11652 (Northamptonshire, 1998)",
+   "The text was read by OCR."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R11675",
+  "study_id": "ST036",
+  "main": "R11675",
+  "attached": [],
+  "samples": "the whole sample of people with PWS that was assessed for psychosis",
+  "links": [
+   "UK samples that may share people: R9363 (Cambridge and Birmingham, psychiatric follow-up), R7869 (Cambridge, emotion recognition), R10186 (population cohort, 1998-2000), R4458, R0415, R11675 (PWSA UK carers, 1998), R11652 (Northamptonshire, 1998)",
+   "The text was read by OCR."
+  ],
+  "pages": {}
+ },
+ {
+  "job_id": "R12091",
+  "study_id": "ST037",
+  "main": "R12091",
+  "attached": [],
+  "samples": "the US sample (n = 40) of the abstract by B. Y. Whitman ('Behavior problems and the contribution of extended family health histories ...: a cross-cultural study')",
+  "links": [
+   "The file is a collection of conference abstracts; only the abstract by B. Y. Whitman is the report. The Australasian sample has no statement on psychosis."
+  ],
+  "pages": {
+   "R12091": [
+    [
+     5,
+     6
+    ]
+   ]
+  }
+ }
+]

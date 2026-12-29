@@ -1,0 +1,151 @@
+{
+ "run_at_utc": "2026-12-25T04:59:55+00:00",
+ "included_reports": 28,
+ "seeds_in_openalex": 27,
+ "per_report": {
+  "R0003": {
+   "openalex": "W7220867354",
+   "references": 29,
+   "citing": 0
+  },
+  "R0009": {
+   "openalex": "W4416655465",
+   "references": 34,
+   "citing": 1
+  },
+  "R0415": {
+   "openalex": "W7167360144",
+   "references": 40,
+   "citing": 0
+  },
+  "R1178": {
+   "openalex": "W4399861155",
+   "references": 40,
+   "citing": 7
+  },
+  "R1211": {
+   "openalex": "W4392111289",
+   "references": 60,
+   "citing": 17
+  },
+  "R1228": {
+   "openalex": "not found"
+  },
+  "R1253": {
+   "openalex": "W4391089328",
+   "references": 82,
+   "citing": 7
+  },
+  "R1466": {
+   "openalex": "W4402174719",
+   "references": 110,
+   "citing": 5
+  },
+  "R1569": {
+   "openalex": "W4399589857",
+   "references": 15,
+   "citing": 3
+  },
+  "R1991": {
+   "openalex": "W4378713806",
+   "references": 85,
+   "citing": 8
+  },
+  "R2013": {
+   "openalex": "W4321004262",
+   "references": 33,
+   "citing": 16
+  },
+  "R2475": {
+   "openalex": "W4224056435",
+   "references": 83,
+   "citing": 11
+  },
+  "R2526": {
+   "openalex": "W4285089670",
+   "references": 67,
+   "citing": 24
+  },
+  "R2749": {
+   "openalex": "W3160050952",
+   "references": 57,
+   "citing": 14
+  },
+  "R2928": {
+   "openalex": "W3032052600",
+   "references": 58,
+   "citing": 17
+  },
+  "R3040": {
+   "openalex": "W3175976563",
+   "references": 28,
+   "citing": 12
+  },
+  "R3497": {
+   "openalex": "W3093746192",
+   "references": 31,
+   "citing": 14
+  },
+  "R4031": {
+   "openalex": "W2968363682",
+   "references": 61,
+   "citing": 1
+  },
+  "R4055": {
+   "openalex": "W2963502104",
+   "references": 24,
+   "citing": 20
+  },
+  "R4458": {
+   "openalex": "W2765934335",
+   "references": 16,
+   "citing": 8
+  },
+  "R4487": {
+   "openalex": "W2761435287",
+   "references": 40,
+   "citing": 43
+  },
+  "R5933": {
+   "openalex": "W576015632",
+   "references": 159,
+   "citing": 0
+  },
+  "R7822": {
+   "openalex": "W1577816819",
+   "references": 340,
+   "citing": 1
+  },
+  "R9959": {
+   "openalex": "W2066563455",
+   "references": 23,
+   "citing": 122
+  },
+  "R10109": {
+   "openalex": "W103147306",
+   "references": 265,
+   "citing": 0
+  },
+  "R10186": {
+   "openalex": "W2143633695",
+   "references": 0,
+   "citing": 6
+  },
+  "R10724": {
+   "openalex": "W2007965958",
+   "references": 2,
+   "citing": 123
+  },
+  "R10790": {
+   "openalex": "W2097330821",
+   "references": 5,
+   "citing": 322
+  }
+ },
+ "unique_records_found": 1766,
+ "already_in_search": 992,
+ "new": 774,
+ "new_with_pws_term": 1,
+ "new_without_abstract_psychiatric_title": 9,
+ "to_screen": 10
+}

@@ -1,0 +1,157 @@
+{
+  "seed_studies": 15,
+  "found_by_search": 15,
+  "in_screening_list": 15,
+  "studies": [
+    {
+      "study": "Dykens et al. 1999",
+      "key": "9972835",
+      "cited_by": "Yang 2013",
+      "found": true,
+      "rec_id": "R11494",
+      "title": "Maladaptive behavior differences in Prader-Willi syndrome due to paternal deletion versus maternal uniparental disomy.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Holland et al. 2003",
+      "key": "12537045",
+      "cited_by": "Yang 2013",
+      "found": true,
+      "rec_id": "R10587",
+      "title": "Behavioural phenotypes associated with specific genetic disorders: evidence from a population-based study of people with Prader-Willi syndrome.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Butler et al. 2004",
+      "key": "14993551",
+      "cited_by": "Yang 2013",
+      "found": true,
+      "rec_id": "R10202",
+      "title": "Behavioral differences among subjects with Prader-Willi syndrome and type I or type II deletion and maternal disomy.",
+      "concept_b": "wide list, PWS in title",
+      "to_screen": true
+    },
+    {
+      "study": "Veltman et al. 2004",
+      "key": "Prader-Willi syndrome: a study comparing deletion and uniparental disomy",
+      "cited_by": "Yang 2013",
+      "found": true,
+      "rec_id": "R10420",
+      "title": "Prader-Willi syndrome--a study comparing deletion and uniparental disomy cases with reference to autism spectrum disorders.",
+      "concept_b": "wide list, PWS in title",
+      "to_screen": true
+    },
+    {
+      "study": "Hartley et al. 2005",
+      "key": "Maladaptive behaviors and risk factors among the genetic subtypes",
+      "cited_by": "Yang 2013",
+      "found": true,
+      "rec_id": "R9959",
+      "title": "Maladaptive behaviors and risk factors among the genetic subtypes of Prader-Willi syndrome.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Milner et al. 2005",
+      "key": "16178933",
+      "cited_by": "Yang 2013",
+      "found": true,
+      "rec_id": "R10018",
+      "title": "Prader-Willi syndrome: intellectual abilities and behavioural features by genetic subtype.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Descheemaeker et al. 2006",
+      "key": "16646032",
+      "cited_by": "Yang 2013",
+      "found": true,
+      "rec_id": "R9530",
+      "title": "Pervasive developmental disorders in Prader-Willi syndrome: the Leuven experience in 59 subjects and controls.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Dykens & Roof 2008",
+      "key": "18665884",
+      "cited_by": "Yang 2013",
+      "found": true,
+      "rec_id": "R8767",
+      "title": "Behavior in Prader-Willi syndrome: relationship to genetic subtypes and age.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Maas et al. 2010",
+      "key": "Sleep disturbances and behavioural problems in adults with Prader-Willi",
+      "cited_by": "Yang 2013",
+      "found": true,
+      "rec_id": "R8128",
+      "title": "Sleep disturbances and behavioural problems in adults with Prader-Willi syndrome.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Krishnadas et al. 2018",
+      "key": "29433608",
+      "cited_by": "Aman 2024",
+      "found": true,
+      "rec_id": "R4458",
+      "title": "Brain-stem serotonin transporter availability in maternal uniparental disomy and deletion Prader-Willi syndrome.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Pemmasani et al. 2021",
+      "key": "33179418",
+      "cited_by": "Aman 2024",
+      "found": true,
+      "rec_id": "R3539",
+      "title": "Age‐stratified prevalence of relevant comorbidities and etiologies for hospitalizations in Prader–Willi syndrome patients",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Krefft et al. 2021",
+      "key": "32495042",
+      "cited_by": "Aman 2024",
+      "found": true,
+      "rec_id": "R2928",
+      "title": "A pro-inflammatory phenotype is associated with behavioural traits in children with Prader-Willi syndrome.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Heseding et al. 2022",
+      "key": "35688807",
+      "cited_by": "Aman 2024",
+      "found": true,
+      "rec_id": "R2332",
+      "title": "Distinct promoter regions of the oxytocin receptor gene are hypomethylated in Prader-Willi syndrome and in Prader-Willi syndrome associated psychosis.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Rice et al. 2023",
+      "key": "10.3389/fendo.2023.1183525",
+      "cited_by": "Aman 2024",
+      "found": true,
+      "rec_id": "R1991",
+      "title": "The relationship between endogenous oxytocin and vasopressin levels and the Prader-Willi syndrome behaviour phenotype.",
+      "concept_b": "abstract",
+      "to_screen": true
+    },
+    {
+      "study": "Louveau et al. 2023",
+      "key": "Prader-Willi syndrome: Symptoms and topiramate response in light of genetics",
+      "cited_by": "Aman 2024",
+      "found": true,
+      "rec_id": "R1890",
+      "title": "Prader-Willi syndrome: Symptoms and topiramate response in light of genetics.",
+      "concept_b": "abstract",
+      "to_screen": true
+    }
+  ]
+}

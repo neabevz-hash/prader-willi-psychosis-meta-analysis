@@ -1,0 +1,8 @@
+{
+  "file": "2026-12-25-citations_deepseek.jsonl",
+  "sha256": "06b35f77a3cd5cd5531ad4b882366629af5df634a9e8d2d793be50a823c8b5ff",
+  "records": 10,
+  "written_at_utc": "2026-12-25T05:00:16+00:00",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "system_prompt_sha": "324fec556b3f03e9"
+}

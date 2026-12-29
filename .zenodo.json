@@ -1,0 +1,18 @@
+{
+  "title": "Psychotic illness in Prader-Willi syndrome by genetic subtype: data and code",
+  "upload_type": "dataset",
+  "description": "<p>Records, decisions, extracted data and analysis code for a registered systematic review and meta-analysis of the lifetime prevalence of psychotic illness in Prader-Willi syndrome by genetic subtype (searches of December 2026; 40 reports, 37 samples). The repository includes the protocol and the log of deviations, search logs and records without abstracts, the screening labels of two language models with the reviewer's blind validation, full-text proposals and decisions, extraction drafts with the reviewer's verification, the analysis tables, R and Python scripts, results, figures, tables and Supplements S1-S7.</p>",
+  "creators": [
+    {
+      "name": "Rekhert, Martin",
+      "affiliation": "Higher School of Psychology, Turan University, Almaty, Kazakhstan",
+      "orcid": "0009-0001-2402-2031"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["Prader-Willi syndrome", "psychosis", "uniparental disomy", "prevalence", "meta-analysis"],
+  "related_identifiers": [
+    {"identifier": "10.17605/OSF.IO/F3CU6", "relation": "isSupplementTo", "resource_type": "other"}
+  ],
+  "language": "eng"
+}

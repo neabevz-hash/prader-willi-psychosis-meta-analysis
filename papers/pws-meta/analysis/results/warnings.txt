@@ -1,0 +1,6 @@
+S10 random study effects, all studies (UM.RS): Not possible to fit RE/ME model='UM.RS' with nAGQ > 1 with glmer(). nAGQ automatically set to 1.
+S10 random study effects, all studies (UM.RS): unable to evaluate scaled gradient
+S10 random study effects, all studies (UM.RS): Model failed to converge: degenerate  Hessian with 1 negative eigenvalues
+  See ?lme4::convergence and ?lme4::troubleshooting.
+S10 random study effects, all studies (UM.RS): variance-covariance matrix computed from finite-difference Hessian is
+not positive definite or contains NA values: falling back to var-cov estimated from RX

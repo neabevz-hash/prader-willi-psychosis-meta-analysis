@@ -1,0 +1,1080 @@
+﻿rec_id,doi,status,source,url,chars,pages,title_match,oa_links,sha256,tried,at_utc
+R0003,10.1016/j.jpsychires.2026.09.029,retrieved,manual_pdf,saved by R1 from a browser,42641,6,yes,1,988be6143d81cef2d56106b38dea31b67c24c3416be55a54b44a2043fb7620e3,epmc:no pmcid | openalex:no pdf link | core:none | unpaywall:no pdf link,2026-12-24T06:00:00+00:00
+R0005,10.1016/j.jpsychires.2026.11.016,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:07+00:00
+R0009,10.1002/ajmg.b.70034,retrieved,pdf,https://www.medrxiv.org/content/medrxiv/early/2025/11/25/2025.11.23.25340826.full.pdf,31486,12,yes,4,84c1d238b89e067a7134025fd4822ce44d7e52dcade28e0e86d533afa16a7f0e,epmc:no pmcid | openalex:blocked | openalex:blocked | openalex:pdf ok,2026-12-23T03:39:38+00:00
+R0085,10.1016/j.sleep.2025.107217,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:07+00:00
+R0091,10.1016/j.jpsychires.2026.11.046,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:no pdf link | openalex:blocked | core:none | unpaywall:no pdf link | unpaywall:blocked,2026-12-23T03:40:07+00:00
+R0133,10.1016/j.jpsychires.2026.11.045,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:07+00:00
+R0166,10.1007/s10803-026-07383-4,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:07+00:00
+R0170,10.1111/cen.70213,retrieved,pdf,https://pure.eur.nl/ws/files/271290078/Clinical_Endocrinology_-_2026_-_Flamman_-_Testosterone_Replacement_Therapy_in_Adolescents_and_Young_Adults_With.pdf,61045,12,yes,4,065d96e2f72776da4ad034a6e179bd6dc3f71a425d6dc42ab41ef9a46d374f57,epmc:no pmcid | openalex:blocked | openalex:blocked | openalex:pdf ok,2026-12-23T03:39:38+00:00
+R0189,10.1093/chidev/aacaf055,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC13237749/,55897,,yes,,ce8fd76843596bb68a1e2370c3ee20ebdb2ae6b2fc72a09e15aa00cbe8396771,pmc_efetch:PMC13237749 ok,2026-12-23T05:47:16+00:00
+R0200,10.1186/s11689-026-09731-y,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13798664/fullTextXML,46112,,yes,,f14801504c3f58171577099794e1cbda253b54eac234dbaba0d492e996a8da6f,epmc:PMC13798664 ok,2026-12-23T03:39:38+00:00
+R0218,10.5281/zenodo.23925035,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:07+00:00
+R0260,10.1111/jir.70207,not retrieved,,,0,,,0,,epmc:no pmcid | landing:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:07+00:00
+R0273,10.1002/ajmg.a.70222,retrieved,manual_pdf,saved by R1 from a browser,42633,8,yes,0,08f464781af3baad413c0ae2761eabdf4484ec6218ecec79df10fffe850b17b9,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-28T08:13:39+00:00
+R0278,10.1016/j.gimo.2026.104004,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:blocked | openalex:no pdf link | core:none | unpaywall:blocked | unpaywall:no pdf link,2026-12-23T03:40:07+00:00
+R0294,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:40:07+00:00
+R0303,10.1007/s10803-026-07302-7,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC13115289/,28996,,yes,,016e40ad687857039029d4c2790a13458ebc265b950f3e80d93b258990b5a27b,pmc_efetch:PMC13115289 ok,2026-12-23T05:47:43+00:00
+R0346,10.64898/2026.11.04.26367090,retrieved,pdf,https://www.medrxiv.org/content/medrxiv/early/2026/11/05/2026.11.04.26367090.full.pdf,78644,39,yes,2,6c8b0f99e59f08cd8cb53b0646fc222dba6dd6b63c65504706407120c0b0108d,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:39:44+00:00
+R0347,10.64898/2026.05.09.26352521,retrieved,pdf,https://www.medrxiv.org/content/medrxiv/early/2026/05/18/2026.05.09.26352521.full.pdf,49544,26,yes,2,3f0f10f4a16e192f9cfa701cdcefbd0e8e74d111185acbe3ee3ecfa39fda3558,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:39:45+00:00
+R0353,10.1002/ajmg.a.70184,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:07+00:00
+R0360,10.1111/cen.70131,retrieved,manual_pdf,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cen.70131,46206,9,yes,2,d4dc8eba8475f71b667d0d56458d71a2e1186675b03088552a964e9746a4888b,epmc:no pmcid | openalex:blocked | openalex:blocked | core:none | unpaywall:blocked | unpaywall:blocked | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:49+00:00
+R0367,10.1002/ajmga.70022,retrieved,manual_pdf,saved by R1 from a browser,46536,8,yes,0,c8aed8032db8593df1c4e7981045916a43e83fa79b40d4910ac5e37d6e85d644,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-28T08:13:39+00:00
+R0368,10.1002/ajmg.b.70027,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:12+00:00
+R0377,10.1038/s41598-026-73427-5,retrieved,pdf,https://www.nature.com/articles/s41598-026-73427-5_reference.pdf,57922,12,yes,6,915bdaff26dc7ed51b3271b06ea71766281f16bc4ed57b57f01ac5dab8726d68,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:39:48+00:00
+R0378,10.21203/rs.3.rs-10202978/v1,retrieved,pdf,https://www.nature.com/articles/s41598-026-73427-5_reference.pdf,57922,12,yes,6,915bdaff26dc7ed51b3271b06ea71766281f16bc4ed57b57f01ac5dab8726d68,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:39:48+00:00
+R0386,10.1016/j.jaac.2026.07.173,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:12+00:00
+R0390,10.1016/j.jpsychires.2026.09.024,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:13+00:00
+R0412,10.1016/b978-0-443-26552-5.00003-5,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:14+00:00
+R0415,10.1016/j.jpsychires.2026.06.054,retrieved,manual_pdf,saved by R1 from a browser,57030,9,yes,2,db981e59d92b13a29efa1f477075057a0b9b3010be8d08fc8bbc234a085b8033,epmc:no pmcid | openalex:403 | openalex:no pdf link | core:none | unpaywall:403 | unpaywall:no pdf link,2026-12-24T06:00:00+00:00
+R0422,10.4103/indianjpsychiatry_542_25,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12965400/fullTextXML,4821,,yes,,59c315c0c9b5a030e036270f71bf33e9982ffac425094500a22cf28bbb7bb7cc,epmc:PMC12965400 ok,2026-12-23T03:40:16+00:00
+R0441,10.5606/archisprm.2026.oc-939,retrieved,pdf,https://doi.org/10.5606/archisprm.2026.oc-939,3166,1,yes,1,944f677a286357eee1397f5f4ade64ccccb1528edcfd54f955008c9400abcfd9,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:40:16+00:00
+R0453,10.1186/s13023-026-04214-8,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12964787/fullTextXML,41832,,yes,,a03c70230c7dc0f71875656fe176454d9746073e99caf59a78f0cf19d332d07c,epmc:PMC12964787 ok,2026-12-23T03:40:17+00:00
+R0462,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:no id,2026-12-23T03:40:17+00:00
+R0477,,not retrieved,,,0,,,1,,epmc:no id | openalex:blocked | core:none; core:none,2026-12-23T03:40:17+00:00
+R0496,10.5603/ep.112910,retrieved,pdf,https://journals.viamedica.pl/endokrynologia_polska/article/download/112910/91266,9331,2,yes,1,f02dc6d200a37a303ae2793f14c858c99c89f284249cb2867a0127ea0f6cacba,epmc:no pmcid | openalex:pdf via page,2026-12-23T03:40:18+00:00
+R0514,10.7570/jomes25060,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13158024/fullTextXML,31387,,yes,,8f74ac2bd5f2f4fa2f84a30ee9c8cbce78555f99e81ad326a268b66800fc73e9,epmc:PMC13158024 ok,2026-12-23T03:40:18+00:00
+R0522,10.1016/j.jaac.2026.07.866,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:403 | openalex:no pdf link | core:none | unpaywall:403 | unpaywall:no pdf link,2026-12-23T03:40:19+00:00
+R0564,10.1136/archdischild-2025-328786,retrieved,pdf,https://pure.ulster.ac.uk/ws/portalfiles/portal/221906804/Prader-Willi_Angelman_syndrome_-_accepted_version.pdf,48528,33,yes,5,de8124568570d5abb9444ff0e74e2568b05072f95fa7cda099eb5f45b095149c,epmc:no pmcid | openalex:blocked | openalex:403 | openalex:403 | openalex:pdf ok,2026-12-23T03:40:20+00:00
+R0601,10.1530/endoabs.110.oc15.3,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:21+00:00
+R0602,10.1530/endoabs.110.ep940,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:22+00:00
+R0615,10.23736/s2724-5276.21.06447-8,retrieved,core_fulltext,https://core.ac.uk/works/150109899,39262,,yes,2,ed65c08a090c4d9ab451b131f27610b86d2abda5b3287ce89043d6d72cbe7fa1,epmc:no pmcid | openalex:blocked | openalex:500 | record:blocked | core:ok,2026-12-23T03:40:24+00:00
+R0624,10.1016/j.jpsychires.2025.01.012,retrieved,pdf,https://repositori.upf.edu/bitstreams/85c8ab0d-4a3f-41de-99c5-d0ccf1d10615/download,58923,10,yes,6,1ee9654a73fa76be2bda95d219967b9cb39a69f451a0530208b63437e395a7aa,epmc:no pmcid | openalex:no pdf link | openalex:pdf ok,2026-12-23T03:40:25+00:00
+R0656,10.3389/fendo.2025.1642129,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12412060/fullTextXML,33567,,yes,,3a02baaa618c00758c00c66cd1edb79c832ad20f36157804cd77a9697508e9c1,epmc:PMC12412060 ok,2026-12-23T03:40:25+00:00
+R0658,10.1136/ebnurs-2024-104171,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:28+00:00
+R0660,10.4088/pcc.25lr04037,not retrieved,,,0,,,0,,epmc:no pmcid | landing:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:28+00:00
+R0667,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:500 | core:500 | core:none,2026-12-23T03:40:29+00:00
+R0668,10.1016/j.jval.2025.04.602,not retrieved,,,0,,,1,,epmc:no pmcid | openalex:no pdf link | core:none | unpaywall:no pdf link,2026-12-23T03:40:29+00:00
+R0728,10.1016/j.jval.2025.04.1710,not retrieved,,,0,,,1,,epmc:no pmcid | openalex:no pdf link | core:none | unpaywall:no pdf link,2026-12-23T03:40:29+00:00
+R0734,10.1530/endoabs.110.oc15.2,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:29+00:00
+R0735,10.1530/endoabs.110.p777,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:30+00:00
+R0736,10.3390/jcm14041307,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11856969/fullTextXML,30812,,yes,,4a19621eec66e7f65d5c97d860c58c39078d8df27c3cdbf801db16f872582724,epmc:PMC11856969 ok,2026-12-23T05:47:56+00:00
+R0742,10.1530/endoabs.110.p669,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:32+00:00
+R0743,10.1530/endoabs.110.ep841,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:35+00:00
+R0747,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:500 | core:none,2026-12-23T03:40:35+00:00
+R0749,10.3390/healthcare13020158,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11764799/fullTextXML,26783,,yes,,6f0dbec7e9ce0a94717821a672d00ca054957e54318d3d2d35c7518c06d5c41d,epmc:PMC11764799 ok,2026-12-23T05:47:56+00:00
+R0756,10.1080/14622416.2026.2614280,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12915763/fullTextXML,48364,,yes,,367a52723478b42a7a7e111d846dca52bd886683472486d276c8578d5ca0386c,epmc:PMC12915763 ok,2026-12-23T03:40:38+00:00
+R0803,10.1002/ajmg.a.63853,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:39+00:00
+R0808,10.1530/endoabs.110.ep1050,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:39+00:00
+R0809,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:40:39+00:00
+R0842,10.6342/ntu202501897,not retrieved,,,0,,,0,,epmc:no pmcid | landing:network | core:none | unpaywall:no OA location,2026-12-23T03:40:40+00:00
+R0847,10.1111/jir.13194,retrieved,manual_pdf,saved by R1 from a browser,42869,11,yes,2,c468b4e74ddc5141938fd36572ac297ec692ea178b8221accc8665759793e88a,epmc:no pmcid | openalex:blocked | openalex:blocked | core:none | unpaywall:blocked | unpaywall:blocked | open copy found on 2026-12-24 (open_search_2026-12-24.md) | wrong file removed 2026-12-24 (medRxiv preprint on COVID-19 hospitalisations by the same authors),2026-12-28T08:13:39+00:00
+R0848,10.1002/ajmg.a.63980,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11398596/fullTextXML,22448,,yes,,3ce820e0889e24261ece2a73516ae105eff3eaddfa2b751a356ddaecb32e50e8,epmc:PMC11398596 ok,2026-12-23T05:47:56+00:00
+R0849,,retrieved,manual_pdf,https://web.archive.org/web/20261004204702/https://lume.ufrgs.br/bitstream/handle/10183/301439/001301377.pdf?sequence=1,13783,13,yes,1,dbcd009893a61715358e9ec704fc2c00e15300fdc8c1accc35ebb95aedee1e95,epmc:no id | openalex:502 | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:49+00:00
+R0950,10.3390/jcm14051470,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11900933/fullTextXML,30366,,yes,,14350cede0655db5a172a0d0a88fa611d08154a1a38a9137da1bb56eb8c0b725,epmc:PMC11900933 ok,2026-12-23T03:40:43+00:00
+R0958,10.3390/reports8030168,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12452688/fullTextXML,29993,,yes,,3e6fa98628a5a97917c6921a3f75001891980ad58d031a7079a780c2d0fc4844,epmc:PMC12452688 ok,2026-12-23T03:40:43+00:00
+R0969,10.1111/jar.70053,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11995245/fullTextXML,30480,,yes,,2e4a82d4d481a3ba19cd1975d77a47b901b9172f7053e169c0d68e26afe678bf,epmc:PMC11995245 ok,2026-12-23T03:40:45+00:00
+R0975,10.1038/s41598-025-33041-3,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12827965/fullTextXML,33938,,yes,,e81029740762004d5d12667bfb47387b7ab01eb7355e88a2a779f4ae8f39ca5d,epmc:PMC12827965 ok,2026-12-23T03:40:45+00:00
+R0976,,retrieved,manual_pdf,https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/98584282-3124-4751-afdf-46e2c5777b61/content,349639,198,yes,0,be97462528993594e4f90cbbddd5ac547a10aa0c1505922a708595db405a5ff8,epmc:no id | core:none; core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:50+00:00
+R10018,10.1111/j.1469-7610.2005.01520.x,retrieved,manual_pdf,saved by R1 from a browser,42262,8,yes,0,649aaeb52d447305ba672965c263dbaeda85031939adf9be68938415163e092a,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:39+00:00
+R10027,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:49+00:00
+R10032,10.1016/j.jpeds.2005.07.021,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:49+00:00
+R1007,10.1507/endocrj.ej25-0039,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12624285/fullTextXML,27570,,yes,,fc1d2ea98aa09a5100bbdf690e77ccbf78822fca406cc84e18c79f606d38e3a3,epmc:PMC12624285 ok,2026-12-23T03:40:47+00:00
+R10095,10.1016/j.clinph.2005.02.019,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:49+00:00
+R10096,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:50+00:00
+R10100,10.1007/s00117-004-1147-0,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:06:50+00:00
+R10109,,retrieved,core_fulltext,https://core.ac.uk/works/125270700,305216,,yes,,ee9d228ba61a3f24c2888d35cc478e616aa53127c1a50a5fb4776937c3ca073c,row rebuilt from the saved text,2026-12-23T03:58:51+00:00
+R10128,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:51+00:00
+R10131,10.1111/j.1365-2788.2005.00717.x,retrieved,manual_pdf,saved by R1 from a browser,57151,13,yes,0,f26d5df93309e35cfa0139879348918687373a508df6e3247e0bce98c99c5666,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none | old-style digits decoded,2026-12-28T08:13:39+00:00
+R10139,10.1111/j.1365-2788.2005.00690.x,retrieved,manual_pdf,saved by R1 from a browser,38446,8,yes,0,fd713a9f59968bc9592da7e1bb82d277887d0780c5f1b152077552dee0ba27f2,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | old-style digits decoded,2026-12-28T08:13:39+00:00
+R10183,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:06:51+00:00
+R10186,10.26481/dis.20041124hb,retrieved,pdf,https://cris.maastrichtuniversity.nl/ws/files/658095/guid-5e40c6ed-1f8c-450d-bbeb-67d19d034357-ASSET1.0.pdf,479006,225,yes,,26ba7deea8a8b769dec9b09bdcb50ebb1dcbe56d1003effe914be03c93fcaea8,row rebuilt from the saved text | text by OCR,2026-12-23T03:58:55+00:00
+R10202,10.1542/peds.113.3.565,retrieved,oa_html,https://pmc.ncbi.nlm.nih.gov/articles/PMC6743499/,39344,,yes,,709d8f48e4867c35d8f9d0ffece1a94baedc8a677e16a3ad9a0b92c2907c953f,row rebuilt from the saved text,2026-12-23T03:58:56+00:00
+R10233,10.1352/0895-8017(2004)109<142:macbip>2.0.co;2,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:52+00:00
+R10249,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:52+00:00
+R10261,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:06:52+00:00
+R10276,10.1352/0895-8017(2004)109<197:cbaebi>2.0.co;2,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:52+00:00
+R1028,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:40:48+00:00
+R10280,10.1016/j.ghir.2003.09.003,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:202 | record:202 | landing:no pdf link | core:none; core:none,2026-12-23T04:06:52+00:00
+R10295,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:53+00:00
+R10301,10.1007/s10803-004-2551-z,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:53+00:00
+R1031,10.1186/s13023-025-03560-3,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11872305/fullTextXML,31918,,yes,,f84ff93bea6c0e10bebd18f49772794c286c04a3cca481e7d0323a36e1fa5dca,epmc:PMC11872305 ok,2026-12-23T03:40:48+00:00
+R1033,10.1007/s10882-025-10024-w,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:50+00:00
+R10367,10.1016/j.arcped.2004.03.061,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:06:53+00:00
+R10373,10.1111/j.1468-3148.2004.00200.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:53+00:00
+R10375,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:54+00:00
+R10383,10.1002/ajmg.a.20371,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:54+00:00
+R1040,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:500 | core:none,2026-12-23T03:40:50+00:00
+R10400,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:54+00:00
+R10401,10.1111/j.1365-2788.2004.00582.x,retrieved,manual_pdf,saved by R1 from a browser,23803,6,yes,0,7177062236d4252a3e41963013d903a8061b20930ebb3868c2a6a6b2a82fce3c,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | old-style digits decoded,2026-12-28T08:13:39+00:00
+R10402,10.1002/ajmg.a.20370,retrieved,manual_pdf,saved by R1 from a browser,43059,7,yes,0,b5537af45ef75740326fc4c1c82dfc1fddb6cadb3bf8459b37a631e582f2fc32,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:39+00:00
+R10409,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:54+00:00
+R10420,10.1007/s00787-004-0354-6,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:54+00:00
+R10421,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:55+00:00
+R10426,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:none,2026-12-23T04:06:55+00:00
+R10427,10.1038/sj.ejhg.5201135,retrieved,manual_pdf,https://web.archive.org/web/20200315112445/https://www.nature.com/articles/5201135.pdf,13172,3,yes,0,7c562da717e8583b8f114d7538d7ab977fb14a74d3f44e996dcddcb60a735ab0,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none; core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:50+00:00
+R10439,10.1111/j.1365-2788.2004.00556.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:55+00:00
+R10442,10.1017/cbo9780511543869.012,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:06:55+00:00
+R10443,10.1017/cbo9780511543869.007,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:06:55+00:00
+R10445,10.1017/cbo9780511543869.011,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:06:56+00:00
+R10446,10.1017/cbo9780511543869.006,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:06:56+00:00
+R10447,10.1017/cbo9780511543869.009,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:06:56+00:00
+R10450,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:06:56+00:00
+R10464,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:56+00:00
+R1048,10.1530/endoabs.110.ep821,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:40:51+00:00
+R10491,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:57+00:00
+R10513,10.1159/000072600,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:57+00:00
+R1054,10.1016/j.jval.2025.01.006,retrieved,pdf,https://ira.lib.polyu.edu.hk/bitstream/10397/117783/1/1-s2.0-S1098301525000245-main.pdf,63657,12,yes,5,bfab1bf33823d92b56bbb7d49bd57048b91b59892167f8a3a86726a60ac1c422,epmc:no pmcid | openalex:no pdf link | openalex:pdf ok,2026-12-23T03:40:52+00:00
+R10561,10.1016/b0-12-227055-x/00959-7,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:57+00:00
+R10563,10.1159/000072598,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:57+00:00
+R10564,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:58+00:00
+R10587,10.1017/s0033291702006736,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:58+00:00
+R10658,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:none,2026-12-23T04:06:58+00:00
+R10667,,retrieved,manual_pdf,https://web.archive.org/web/20190222164546/http://pdfs.semanticscholar.org/40d9/ff10847ab3ac49307af58ac4db98bcbdc1b1.pdf,63810,37,yes,0,0233326d8aed006ee40daf02c259987bbe3a1aa7bb9b88fc457c5813e2c599ec,epmc:no id | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:50+00:00
+R10676,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:06:58+00:00
+R10683,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:58+00:00
+R10694,10.1136/jmg.40.5.e63,not retrieved,,,0,,,2,,pmc:PMC1735445 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | core:none,2026-12-23T04:06:58+00:00
+R1070,10.1016/j.pec.2025.108704,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:403 | openalex:no pdf link | core:none | unpaywall:403 | unpaywall:no pdf link,2026-12-23T03:40:53+00:00
+R10724,10.1136/jmg.40.1.72,retrieved,manual_pdf,https://web.archive.org/web/20240413225520/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1735257/pdf/v040p00072.pdf,6891,2,yes,3,06fa20aca62578ce3ef9739c22fc827002061d8b7c6c49fa0296195971f6c9a2,pmc:PMC1735257 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | openalex:blocked | europepmc_render:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:50+00:00
+R10726,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:59+00:00
+R10741,10.1159/000072602,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:59+00:00
+R10742,10.1046/j.1365-2214.2003.00364.x,retrieved,manual_pdf,saved by R1 from a browser,35517,8,yes,0,9e9e8dcf8642a17c84b9f10653ccd02cde9191c09b813d11d0b92eb3711e76b8,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:39+00:00
+R10743,10.1046/j.1365-2788.2003.00515.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:59+00:00
+R10790,10.1016/s0140-6736(02)07340-3,retrieved,manual_pdf,saved by R1 from a browser,13674,2,yes,0,8e2c0f5af82e2d8c6ca03e897fe04d349bb883db2765e3a8b6646c1779ea3040,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-24T06:00:00+00:00
+R10798,10.1017/s001216220100202x,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | landing:blocked | core:none; core:none,2026-12-23T04:07:00+00:00
+R10812,10.1192/bjp.180.4.358,retrieved,pdf,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/30E8D106CC5977D67A248ACAAF1B0028/S0007125000268669a.pdf/div-class-title-prader-willi-syndrome-compulsive-and-ritualistic-behaviours-the-first-population-based-survey-div.pdf,27417,5,yes,,ad04826c74c695a55f5b603a3df71f44aa14553297dd21069550d2c0c1c943af,row rebuilt from the saved text | text by OCR,2026-12-23T03:59:32+00:00
+R10823,10.1046/j.1365-2788.2002.00354.x,retrieved,manual_pdf,saved by R1 from a browser,44232,10,yes,0,cae0f414cac1c421be93e3f82a95063c3d0aedc5863b5ef999bc6dd10602c082,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | old-style digits decoded,2026-12-28T08:13:39+00:00
+R10842,10.1177/00224669020360020301,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:00+00:00
+R10863,10.1046/j.1365-2826.2002.00445.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:07:00+00:00
+R10892,10.1093/pch/7.suppl_a.34a,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:00+00:00
+R10940,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:01+00:00
+R10942,10.1002/ajmg.10627,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:01+00:00
+R1095,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/2000767/files/DJMS-52-2-26.pdf,1915,1,check,1,177a269f3a7ad9aa25c8aff7c2ae81ebbd4cf606c7aaf20efa6c349dae090298,epmc:no id | openalex:pdf via page | core:none,2026-12-23T03:40:53+00:00
+R10961,10.1016/s0924-9338(02)80743-x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:01+00:00
+R10963,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:02+00:00
+R10966,10.1023/a:1020326701399,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:02+00:00
+R10967,10.1034/j.1399-0004.2002.620404.x,retrieved,manual_pdf,saved by R1 from a browser,43112,9,yes,0,3cfe00732af7fb1f12f7a5b1fdddc88704d680e523c3ddbdb2f80326f0e0b358,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:39+00:00
+R10969,10.1542/peds.109.2.e35,retrieved,manual_pdf,https://web.archive.org/web/20180720112754/http://pediatrics.aappublications.org/content/pediatrics/109/2/e35.full.pdf,57015,11,yes,0,1c28f4ea411ab4f06241b56b1da0863c3f313f8811061d1db1a4c48411466e47,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:50+00:00
+R10970,10.1136/jmg.39.12.926,retrieved,manual_pdf,https://web.archive.org/web/20210115153548/https://jmg.bmj.com/content/jmedgenet/39/12/926.full.pdf,42998,7,yes,3,85db15d842c18d5e3672e927956f411aaf0f00eb9e0ce7d382172208701080e2,pmc:PMC1757230 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | openalex:blocked | europepmc_render:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:50+00:00
+R10993,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:03+00:00
+R10994,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:03+00:00
+R11039,10.1352/0895-8017(2001)106<0039:eocbat>2.0.co;2,retrieved,oa_html,https://pmc.ncbi.nlm.nih.gov/articles/PMC6744612/,48709,,yes,,76d675d614dab327d989a692fc63e978698ac5ac9cbd860a5c00f08e15c88b59,row rebuilt from the saved text,2026-12-23T04:03:06+00:00
+R11050,10.1002/0471221937.ch6,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:07:03+00:00
+R11057,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:03+00:00
+R11061,10.1192/bjp.179.2.129,retrieved,pdf,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4B606E98A67C637B179FD2DA2E563286/S0007125000266543a.pdf/div-class-title-hyperphagic-short-stature-and-prader-willi-syndrome-a-comparison-of-behavioural-phenotypes-genotypes-and-indices-of-stress-div.pdf,50445,9,yes,2,f556cb6d77f40d8ab19842695b279db9ac32f0e469fd8490264a3316caecdc52,epmc:no pmcid | unpaywall:nothing new | openalex:pdf ok | openalex:pdf via page | core:none | text by OCR,2026-12-23T04:07:03+00:00
+R11069,10.1177/088307380101600411,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none,2026-12-23T04:07:03+00:00
+R11071,10.1542/peds.108.5.e92,retrieved,manual_pdf,https://web.archive.org/web/20190427004023/https://pediatrics.aappublications.org/content/108/5/e92.full.pdf,30721,7,yes,0,bf6d47059b97a78a7456645abf8c4ad305687b36ac06af76ddb5ac2f3d5eaf29,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:50+00:00
+R1112,10.1007/978-3-031-66902-6_2,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:54+00:00
+R11174,10.1136/jmg.38.11.792,retrieved,manual_pdf,https://web.archive.org/web/20240421014238/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1734766/pdf/v038p00792.pdf,39010,7,yes,2,c18812dee41940b0476706fccba0625ad18ae07913313bba056f9f20b419fab1,pmc:PMC1734766 no body | unpaywall:nothing new | openalex:no pdf link | openalex:pdf blocked | europepmc_render:blocked | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:50+00:00
+R11175,10.1080/10349120120053621,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:04+00:00
+R11204,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:04+00:00
+R11232,10.1097/00019616-200010041-00003,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:04+00:00
+R11247,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:05+00:00
+R11250,10.1097/00004583-200005000-00004,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:05+00:00
+R11255,10.1097/00019616-200010041-00005,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:05+00:00
+R1127,,retrieved,manual_pdf,https://web.archive.org/web/20261118235738/https://repositorio.ufc.br/bitstream/riufc/78371/1/2024_tese_lffaragao.pdf,218124,113,check,2,91e4c366f76b7c45a297bf0f58f8a9682f330e36520430bf1baa1e1b9cb4973f,epmc:no id | openalex:network | openalex:network | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:51+00:00
+R11271,10.1089/109065700750065144,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:05+00:00
+R11282,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:07:06+00:00
+R11291,10.1016/s1096-6374(00)80031-3,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:06+00:00
+R11363,10.1016/s1096-6374(00)80015-5,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:06+00:00
+R11370,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:07+00:00
+R11375,10.1046/j.1365-2788.2000.00250.x,not retrieved,,,0,,,2,,pmc:PMC6790137 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | core:none,2026-12-23T04:07:07+00:00
+R1139,10.1007/s41252-024-00393-2,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:40:57+00:00
+R11417,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:07+00:00
+R11425,10.1097/00019616-200010041-00007,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:07:07+00:00
+R11450,10.1352/0895-8017(1999)104<0103:refaif>2.0.co;2,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:500 | core:500,2026-12-23T04:07:07+00:00
+R11451,10.1352/0895-8017(1999)104<0300:refaif>2.0.co;2,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:500 | core:500,2026-12-23T04:07:08+00:00
+R11454,10.1097/00004583-199906000-00025,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:08+00:00
+R11456,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:08+00:00
+R11465,10.1111/j.1468-3148.1999.tb00085.x,retrieved,manual_pdf,saved by R1 from a browser,25334,8,yes,0,2967a94cb6861c94d5b36d88482e56af896795bc3698747f61526cef9324862d,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:39+00:00
+R11494,10.1352/0895-8017(1999)104<0067:mbdips>2.0.co;2,retrieved,manual_pdf,https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/322/2011/11/Maladaptive-behavior-differences-in-Prader-willi-syndrome-due-to-paternal-deletion-bersus-maternal-uniparental-disomy.pdf,40733,,yes,0,2e2c641ebe5d9bdc4491a72e8375275ac694d600d00aef3682692c63df90b6dd,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md) | text by OCR,2026-12-24T07:01:57+00:00
+R11495,10.7551/mitpress/4945.003.0011,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:08+00:00
+R11496,10.1352/0895-8017(1999)104<0158:rbppiw>2.0.co;2,retrieved,manual_pdf,"Dykens laboratory page, Vanderbilt University (open_search_2026-12-24.md)",43621,,yes,0,a72d80072794fdf6a29455360bf88da40d22f4acf2b28eeef65d7248f816f327,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | text by OCR,2026-12-24T07:01:57+00:00
+R11500,10.1002/(sici)1096-8628(19990115)82:2<123::aid-ajmg4>3.0.co;2-c,retrieved,manual_pdf,saved by R1 from a browser,29352,5,yes,0,063a7f0595fd57fbd5c1679be01543cd74f58fef9bd89394a9f7a915c63b004a,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:39+00:00
+R11501,10.1080/13668259900034111,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:09+00:00
+R11515,10.1056/jp199908010000009,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:404 | core:none,2026-12-23T04:07:09+00:00
+R11526,,retrieved,core_fulltext,https://core.ac.uk/works/154036148,366449,,yes,1,eb39e2800565151335fb48565241cb7144056ca33c6c7228ab8995fc6795dcf6,epmc:no id | openalex:blocked | record:blocked | core:ok,2026-12-23T05:12:17+00:00
+R11543,10.1016/s1096-6374(99)80072-0,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:10+00:00
+R11598,10.1046/j.1365-2788.1999.043005380.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:11+00:00
+R11612,10.1352/0895-8017(1999)104<0260:sbapsb>2.0.co;2,not retrieved,,,0,,,2,,pmc:PMC5257292 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | core:none,2026-12-23T04:07:11+00:00
+R11615,10.7551/mitpress/4945.003.0012,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:11+00:00
+R11632,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:12+00:00
+R11633,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:12+00:00
+R11634,,retrieved,manual_pdf,https://web.archive.org/web/20190304110152/http://pdfs.semanticscholar.org/bc84/da1f4bb713a52729e342d4396aac455a4444.pdf,38183,14,yes,0,24a3dfb91b96ee9f30de3df449596e32762fa754fb69cf3dcbb28930ad702913,epmc:no id | core:500 | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:51+00:00
+R11636,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:12+00:00
+R11645,10.1007/s007870050062,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:12+00:00
+R11652,10.1046/j.1365-2788.1998.4260463.x,retrieved,manual_pdf,saved by R1 from a browser,31537,,yes,0,929ca458c105646842bcf2360ddc34d6f40e2bce65ce1e519c38a5c18757a031,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | text by OCR,2026-12-28T08:14:20+00:00
+R1167,,not retrieved,,,0,,,0,,epmc:no id | record:404 | core:none,2026-12-23T03:40:58+00:00
+R11675,10.1046/j.1365-2788.1998.4260451.x,retrieved,manual_pdf,saved by R1 from a browser,12096,,yes,0,e64e8d16d575e71e18409ed53dfca4f8a278dcb52df9e24aea4d87b4fc591a63,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | text by OCR,2026-12-28T08:14:20+00:00
+R11676,10.1352/0895-8017(1998)103<0264:pbawdp>2.0.co;2,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:13+00:00
+R11692,10.1046/j.1365-2788.1998.4260481.x,retrieved,manual_pdf,https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/322/2011/11/distinctiveness-and-correlates-of-maladaptive-behavior-in-children-and-adolescents-with-Smith-Magenis-syndrome.pdf,37858,,yes,0,48e69ded0ac5aa9e9c4cf883e065fba83ff24feac446d39e4867aae26c67ae29,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md) | text by OCR,2026-12-24T07:01:57+00:00
+R11699,10.1046/j.1365-2788.1998.4260472.x,not retrieved,,,0,,,2,,pmc:PMC6767913 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | core:none,2026-12-23T04:07:13+00:00
+R11757,,retrieved,manual_pdf,"Dykens laboratory page, Vanderbilt University (open_search_2026-12-24.md)",55224,9,yes,0,a226c3850f870ac964cfac2291761098e393edfd1c2e288202e3ce186faa0fc4,epmc:no id | core:none,2026-12-24T07:01:51+00:00
+R11771,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:13+00:00
+R1178,10.1186/s13023-024-03157-2,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11188222/fullTextXML,36087,,yes,,e00139974480329fcd848881317f0d025a1ab774d9813ed6b0f95993f6624119,epmc:PMC11188222 ok,2026-12-23T03:41:00+00:00
+R11807,10.1093/jpepsy/23.2.111,retrieved,manual_pdf,https://web.archive.org/web/20180726154024/https://academic.oup.com/jpepsy/article-pdf/23/2/111/2709919/23-2-111.pdf,42188,10,yes,0,c5ad725269c6d3ebaf5dbeab6949caa956a8980d70c26fc5daabd8bad1fabe1d,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:51+00:00
+R11812,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:13+00:00
+R11813,10.1017/s0924270800036437,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:07:13+00:00
+R11825,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:07:14+00:00
+R11858,10.1002/(sici)1096-8628(19970211)68:4<433::aid-ajmg12>3.0.co;2-t,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:14+00:00
+R11868,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:07:15+00:00
+R11869,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:15+00:00
+R11877,10.1352/0895-8017(1997)102<0228:mbicwp>2.0.co;2,retrieved,manual_pdf,"Dykens laboratory page, Vanderbilt University (open_search_2026-12-24.md)",35727,,yes,0,29ae61f03c8645fcf848387c251a17b17ebaa6eb81750dc32cb1b6cbeac9e2d3,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | text by OCR,2026-12-24T07:01:57+00:00
+R11898,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:15+00:00
+R11902,10.1002/(sici)1096-8628(19970711)71:1<106::aid-ajmg19>3.0.co;2-q,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:15+00:00
+R11911,10.1352/0895-8017(1997)102<0067:daibeo>2.0.co;2,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:500 | core:500,2026-12-23T04:07:16+00:00
+R11912,10.1023/a:1025865004299,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:16+00:00
+R11937,10.1111/j.1651-2227.1997.tb18372.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:16+00:00
+R11947,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:16+00:00
+R1195,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:01+00:00
+R11969,10.1007/bf00573637,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:16+00:00
+R11974,,not retrieved,,,0,,,0,,epmc:no id | record:pdf without text | core:none,2026-12-23T04:07:17+00:00
+R11975,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:17+00:00
+R11976,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:17+00:00
+R12004,10.1002/(sici)1096-8628(19971231)73:4<393::aid-ajmg4>3.0.co;2-p,retrieved,manual_pdf,saved by R1 from a browser,46283,7,yes,0,3ba0256526167953be0ba5c0a85c57bad8562bf765b61967d90d1faa92b251e4,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:39+00:00
+R12038,,not retrieved,,,0,,,2,,pmc:PMC6128164 no body | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:403 | core:500 | core:none,2026-12-23T04:07:17+00:00
+R12049,10.1046/j.1365-2788.1996.743743.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none,2026-12-23T04:07:18+00:00
+R12050,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:18+00:00
+R12051,10.1016/0924-9338(96)88659-7,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:18+00:00
+R12052,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:18+00:00
+R12065,10.1111/j.1469-7610.1996.tb01496.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:18+00:00
+R12073,10.1002/(sici)1096-8628(19960329)62:3<205::aid-ajmg1>3.0.co;2-s,retrieved,manual_pdf,saved by R1 from a browser,47465,8,yes,0,2b28f3db3fbd9ececdb67b8f8674c8b72c5d57a31302ff3cb5695086fe5608d1,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:39+00:00
+R12091,10.1002/(sici)1096-8628(19960906)64:4<573::aid-ajmg9>3.0.co;2-q,retrieved,manual_pdf,saved by R1 from a browser,61527,7,yes,0,183e035a73fc388fbf0fef1beeb2a8b6ec5301e262cc4283029803471eeed98a,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:39+00:00
+R12093,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:07:19+00:00
+R1211,10.1186/s13023-024-03045-9,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10885615/fullTextXML,60540,,yes,,7a8b9c5fc3fcb830f629b75e287ec07747124b7b3b65a1095a25faa89ac78910,epmc:PMC10885615 ok,2026-12-23T03:41:02+00:00
+R12117,10.1002/(sici)1096-8628(19961016)65:2<133::aid-ajmg10>3.0.co;2-r,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none,2026-12-23T04:07:20+00:00
+R12125,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:20+00:00
+R12131,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:20+00:00
+R12133,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:20+00:00
+R12169,10.1016/0924-9338(96)88661-5,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:07:20+00:00
+R12172,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:20+00:00
+R12193,10.1111/j.1469-8749.1995.tb11971.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:21+00:00
+R12215,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:21+00:00
+R12216,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:22+00:00
+R12223,10.1002/ajmg.1320600612,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:22+00:00
+R12230,10.1007/bf00210291,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:22+00:00
+R12264,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:22+00:00
+R1228,,retrieved,manual_pdf,https://web.archive.org/web/20240813023851/https://www.tara.tcd.ie/bitstream/handle/2262/106745/Feighan_Thesis2024.pdf;sequence=5,631067,242,yes,0,fbbdbeb4d260a49b9c0649d15336609a04666905ff41665de9abd8a1cb6720eb,epmc:no id | record:500 | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:52+00:00
+R12283,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:22+00:00
+R12294,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:07:23+00:00
+R12295,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:23+00:00
+R1231,10.1016/j.jpag.2024.01.158,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:41:05+00:00
+R12319,10.1136/jmg.32.3.181,retrieved,manual_pdf,https://web.archive.org/web/20190222065245/http://pdfs.semanticscholar.org/3308/64095e42294a8fdf1f984b9d746e8ff744ff.pdf,27118,5,yes,2,fde00528a8dc790f1fb927910298411d241de1ab7a79da4596310899b98fa1d5,pmc:PMC1050313 no body | unpaywall:nothing new | openalex:no pdf link | openalex:no pdf link | europepmc_render:blocked | record:blocked | core:none; core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:52+00:00
+R12322,10.1007/978-1-4615-7384-5_9,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:404 | core:none,2026-12-23T04:07:23+00:00
+R12376,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:23+00:00
+R12433,10.1007/bf02253290,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:07:23+00:00
+R12445,10.1111/j.1365-4362.1994.tb01024.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:23+00:00
+R12453,10.1176/jnp.6.1.23,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:23+00:00
+R1251,10.1111/cch.13289,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:05+00:00
+R1253,10.1111/jir.13123,retrieved,core_fulltext,https://core.ac.uk/works/157240032,71756,,yes,2,668672b1c48018127170749d30fb60b5b525118930b221e40e736dad85b7a1bc,epmc:no pmcid | openalex:blocked | openalex:network | core:ok,2026-12-23T03:41:06+00:00
+R12541,10.1111/j.1365-2788.1993.tb01290.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:07:23+00:00
+R12635,10.1007/978-3-642-84283-2_14,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:24+00:00
+R12637,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:24+00:00
+R12649,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:24+00:00
+R12653,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:24+00:00
+R12661,10.1007/978-3-642-84283-2_24,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:24+00:00
+R12675,10.1097/00004583-199211000-00023,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:no pdf link | core:none,2026-12-23T04:07:25+00:00
+R12687,10.1007/978-3-642-84283-2_17,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:25+00:00
+R12696,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:25+00:00
+R12729,10.1111/j.1469-8749.1992.tb11442.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:07:26+00:00
+R12741,10.1007/978-3-642-84283-2_16,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:26+00:00
+R12777,10.1007/978-3-642-84283-2_25,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:26+00:00
+R1279,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:06+00:00
+R12802,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:none,2026-12-23T04:07:26+00:00
+R1281,10.1016/j.jaac.2024.07.789,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:blocked | openalex:no pdf link | core:none | unpaywall:blocked | unpaywall:no pdf link,2026-12-23T03:41:06+00:00
+R1282,10.26190/unsworks/30386,retrieved,core_fulltext,https://core.ac.uk/works/161327035,325839,,yes,3,6ee4ea72db42f8abc9bdd1ecf506324dfd105988df5c3f52c402d3b4be0f0920,epmc:no pmcid | openalex:no pdf link | openalex:no pdf link | openalex:no pdf link | record:no pdf link | core:ok,2026-12-23T03:41:07+00:00
+R12847,10.5167/uzh-232879,not retrieved,,,0,,,3,,pmc:PMC1686452 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | landing:blocked | core:none; core:none,2026-12-23T04:07:27+00:00
+R12871,10.11501/3056483,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:27+00:00
+R12883,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:none,2026-12-23T04:07:27+00:00
+R12885,10.1002/ajmg.1320370122,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:28+00:00
+R12903,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:28+00:00
+R1292,10.1186/s13023-024-03035-x,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10848374/fullTextXML,57583,,yes,,643a940b5b4d020e8f1198dabe73aac2a59c77c14d35f27a496f9aeac48ff8fd,epmc:PMC10848374 ok,2026-12-23T03:41:08+00:00
+R12933,10.1007/bf01883167,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:28+00:00
+R12941,10.1136/adc.65.1.112,not retrieved,,,0,,,3,,pmc:PMC1792401 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | openalex:blocked | europepmc_render:blocked | core:none,2026-12-23T04:07:28+00:00
+R12949,10.1111/j.1365-2214.1990.tb00661.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:28+00:00
+R1297,10.1016/j.endien.2024.11.011,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:41:08+00:00
+R12981,10.1177/014107688908200108,not retrieved,,,0,,,2,,pmc:PMC1291957 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | core:none,2026-12-23T04:07:28+00:00
+R12991,10.1111/j.1440-1754.1989.tb01412.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:28+00:00
+R13028,,not retrieved,,,0,,,0,,epmc:no pmcid | core:none,2026-12-23T04:07:29+00:00
+R13056,10.1007/978-1-4684-0316-9_17,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:404 | landing:no pdf link | core:none,2026-12-23T04:07:29+00:00
+R13069,10.1097/00008486-198807000-00006,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:29+00:00
+R13097,10.1007/978-1-4612-3854-6_3,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:30+00:00
+R13101,10.1007/978-1-4684-0316-9_20,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:30+00:00
+R13118,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:07:30+00:00
+R13137,10.1111/j.1469-8749.1987.tb02129.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:30+00:00
+R13143,10.11575/prism/12655,retrieved,pdf,https://ucalgary.scholaris.ca/bitstreams/b220ef97-1d2c-4aa6-8fb4-990f2a7b3a82/download,412948,302,yes,3,fb8074d81b7c699d7062ae784bb1d4677bad4300b6007d7672582ab169708e57,epmc:no pmcid | unpaywall:nothing new | openalex:pdf ok,2026-12-23T04:07:30+00:00
+R13163,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:07:30+00:00
+R13175,10.1016/s0079-6123(08)60216-2,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | record:no pdf link | core:none; core:none,2026-12-23T04:07:31+00:00
+R13178,10.1002/ajmg.1320280413,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:32+00:00
+R13180,10.1002/ajmg.1320280415,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:32+00:00
+R13192,10.1002/ajmg.1320230307,not retrieved,,,0,,,2,,pmc:PMC5494992 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | core:none,2026-12-23T04:07:32+00:00
+R13204,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:07:32+00:00
+R13240,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:33+00:00
+R13284,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:07:33+00:00
+R13288,10.1203/00006450-198404001-00609,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:33+00:00
+R13332,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:33+00:00
+R13347,10.1007/bf00292367,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:33+00:00
+R13384,10.1016/s0005-7894(82)80015-4,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:07:33+00:00
+R13438,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:none,2026-12-23T04:07:34+00:00
+R13459,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:34+00:00
+R13544,,retrieved,core_fulltext,https://core.ac.uk/works/24042491,159860,,yes,2,1f90942572adc6a3a366e1cba3d2cfc41a703f5384d361cb1d1ff5b59ad22b58,epmc:no id | openalex:202 | openalex:202 | record:blocked | core:ok,2026-12-23T05:30:55+00:00
+R13554,10.1203/00006450-197802000-00038,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:07:34+00:00
+R13604,10.1016/s0022-3476(76)80926-2,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:07:35+00:00
+R13619,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:07:35+00:00
+R13691,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:07:36+00:00
+R13695,10.1111/j.1365-2788.1971.tb01137.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:07:41+00:00
+R13706,10.1111/j.1469-8749.1970.tb02399.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:07:41+00:00
+R13715,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:none,2026-12-23T04:07:42+00:00
+R1374,10.1111/cge.14477,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:09+00:00
+R1377,10.1111/jir.13147,not retrieved,,,0,,,0,,epmc:no pmcid | landing:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:10+00:00
+R13779,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:43+00:00
+R13798,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:07:43+00:00
+R13800,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:43+00:00
+R13801,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:43+00:00
+R13806,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:43+00:00
+R13810,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/1797/files/DJMS-43-2-22.pdf,2152,1,check,0,45d0d95ac4422e3015064ff82222e5070bdf80e17bbf52e7d207357a03832224,epmc:no id | record:pdf via page | core:ok,2026-12-23T04:07:43+00:00
+R13812,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/1747/files/DJMS-44-2-19.pdf,2076,1,check,0,e130a348b5f28d2fea86baa813a168738e66c65a748bc0ef202259bb3314b897,epmc:no id | record:pdf via page | core:ok,2026-12-23T04:07:43+00:00
+R13813,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/2230/files/DJMS-46-2-44.pdf,1750,1,check,0,d2a6d2ce30e48847c2739a21b8049b444640e8022398e1ada15a03f0c7fb8a85,epmc:no id | record:pdf via page | core:ok,2026-12-23T04:07:43+00:00
+R13814,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/2155/files/DJMS-45-2-43.pdf,2009,1,check,0,c10bc88dc6270d2e73659f045edce9fbe9a60aa878d4e9d2a1585ea30ffdadd7,epmc:no id | record:pdf via page | core:ok,2026-12-23T04:07:43+00:00
+R13815,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/1579/files/DJMS-42-2-19.pdf,1797,1,check,0,743d4734815165c6361b9a757f43f40b35b43e02f0998e24581066a48fa7f11e,epmc:no id | record:pdf via page | core:ok,2026-12-23T04:07:44+00:00
+R1382,10.3390/jcm13113323,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11173323/fullTextXML,37549,,yes,,afcb1f4e1a33019643e11d2aaa76627e0dec8f1de269f28c212ddaad22078cfc,epmc:PMC11173323 ok,2026-12-23T03:41:10+00:00
+R13821,,retrieved,pdf,https://kwansei.repo.nii.ac.jp/record/16177/files/60-3-6.PDF,18252,16,check,0,e8f036f417b0cbf6d1191a28be93c379444866c019be9b331607a045449fdce2,epmc:no id | record:pdf via page | core:none,2026-12-23T04:07:44+00:00
+R13823,,retrieved,pdf,https://repository.lib.tottori-u.ac.jp/record/5363/files/G11_15101B00219R.pdf,2645,3,yes,0,48da3735f85f8cc3f9af20fe77346f1b2b312b0a80f683318aaf269c6676089b,epmc:no id | record:pdf via page,2026-12-23T04:07:44+00:00
+R13833,,retrieved,pdf,https://yamanashi.repo.nii.ac.jp/record/4289/files/Nihon_Iden_Kango_15%281%29_81-94e.pdf,22531,14,check,0,87e527763dfa6e8adaeb42b27c26a782e656167549990b45bcf5fc79ad9b5dcf,epmc:no id | record:pdf via page | core:ok,2026-12-23T04:07:44+00:00
+R13834,,not retrieved,,,0,,,0,,epmc:no id | record:pdf without text | core:500 | core:none,2026-12-23T04:07:45+00:00
+R13847,,retrieved,pdf,https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2023.1168648/pdf,99745,19,yes,0,a9598871d7af7385e81cf1a9a66b8ce892c77882bfa9a1aaa38749d8fda56537,epmc:no id | record:pdf via page,2026-12-23T04:07:46+00:00
+R13851,,retrieved,pdf,https://ddd.uab.cat/pub/artpub/2020/33066107/pmc_33066107.pdf,55827,15,yes,0,ae6d341617eba59c9569319368a8b81234fa369065028a53f28c145ed4299129,epmc:no id | record:pdf via page,2026-12-23T04:07:46+00:00
+R13874,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:50+00:00
+R13884,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:50+00:00
+R13901,,not retrieved,,,0,,,0,,epmc:no id | record:202 | core:none; core:none,2026-12-23T04:07:50+00:00
+R13907,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:07:51+00:00
+R13914,,retrieved,core_fulltext,https://core.ac.uk/works/398593127,17978,,check,0,2317dc8109c7e0957b669b113a6900cc3bc315cf07f19a4362416d7b84aa7200,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:39+00:00
+R1392,10.1002/oby.23928,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC12181816/,29346,,yes,,b5a7345002b6e3f980a5fb619bf957a32e31b06b977884705864d68edfb16f37,pmc_efetch:PMC12181816 ok,2026-12-23T05:48:14+00:00
+R13921,,retrieved,core_fulltext,https://core.ac.uk/works/350074298,2172,,check,0,a5c7a086ec12e4102b924accdce440364d9c8e52c9766fec51d246793b845008,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:51+00:00
+R13922,,retrieved,core_fulltext,https://core.ac.uk/works/74924011,2172,,check,0,a5c7a086ec12e4102b924accdce440364d9c8e52c9766fec51d246793b845008,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:39+00:00
+R13923,,retrieved,core_fulltext,https://core.ac.uk/works/74923863,1812,,check,0,346d4af136524f29e7040ee528e0c6566e45394d7cbb465a5c30ac96014adaa9,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:42+00:00
+R13924,,retrieved,core_fulltext,https://core.ac.uk/works/350074035,1812,,check,0,346d4af136524f29e7040ee528e0c6566e45394d7cbb465a5c30ac96014adaa9,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:51+00:00
+R13925,,retrieved,core_fulltext,https://core.ac.uk/works/350075948,1769,,check,0,5c924be1e3b5e0cfa5ff9fede54d6686eeebacdd0262082cc47d2f8f9c658c15,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:43+00:00
+R13926,,retrieved,core_fulltext,https://core.ac.uk/works/74924751,1769,,check,0,5c924be1e3b5e0cfa5ff9fede54d6686eeebacdd0262082cc47d2f8f9c658c15,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:44+00:00
+R13927,,retrieved,core_fulltext,https://core.ac.uk/works/350075205,2034,,check,0,00a34b189e2e202a8f7caeaabf755f9055c587e5dac987656d4af1c63fb30b4d,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:46+00:00
+R13928,,retrieved,core_fulltext,https://core.ac.uk/works/74924655,2034,,check,0,00a34b189e2e202a8f7caeaabf755f9055c587e5dac987656d4af1c63fb30b4d,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:49+00:00
+R13932,,retrieved,core_fulltext,https://core.ac.uk/works/350074190,2109,,check,0,cafb02c602ad8184e87faa26d947754c6fbefb9414dbde29fd7c90c51ffd5995,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:47+00:00
+R13933,,retrieved,core_fulltext,https://core.ac.uk/works/74924037,2109,,check,0,cafb02c602ad8184e87faa26d947754c6fbefb9414dbde29fd7c90c51ffd5995,epmc:no id | record:blocked | core:ok,2026-12-23T05:35:48+00:00
+R1462,10.1093/sleep/zsae067.0631,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:11+00:00
+R1466,10.1016/j.ijpsycho.2024.112429,retrieved,manual_pdf,saved by R1 from a browser,85948,11,yes,2,5ecdc117b3287d08b1176995f779412a1b3fd49eac56c04c0e328704f4fb8adc,epmc:no pmcid | openalex:403 | openalex:no pdf link | core:none | unpaywall:403 | unpaywall:no pdf link,2026-12-24T06:00:00+00:00
+R1484,,not retrieved,,,0,,,0,,epmc:no id | record:403 | core:none,2026-12-23T03:41:13+00:00
+R1494,,retrieved,manual_pdf,https://repositorio.ulisboa.pt/server/api/core/bitstreams/1364c75c-9c49-4769-939c-a2fd53a7859a/content,91506,52,yes,0,6282dec653191a4270bc9e74b6bb98bcbfbc7a4c5e1bab67fbf6090283f82d5b,epmc:no id | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:52+00:00
+R1515,10.1101/2024.08.22.24312419,retrieved,pdf,https://www.medrxiv.org/content/medrxiv/early/2024/08/22/2024.08.22.24312419.full.pdf,50655,29,yes,2,a6e64d12030808fbf725603c1dde48200d74944ef6fc2e4feea87a514ed81ea7,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:41:15+00:00
+R1531,10.1186/s11689-024-09536-x,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11046911/fullTextXML,33439,,yes,,5763f6e9251b727117b1ce644e1bb8535a893499e9a318793798ca5229a3a06b,epmc:PMC11046911 ok,2026-12-23T03:41:16+00:00
+R1540,10.1097/mcd.0000000000000506,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:16+00:00
+R1547,10.1186/s13023-024-03385-6,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11498952/fullTextXML,27610,,yes,,640daac7e650cddd55cc9f10b9bf083d28b28db9c102ab3586bd293520b6f789,epmc:PMC11498952 ok,2026-12-23T03:41:16+00:00
+R1549,10.21203/rs.3.rs-4611289/v1,retrieved,pdf,https://ojrd.biomedcentral.com/counter/pdf/10.1186/s13023-025-03560-3,41989,11,yes,6,20ba57325c58290f10b19b17519f80cda9dd9f42d79a81506a9e9eff0eb1ecac,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:41:17+00:00
+R1569,10.1111/jar.13266,retrieved,core_fulltext,https://core.ac.uk/works/422108898,32209,,yes,3,e8e88461e1161d6c0983ea206d6d2c93fd3d501df15f25a821c7b349d443dc92,epmc:no pmcid | openalex:blocked | openalex:blocked | openalex:blocked | record:blocked | core:ok,2026-12-23T03:41:17+00:00
+R1652,10.17863/cam.97021,retrieved,manual_pdf,saved by R1 from a browser,583839,398,yes,1,e43b704709da0510a7f60917f72503130eda4228ac54edd9a5bec42e50601a53,epmc:no pmcid | openalex:503 | record:503 | core:none | unpaywall:no OA location,2026-12-24T06:00:01+00:00
+R1660,10.23736/s2724-5276.22.07036-7,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:18+00:00
+R1670,10.1002/bin.1957,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:blocked | openalex:blocked | core:none | unpaywall:blocked | unpaywall:blocked,2026-12-23T03:41:18+00:00
+R1671,10.1177/10983007231200535,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:blocked | openalex:blocked | core:none | unpaywall:blocked | unpaywall:blocked,2026-12-23T03:41:18+00:00
+R1690,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:19+00:00
+R1691,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:20+00:00
+R1721,10.1016/j.jval.2022.08.004,not retrieved,,,0,,,1,,epmc:no pmcid | openalex:no pdf link | core:none | unpaywall:no pdf link,2026-12-23T03:41:20+00:00
+R1737,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T03:41:21+00:00
+R1748,10.21203/rs.3.rs-3092957/v1,retrieved,pdf,https://ojrd.biomedcentral.com/counter/pdf/10.1186/s13023-024-03045-9,68106,13,yes,8,608731d8e788f5ce0be3804310ab3624f3d2990c64e262db7c6b0d118ee862c2,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:41:21+00:00
+R1762,10.1016/j.nsa.2023.103883,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:403 | openalex:no pdf link | core:none | unpaywall:403 | unpaywall:no pdf link,2026-12-23T03:41:22+00:00
+R1769,10.4238/gmr19121,not retrieved,,,0,,,0,,epmc:no pmcid | record:404 | core:none | unpaywall:no OA location,2026-12-23T03:41:23+00:00
+R1797,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:23+00:00
+R1803,10.3390/jcm12031155,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9917981/fullTextXML,48486,,yes,,7fca9be38970b394c2d71ab0e94e290f913a2dee952e3c12c6a869b246a38a1e,epmc:PMC9917981 ok,2026-12-23T03:41:24+00:00
+R1852,10.1507/endocrj.ej22-0561,retrieved,pdf,https://www.jstage.jst.go.jp/article/endocrj/advpub/0/advpub_EJ22-0561/_pdf,37484,10,yes,2,d80f3f168183f4172333a63fd1bdc9bdeca1699ddb205ffb7d51e2a0eb1c46f6,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:41:25+00:00
+R1887,,retrieved,pdf,https://he04.tci-thaijo.org/index.php/TJP/article/download/1053/523,32881,10,yes,2,b6108b2dbee265b296e292e331b700482ed54b34756039aab1e3c5ac7b54379e,epmc:no id | openalex:pdf ok,2026-12-23T03:41:25+00:00
+R1912,10.1192/j.eurpsy.2023.1560,retrieved,pdf,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FF91395578DE01EFDCD20658CBAF7EE7/S0924933823015602a.pdf/div-class-title-psychiatric-comorbidity-in-a-sample-of-patients-with-cognitive-behavioral-minority-disease-div.pdf,6172,1,yes,4,0b31d16f780e04f01121dab6c232de79dac946c5a4539443ec23b12b8d088c59,pmc:PMC10479811 no body | openalex:pdf ok,2026-12-23T03:41:25+00:00
+R1922,10.1210/clinem/dgad014,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10271219/fullTextXML,33568,,yes,,d7d24ca3158000d919a4cc52c1b5032773dfd09ab8facfd711dc0ddd7649d481,epmc:PMC10271219 ok,2026-12-23T03:41:25+00:00
+R1960,10.5070/d329260784,retrieved,core_fulltext,https://core.ac.uk/works/151380781,7876,,yes,4,919a68bd7ac70509960297bb10cbc6333573d459fbbfd169c94aae60186c139f,epmc:no pmcid | openalex:403 | openalex:403 | openalex:403 | openalex:403 | record:403 | core:ok,2026-12-23T03:41:26+00:00
+R1962,,retrieved,core_fulltext,https://core.ac.uk/works/303092252,1141922,,yes,0,2f9babd0f39363b6bc87beec07f137614c1528a97391d1cf00dcfc52c6e225c9,epmc:no id | record:blocked | core:ok | core:longest copy,2026-12-23T06:28:38+00:00
+R1968,10.1016/j.gpeds.2023.100082,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:403 | openalex:no pdf link | core:none | unpaywall:403 | unpaywall:no pdf link,2026-12-23T03:41:27+00:00
+R1974,,not retrieved,,,0,,,0,,epmc:no id | record:no pdf link | core:none,2026-12-23T03:41:28+00:00
+R1991,10.3389/fendo.2023.1183525,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10259653/fullTextXML,49485,,yes,,ed6d1953af217ea142bc3f10bb751df439bb788f90b7a096a626df5565e20adf,epmc:PMC10259653 ok,2026-12-23T03:41:28+00:00
+R2000,10.1210/clinem/dgad015,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10271225/fullTextXML,51316,,yes,,36f59f5b62c36ee9c30f0c845cc0173be05f9910b99aa10f01b3c9a0525d7fc7,epmc:PMC10271225 ok,2026-12-23T03:41:29+00:00
+R2013,10.1186/s13023-023-02633-5,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9930253/fullTextXML,30535,,yes,,2d73d264705f3162129f271c69d89e50665575bc9f3d9ce0e7ad3bd07fadd6de,epmc:PMC9930253 ok,2026-12-23T03:41:29+00:00
+R2052,10.1016/j.spen.2023.101090,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:403 | openalex:no pdf link | core:none | unpaywall:403 | unpaywall:no pdf link,2026-12-23T03:41:30+00:00
+R2053,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:30+00:00
+R2064,10.1093/ejendo/lvad084,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:blocked | openalex:blocked | core:none | unpaywall:blocked | unpaywall:blocked,2026-12-23T03:41:31+00:00
+R2071,10.3389/fendo.2023.1168648,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10402738/fullTextXML,65716,,yes,,c445d05389e51da1dc105ebed0f1525edd89782ed9c3a78594237181c0ead56e,epmc:PMC10402738 ok,2026-12-23T03:41:31+00:00
+R2137,10.1352/1944-7558-127.3.266,not retrieved,,,0,,,0,,epmc:no pmcid | landing:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:31+00:00
+R2140,10.1352/1944-7558-127.3.264,not retrieved,,,0,,,0,,epmc:no pmcid | landing:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:32+00:00
+R2157,10.3389/fped.2022.746311,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8885721/fullTextXML,40433,,yes,,25f8dd838f5d9fb0d24a0e3fbd10ef6d0b37b20f0c44b45c7294f11575888286,epmc:PMC8885721 ok,2026-12-23T03:41:33+00:00
+R2193,10.1007/978-3-030-98171-6_1,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:41:34+00:00
+R2197,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:36+00:00
+R2200,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:37+00:00
+R2201,10.1002/ajmg.a.62928,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC9548494/,32036,,yes,,fa63ca28813ed921f21728f0ac9746918faef4a32de2a535c27ffe38f7cc2e13,pmc_efetch:PMC9548494 ok,2026-12-23T05:48:41+00:00
+R2223,10.1007/s00431-022-04439-2,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9110445/fullTextXML,34217,,yes,,b62822d98e7d0978f84bcb6c35a4b7974096500ba5c70a10cdab03b4b9ca0b7d,epmc:PMC9110445 ok,2026-12-23T05:48:41+00:00
+R2225,10.1016/j.medcli.2021.07.015,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:41:38+00:00
+R2239,10.1186/s13023-022-02470-y,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9419314/fullTextXML,26231,,yes,,c563b44696fc31cac5940dc9910471193162bf27ea4e7cf2277639b60e8198b5,epmc:PMC9419314 ok,2026-12-23T03:41:39+00:00
+R2240,10.1016/j.jpsychires.2021.11.024,retrieved,pdf,https://www.medrxiv.org/content/medrxiv/early/2021/05/09/2021.05.06.21256730.full.pdf,47861,20,yes,2,3d85778db776dd8ca2b579d53ce4f61e82760a749ab665e69440500af7ebde5a,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:41:39+00:00
+R2241,10.1101/2022.07.18.22277235,retrieved,pdf,https://www.medrxiv.org/content/medrxiv/early/2022/07/19/2022.07.18.22277235.full.pdf,45405,20,yes,2,fab0af20fc2452b50d2fcbae22bbd4eedf80d890c90841dc3e4128ef13e75298,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:41:40+00:00
+R2253,10.1002/ajmg.a.62671,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:40+00:00
+R2263,10.3389/fpsyt.2022.863999,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9175568/fullTextXML,53902,,yes,,5af894751cc592064130266783045ca907ffc8852d719bdd30f6a599d2cbf135,epmc:PMC9175568 ok,2026-12-23T03:41:41+00:00
+R2288,10.3390/jcm11051433,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8911114/fullTextXML,30758,,yes,,9fc117a8d56f087428c7806b772033447a42c7d7ca44e7d2c2ace03a44187638,epmc:PMC8911114 ok,2026-12-23T05:48:41+00:00
+R2298,10.1007/978-3-030-98171-6_23,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:41:42+00:00
+R2310,10.1530/endoabs.81.p77,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:42+00:00
+R2314,,retrieved,pdf,https://repositori.urv.cat/repositori/getDocument/TFM%3A1410?ds=Memòria&mime=application/pdf,2244,2,yes,2,96e3bbcc8b0b357ea379e9da371d0113eff4f8d0da7313a4ced7ca4b9a7ead9f,epmc:no id | openalex:pdf ok,2026-12-23T03:41:43+00:00
+R2318,10.1007/978-3-030-98171-6_10,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:41:44+00:00
+R2332,10.1038/s41398-022-02014-9,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC9187685/,48188,,yes,,e13d86f8478d74eb15835c53a1a5cf81ae502af8df0f4710c49c39c584058c96,pmc_efetch:PMC9187685 ok,2026-12-23T03:41:44+00:00
+R2369,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:45+00:00
+R2370,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:45+00:00
+R2371,10.3343/alm.2022.42.1.79,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8368237/fullTextXML,22358,,yes,,78a5a3458a5d4b1984c5f9e9fb3e03f5a4b79a5f78c986a4a08adccd65939947,pmc_efetch:PMC8368237 ok,2026-12-23T05:48:41+00:00
+R2373,10.1007/s10882-022-09876-3,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:41:45+00:00
+R2384,10.1007/978-3-030-67929-3_77-1,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:41:47+00:00
+R2396,10.21856/j-pep.2022.1.06,retrieved,pdf,https://www.jpep.endocrinology.org.ua/index.php/1/article/download/918/756,22655,8,yes,2,ffa319bf4b0b8b9781a1928376836ae167c5bbe65c9a80c4dcb770fb849eb4e1,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:41:47+00:00
+R2399,10.1038/s41598-022-09096-x,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8956576/fullTextXML,33286,,yes,,ef41801d33181db62fc771868af2876a419eb8970214e54b29d3637700b969dc,epmc:PMC8956576 ok,2026-12-23T03:41:48+00:00
+R2419,10.1002/ajmg.a.62901,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC9474715/,30815,,yes,,f790a33fafcb22db7c3837e21f34ebdacf74d9a641c95c8ac2d5fed3b47fa370,pmc_efetch:PMC9474715 ok,2026-12-23T05:48:47+00:00
+R2421,10.1007/s10803-021-05265-5,not retrieved,,,0,,,1,,epmc:no pmcid | openalex:blocked | record:no pdf link | core:none; core:none | unpaywall:blocked,2026-12-23T03:41:48+00:00
+R2426,10.3390/jcm11092572,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9104315/fullTextXML,26878,,yes,,73b6ceeaa4360f3dc43ede6f815de185a190e80c769b6a27140fa06a8e5b2c00,epmc:PMC9104315 ok,2026-12-23T03:41:49+00:00
+R2468,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:49+00:00
+R2470,10.3390/jpm12060858,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9225470/fullTextXML,35829,,yes,,be39c45a49ebda188edc3f205643f25f5a4796f90946667633eec0bbf0561d7b,epmc:PMC9225470 ok,2026-12-23T03:41:51+00:00
+R2475,10.3389/fpsyt.2022.868536,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9043455/fullTextXML,44601,,yes,,0c76d066cb0d0f2e2e6fd6ff71484ef8b8534dd01fbfa7269a7dcc5c996204ef,epmc:PMC9043455 ok,2026-12-23T03:41:52+00:00
+R2485,10.1515/jpem-2021-0555,not retrieved,,,0,,,0,,epmc:no pmcid | record:202 | core:none | unpaywall:no OA location,2026-12-23T03:41:52+00:00
+R2501,,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC9759176/,84926,,yes,0,e6a0935a371b337bd9a8d6cc830a0705bfe9f85791d1e242993dd7de7655b950,epmc:no id | record:blocked | core:ok | complete text found on 2026-12-24,2026-12-23T19:26:14+00:00
+R2502,10.1210/jendso/bvac150.964,retrieved,manual_pdf,saved by R1 from a browser,3597,2,yes,3,209ec3c1e142f3d164aec722160edf3f771d57057dbb79ff87770aa67a5ab4c3,pmc:PMC9625281 no body | openalex:blocked | openalex:blocked | openalex:blocked | europepmc_render:blocked | core:none | unpaywall:blocked | unpaywall:blocked | unpaywall:no pdf link,2026-12-24T06:00:01+00:00
+R2525,10.1530/endoabs.81.p155,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:41:54+00:00
+R2526,10.3390/jcm11144033,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9323859/fullTextXML,75947,,yes,,63d34feeea52a45dfc1733ef9879cfb634234c99a82a303be4af470e7a6e23be,epmc:PMC9323859 ok,2026-12-23T05:49:00+00:00
+R2529,10.3390/ijerph192316330,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9740001/fullTextXML,29159,,yes,,7b7249e3fbd4dc8cdfd4608356a62e49cf94a05d510f95f8c5a72ba92f51da98,epmc:PMC9740001 ok,2026-12-23T05:49:00+00:00
+R2536,10.1352/1944-7558-127.3.249,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/5153/files/32203-K820-A.pdf,63648,37,yes,2,4923e6f4b8137f3bf433d2f25c85e0d01f69e43ea1b713c72a2d5322d09ad73b,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:41:56+00:00
+R2550,10.1002/ajmg.a.62662,retrieved,manual_pdf,saved by R1 from a browser,35149,7,yes,0,0bdd4a9241db099164e5f940d2a59965d634d62e4ef33c0f73e9da4eaf4a3b58,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-28T08:13:39+00:00
+R2608,10.1007/978-3-030-98171-6_12,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:41:57+00:00
+R2616,10.1210/jendso/bvac150.074,not retrieved,,,0,,,3,,pmc:PMC9624606 no body | openalex:blocked | openalex:blocked | openalex:no pdf link | europepmc_render:blocked | core:none | unpaywall:blocked | unpaywall:blocked | unpaywall:pdf blocked,2026-12-23T03:41:58+00:00
+R2626,10.1038/s41598-022-08898-3,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8943009/fullTextXML,27315,,yes,,b539454a212b2eeb468945f4071f92e7e6a7e0c5296f08de1726e46fe26dfbc3,epmc:PMC8943009 ok,2026-12-23T03:41:59+00:00
+R2633,10.1186/s13052-022-01319-1,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9308266/fullTextXML,31464,,yes,,64fdc359bcdd607ffbbd482ecff95c8acf854c80aa3ae962f7ee704dcfdb203d,epmc:PMC9308266 ok,2026-12-23T03:41:59+00:00
+R2662,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:41:59+00:00
+R2663,10.70675/7abf5a7fz5e28z4440zb34dzb8dd504813b4,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:42:00+00:00
+R2680,10.1097/yct.0000000000000722,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:42:00+00:00
+R2693,10.1007/s10508-021-01934-9,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:42:00+00:00
+R2724,10.1007/s10803-020-04504-5,retrieved,pdf,https://pure-oai.bham.ac.uk/ws/files/94969857/bull_2020_skin_picking_PWS_ACCEPTED.pdf,83855,44,yes,2,06d6f65782c2d982fd13d80cce3040175d21ff6ccef37a265aa3d742d6b90121,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:42:02+00:00
+R2727,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:42:02+00:00
+R2748,10.3390/jcm10225310,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8625265/fullTextXML,33507,,yes,,ccbb683acb9edec281f415181e4af6b2622f70b9116128b2714312ce74cba2fc,epmc:PMC8625265 ok,2026-12-23T03:42:03+00:00
+R2749,10.3390/jcm10092007,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8125854/fullTextXML,46589,,yes,,9eda284489ae1da2ed441683ea4df04c9ae16821b50be5040a5b1993db8946b6,epmc:PMC8125854 ok,2026-12-23T03:42:04+00:00
+R2755,10.3390/jcm10163555,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8396837/fullTextXML,25498,,yes,,985be9fa199b68466bf5816bd757c8ae341e2f3ac1f30ef85572d511c927a887,epmc:PMC8396837 ok,2026-12-23T03:42:05+00:00
+R2756,10.1186/s13023-021-01949-4,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8294211/fullTextXML,21680,,yes,,ee06b6eec1a99624b066242c4f0daee3a30e5afd65ea80bbe5fc09eaf27005eb,epmc:PMC8294211 ok,2026-12-23T03:42:05+00:00
+R2766,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:42:06+00:00
+R2769,,retrieved,core_fulltext,https://core.ac.uk/works/143639052,417174,,yes,0,a689e461ea1a6b21d2ddfa0c9ce8cb4187d3c122df20a57fe91aa959535af420,epmc:no id | record:blocked | core:ok,2026-12-23T03:42:06+00:00
+R2771,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:42:07+00:00
+R2777,10.1016/j.jcjd.2021.09.058,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:42:08+00:00
+R2789,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:42:08+00:00
+R2793,10.1016/b978-0-12-819641-0.00094-3,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:42:08+00:00
+R2799,10.3390/brainsci11081045,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8391179/fullTextXML,26372,,yes,,8f08427db83f5b5dce9c848edd46001f043bc53aa4c4f771f212353a6d97fd3b,epmc:PMC8391179 ok,2026-12-23T03:42:09+00:00
+R2821,10.3390/genes12020152,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7912498/fullTextXML,82144,,yes,,b7aed1c59b08c80b36622e09caa1f6cfbac77f1f300cd142bbfc08929fc61dbc,epmc:PMC7912498 ok,2026-12-23T03:42:09+00:00
+R2868,10.1002/ajmg.a.62101,retrieved,manual_pdf,saved by R1 from a browser,38518,7,yes,0,f2a185fa83cdfb347ee55564db7b11fa9f9e241e0947862768aa42f6d4600d58,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-28T08:13:39+00:00
+R2870,10.1016/j.jpsychires.2020.11.006,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:42:14+00:00
+R2896,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:42:16+00:00
+R2909,10.1371/journal.pone.0248739,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7993772/fullTextXML,52198,,yes,,176b0faf6d25e105e5bb30d75e4936326192e9f7ead06288ae9a09d678417bdd,epmc:PMC7993772 ok,2026-12-23T03:42:17+00:00
+R2925,10.3389/fnut.2021.587974,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7933553/fullTextXML,33307,,yes,,f8ceddb264c1305dd34ce028c5b1e80e750f9db6105462d6daaf9964d8646ae9,epmc:PMC7933553 ok,2026-12-23T03:42:17+00:00
+R2928,10.1007/s00787-020-01568-7,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8140962/fullTextXML,36650,,yes,,cbf457bbf1742d90f67803aedbcdfea484457db262a36eb501445c290e4ffa98,epmc:PMC8140962 ok,2026-12-23T03:42:18+00:00
+R2975,10.1111/apa.15738,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:42:18+00:00
+R2985,10.23937/2643-4571/1710030,retrieved,pdf,https://clinmedjournals.org/articles/ijrdd/international-journal-of-rare-diseases-and-disorders-ijrdd-4-030.pdf?jid=ijrdd,42840,9,yes,2,74cee31c07ed2a31147877ee8b35cd3ee3500c316fa5af9baae2e2885581e30e,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:42:20+00:00
+R2988,10.3390/jcm10204746,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8541437/fullTextXML,41668,,yes,,2e0366e66ccaa03ecc1e555d4532ad6c4b44085b9e2fe56ddf49fd99fa326062,epmc:PMC8541437 ok,2026-12-23T03:42:21+00:00
+R2992,10.1186/s13023-021-01833-1,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8097667/fullTextXML,17938,,yes,,9aab11b32766f31833f16ed8b8f7996bf13f22170123d52aef6d8e0d852339d6,epmc:PMC8097667 ok,2026-12-23T03:42:21+00:00
+R3034,10.1016/j.jval.2021.04.1045,not retrieved,,,0,,,1,,epmc:no pmcid | openalex:no pdf link | core:none | unpaywall:no pdf link,2026-12-23T03:42:22+00:00
+R3040,10.1186/s12888-021-03436-3,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8422732/fullTextXML,38629,,yes,,92ac970d15a3f01648f90446f6f2c080e06fd9f9446455107e3e1121c8e03c0c,epmc:PMC8422732 ok,2026-12-23T03:42:23+00:00
+R3041,10.3390/jcm10153250,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8347981/fullTextXML,38586,,yes,,56e66cd6e13990da7f7ed984aca50f2baf4f2da44f422078a0f0568007adfbe0,epmc:PMC8347981 ok,2026-12-23T03:42:24+00:00
+R3042,10.3390/jcm10194361,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8509256/fullTextXML,69517,,yes,,a1600f711cb94e630507f88a1c3ae346edb7e953fa339c29de498c6cf4f5904e,epmc:PMC8509256 ok,2026-12-23T03:42:27+00:00
+R3043,10.3390/jcm10245781,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8707541/fullTextXML,49117,,yes,,594c73821e272b98c628748901264beeb9c5e2cd758bcc6d13f359610c5fdf90,epmc:PMC8707541 ok,2026-12-23T05:49:26+00:00
+R3045,10.1210/jendso/bvab048.1741,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:blocked | openalex:blocked | core:none; core:none | unpaywall:blocked | unpaywall:blocked,2026-12-23T03:42:30+00:00
+R3046,10.3390/jcm10173804,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8432005/fullTextXML,46991,,yes,,de36b5192194aed6d9323a3de499bd2c3270decabb53b7561fb92da5f49fc069,epmc:PMC8432005 ok,2026-12-23T05:49:26+00:00
+R3052,10.3390/brainsci11020250,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7922059/fullTextXML,26334,,yes,,7d7f1c261763327665f6e367c34c825b24a810c6498c650cf2cb70c818484764,epmc:PMC7922059 ok,2026-12-23T03:42:32+00:00
+R3073,10.3390/jcm10225457,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC8622899/,41270,,yes,,a160c2feccbac98f6b9fe491b9d4fbedce0144836b26a1e155081870e182394f,pmc_efetch:PMC8622899 ok,2026-12-29T06:52:59+00:00
+R3076,10.1530/ec-20-0520,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7923139/fullTextXML,27559,,yes,,613a738faceef6c1eb9f94f08ed9b04931978d0118a60f49650719cc6c7a9871,epmc:PMC7923139 ok,2026-12-23T03:42:33+00:00
+R3086,10.1210/jendso/bvab048.1403,retrieved,manual_pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC8135419.1/PMC8135419.1.pdf,6419,1,yes,3,844b6262f11fe476fbd906376811485dada15fd44b3e94b8e0409b9b188c3209,pmc:PMC8135419 no body | openalex:blocked | openalex:no pdf link | openalex:no pdf link | europepmc_render:blocked | core:none | unpaywall:blocked | unpaywall:blocked | unpaywall:blocked | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:52+00:00
+R3109,,retrieved,manual_pdf,saved by R1 from a browser,172992,96,yes,0,d10205dae5fd53232b47a9be1fedfe500892e67763fc052c690c1a0cfb89b884,epmc:no id | core:none,2026-12-24T06:00:02+00:00
+R3113,10.3390/jcm10163613,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8396901/fullTextXML,29877,,yes,,7cd62b948e559b60f980bab3d565937e1f6ec56bd6d4e548aeda59aeade725eb,epmc:PMC8396901 ok,2026-12-23T03:42:36+00:00
+R3155,10.1111/jir.12831,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8251312/fullTextXML,22927,,yes,,a0f1d22c356e7ee283381177dc04e8fdb130173c4db3d8024297b3781d83c620,epmc:PMC8251312 ok,2026-12-23T03:42:36+00:00
+R3156,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:500 | core:none,2026-12-23T03:42:37+00:00
+R3157,10.1002/ajmg.a.61915,retrieved,manual_pdf,saved by R1 from a browser,37434,7,yes,0,5fe8ae2b7a3361b2e7439c16beebe54e94ae2a717ed51ba48b365ec5f40d0bea,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-28T08:13:40+00:00
+R3162,10.1016/j.bionps.2021.100039,not retrieved,,,0,,,2,,epmc:no pmcid | openalex:403 | openalex:no pdf link | core:none | unpaywall:403 | unpaywall:no pdf link,2026-12-23T03:42:38+00:00
+R3180,10.21203/rs.3.rs-131462/v2,retrieved,pdf,https://www.frontiersin.org/articles/10.3389/fpsyt.2022.868536/pdf,67913,14,yes,9,2dd5f42793aa823fc3bec55eab29248ed2d5d536ce767e55c8eae70254751280,epmc:no pmcid | openalex:pdf ok,2026-12-23T03:42:39+00:00
+R3229,10.3390/nu12103123,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7650793/fullTextXML,39931,,yes,,5100afafb733b01a46587f7f4ef4ac8eb68c18b9832699d7ae0d9ff47df1286b,epmc:PMC7650793 ok,2026-12-23T05:49:58+00:00
+R3276,10.3390/genes11010067,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7017326/fullTextXML,28828,,yes,,649513a0fc8dda0dd5ea9c6d6df59ae4f5ecc33c233cf5d7613b0304508a862e,epmc:PMC7017326 ok,2026-12-23T05:49:58+00:00
+R3283,10.1210/jendso/bvaa046.997,retrieved,manual_pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC7209607.1/PMC7209607.1.pdf,13399,2,yes,3,494c6de69d800839483d238b75608128d4327ef2caf17c36978fb29d6bc925d6,pmc:PMC7209607 no body | openalex:blocked | openalex:blocked | openalex:blocked | europepmc_render:blocked | core:none | unpaywall:blocked | unpaywall:blocked | unpaywall:blocked | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:53+00:00
+R3301,10.16139/j.1007-9610.2020.03.018,not retrieved,,,0,,,1,,epmc:no pmcid | openalex:blocked | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:42:48+00:00
+R3309,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:500 | core:none,2026-12-23T03:42:49+00:00
+R3329,10.3760/cma.j.cn101070-20191111-01120,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:42:50+00:00
+R3334,10.13140/rg.2.2.32287.51369,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | landing:blocked | core:none | unpaywall:no OA location,2026-12-23T03:42:51+00:00
+R3351,10.1111/jir.12707,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:42:52+00:00
+R3360,10.3389/fgene.2020.579609,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC7715001/,71998,,yes,,3b138721710e4edf860a31f608e768c257d5d264c070d4400f470b8907c439b3,epmc:PMC7715001 ok,2026-12-23T05:49:58+00:00
+R3365,,retrieved,manual_pdf,saved by R1 from a browser,43751,30,yes,0,38e1ab0b1a16dd14a041303a2d02792be9cb50b4968db5cf97fad07ba81e84ab,epmc:no id | record:418 | core:none,2026-12-24T06:00:02+00:00
+R3366,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:42:55+00:00
+R3367,10.3390/genes11020204,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7074075/fullTextXML,38481,,yes,,a23178cd84916997b8cb1ff2926530f458239a51425669423c28248d99ff7dfe,epmc:PMC7074075 ok,2026-12-23T03:42:56+00:00
+R3419,10.29296/25877305-2020-03-14,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:42:58+00:00
+R3444,10.3389/fpsyt.2020.594934,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7735061/fullTextXML,28519,,yes,,43c85ca84e61a462c7c5b11ab3ffcca41f8362fad643d53b4e26135a2215f2f1,epmc:PMC7735061 ok,2026-12-23T03:42:58+00:00
+R3446,10.2147/ndt.s236034,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7027883/fullTextXML,23914,,yes,,c0aec003487637fde91aa8194ee396f84070786517bf1629c658ce327805f5e6,epmc:PMC7027883 ok,2026-12-23T03:42:58+00:00
+R3447,,not retrieved,,,0,,,2,,epmc:no id | openalex:network | openalex:network | core:none,2026-12-23T04:03:39+00:00
+R3483,10.3390/nu12092583,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7551470/fullTextXML,30947,,yes,,795c5170a168617899031f3862fbf8070ab2ef2aeec84a6fea2df192d3a03303,epmc:PMC7551470 ok,2026-12-23T03:43:00+00:00
+R3485,10.1210/jendso/bvaa046.993,retrieved,manual_pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC7208909.1/PMC7208909.1.pdf,12049,2,yes,3,19fcf1daadf3c9d3702824f0432cb43b9dd274a7406f2108726ec6a1cc652f91,pmc:PMC7208909 no body | openalex:blocked | openalex:blocked | openalex:no pdf link | europepmc_render:blocked | core:none | unpaywall:blocked | unpaywall:blocked | unpaywall:blocked | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:53+00:00
+R3497,10.3390/genes11111250,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7690822/fullTextXML,27113,,yes,,4aa2fc20fc843e74bdeb6d1384842394d0219d1aeec611e8c08c5862ea5f161a,epmc:PMC7690822 ok,2026-12-23T05:49:58+00:00
+R3536,10.1210/clinem/dgaa621,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7553248/fullTextXML,47941,,yes,,0a1b0dd018599954868926d275c9ad99a7700c0cfbc55e47392ce1f02ead1f1f,epmc:PMC7553248 ok,2026-12-23T03:43:02+00:00
+R3537,10.1210/jendso/bvaa046.587,retrieved,manual_pdf,https://pmc-oa-opendata.s3.amazonaws.com/PMC7209715.1/PMC7209715.1.pdf,12745,2,yes,3,6aca7db549993a50bcd0654a7ff39688df0439ca2f2e0453c45ddf67575ae179,pmc:PMC7209715 no body | openalex:blocked | openalex:blocked | openalex:blocked | europepmc_render:blocked | core:none; core:none | unpaywall:blocked | unpaywall:blocked | unpaywall:blocked | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:53+00:00
+R3538,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:500 | core:none,2026-12-23T03:43:03+00:00
+R3539,10.1002/ajmg.a.61968,retrieved,manual_pdf,saved by R1 from a browser,9685,2,yes,0,6fd743d3434454d8eb39b56e6187148ae3a11fdfe99ae63bc256b251403bceda,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-28T08:13:40+00:00
+R3568,10.1016/b978-0-12-814409-1.00009-4,not retrieved,,,0,,,0,,epmc:no pmcid | landing:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:43:04+00:00
+R3574,10.1016/j.ejmg.2020.104064,retrieved,pdf,https://hal.umontpellier.fr/hal-03338019v1/file/S1769721220307746.pdf,41676,29,yes,4,16d5bda378a8f202d6fe5acd0ef689440329acc41f6cf49757778003766bb7e5,epmc:no pmcid | openalex:403 | openalex:no pdf link | openalex:pdf ok,2026-12-23T03:43:04+00:00
+R3575,10.1007/s10803-019-04317-1,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7010621/fullTextXML,40960,,yes,,d3dd009c6785e4a1fe9f994c38e04df3071540ccc4d16c5f662163bf23a6824c,epmc:PMC7010621 ok,2026-12-23T03:43:05+00:00
+R3600,10.35954/sm2020.39.1.6,retrieved,pdf,https://revistasaludmilitar.uy/ojs/index.php/Rsm/article/download/83/97,22856,7,yes,1,12044920e0ac92c4113077901cde9a2ed99ec5173907bf0f0c6922c6d1867c9b,epmc:no pmcid | openalex:pdf via page,2026-12-23T03:43:05+00:00
+R3670,10.1007/s12311-020-01163-1,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7588377/fullTextXML,34809,,yes,,d28ac33d031518399d55a1b3823e2d3e6713d735f2992ece0b0eebece2e08242,epmc:PMC7588377 ok,2026-12-23T03:43:07+00:00
+R3691,10.34429/00004770,retrieved,pdf,https://yamanashi.repo.nii.ac.jp/record/4782/files/Summary_2020KD_462.pdf,2574,2,yes,1,2ddbc1a8dd360a98fc8b837b6de5a071770e0c697043bd7ae428ee60bcd2c579,epmc:no pmcid | openalex:pdf via page,2026-12-23T03:43:10+00:00
+R3700,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:43:11+00:00
+R3703,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/2175/files/DJMS-46-1-5.pdf,37646,10,yes,3,577b2e78ac7e10b1a3011819ee090179e060c81c91f35727324280084bb9e27d,epmc:no id | openalex:pdf via page,2026-12-23T03:43:12+00:00
+R3707,10.31525/ct1-nct03871751,not retrieved,,,0,,,0,,epmc:no pmcid | landing:blocked | core:none | unpaywall:no OA location,2026-12-23T03:43:13+00:00
+R3711,,not retrieved,,,0,,,0,,epmc:no id | record:404 | core:none,2026-12-23T03:43:13+00:00
+R3734,10.1016/j.jand.2019.06.082,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:43:14+00:00
+R3751,10.1016/j.nicl.2019.101664,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6412082/fullTextXML,55337,,yes,,6962ae7ad17dda7c4678b48284076293ebe48b413d15452c3f9f1b67ec405d74,row rebuilt from the saved text,2026-12-23T03:43:14+00:00
+R3770,10.3390/genes10090713,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6770999/fullTextXML,32792,,yes,,7135758e507af42429a2e108973c54ad6f1e3062a113d92c958a4312cba8a422,row rebuilt from the saved text,2026-12-23T05:50:03+00:00
+R3782,,retrieved,core_fulltext,https://core.ac.uk/works/66829996,332687,,yes,0,aaefefbb586326b6c3abc23778ac30609f97cdc40fa630becfe2e925a1a54664,epmc:no id | core:ok,2026-12-23T03:43:16+00:00
+R3798,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:43:21+00:00
+R3812,10.1016/j.fjpsy.2019.10.205,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:43:21+00:00
+R3814,10.1038/s41398-019-0597-0,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6828670/fullTextXML,32843,,yes,,ec71abb5a1c2359c22b898da4cab65e3062ab3c6833c30f3ebcfcc201a494293,row rebuilt from the saved text,2026-12-23T03:43:22+00:00
+R3837,10.1530/endoabs.63.mte14,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T03:43:23+00:00
+R3840,10.1186/s13023-019-1221-3,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6858697/fullTextXML,40014,,yes,,2e74ac75a47c3b63a812950a5ad69bfa0af57a977eb4900cd71b384dce14aa9e,epmc:PMC6858697 ok,2026-12-23T03:43:23+00:00
+R3842,10.70675/f0ccb34dz3f39z456cz8172z4b416d314ec1,retrieved,pdf,https://theses.hal.science/tel-02896490/file/2019TOU30036a.pdf,984086,416,yes,,39ce6586cc1b272c9fac1cb53774e94f740986e9b6f450d2ec8e97080ac809c6,row rebuilt from the saved text,2026-12-23T03:43:24+00:00
+R3852,10.1007/s10803-019-04152-4,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:43:25+00:00
+R3857,,retrieved,core_fulltext,https://core.ac.uk/works/303485597,724522,,yes,1,d29d97609bd6190d8c190ebe2f703f6699903ef007dc9d4804ea3f1f32f82b77,epmc:no id | openalex:blocked | core:ok,2026-12-23T03:43:27+00:00
+R3858,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:500 | core:none,2026-12-23T03:43:28+00:00
+R3867,10.1371/journal.pone.0223162,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6797185/fullTextXML,58631,,yes,,237957c906dcd76bc04d873524924a7d5fd8c2398ef80451d75140f045eb80ae,row rebuilt from the saved text,2026-12-23T03:43:29+00:00
+R3870,10.1055/s-0039-1695042,retrieved,manual_pdf,https://web.archive.org/web/20240625142025/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6824901/pdf/10-1055-s-0039-1695042.pdf,30393,8,yes,2,2fe98296c23948f99fdd2762349764ad299f363be9466490c46871caef1fc367,pmc:PMC6824901 no body | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:no pdf link | core:none | unpaywall:blocked | unpaywall:blocked | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:53+00:00
+R3877,,not retrieved,,,0,,,0,,epmc:no id | record:500 | core:none; core:none,2026-12-23T04:03:39+00:00
+R3961,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T03:43:31+00:00
+R3962,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:500 | core:none,2026-12-23T03:43:34+00:00
+R4003,10.3390/genes10070550,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6679033/fullTextXML,21308,,yes,,6f6211a525b580560816df8a40f53431389f9a1b3dc242b32033d4b69000db06,epmc:PMC6679033 ok,2026-12-23T03:43:35+00:00
+R4004,10.1007/s12519-019-00311-w,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T03:43:43+00:00
+R4031,,retrieved,core_fulltext,https://core.ac.uk/works/134084649,146950,,yes,2,2326e44fe43911d34841bdd7f947a43a891f7836a62717ed030bdac7a1d55f38,epmc:no id | openalex:403 | openalex:403 | record:blocked | core:ok,2026-12-23T03:43:44+00:00
+R4051,10.1007/s10803-018-3853-x,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC7156277/,31488,,yes,,3a2f085101228a45c4bc51bacd622a460dd4cfc8e5c7fa99e1919a4106ceca5e,row rebuilt from the saved text,2026-12-23T05:50:14+00:00
+R4054,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:500 | core:none,2026-12-23T03:43:46+00:00
+R4055,,retrieved,pdf,https://actaspsiquiatria.es/index.php/actas/article/download/223/298,38007,9,yes,,f3e3baa4d623eb3e6a4071488057b70525d75891b8580ff134884496e510fa04,row rebuilt from the saved text,2026-12-23T03:43:48+00:00
+R4071,10.1186/s13023-019-1214-2,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6829836/fullTextXML,36341,,yes,,6ebc0b28ad13f7186465a48be0bc30d4e7bbd81018c2a4526a5830992d00967c,row rebuilt from the saved text,2026-12-23T03:43:49+00:00
+R4075,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:18+00:00
+R4085,,retrieved,core_fulltext,https://core.ac.uk/works/136787379,3247,,yes,,7c7ec125939bf199024de84526e3da770f9a9d3575d6ad665ae9904b6a759e1d,row rebuilt from the saved text,2026-12-23T03:43:54+00:00
+R4086,10.1002/ajmg.a.60688,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC6349475/,32621,,yes,,4087ec50b07acad98d6986dba6ee3a3983cbfc52cc24854c153308d6056288f7,row rebuilt from the saved text,2026-12-23T05:50:33+00:00
+R4106,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:18+00:00
+R4108,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:05:18+00:00
+R4125,10.2217/cer-2019-0011,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:05:18+00:00
+R4136,10.1089/cap.2018.0102,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:18+00:00
+R4182,10.3760/cma.j.issn.1673-4912.2019.05.009,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:05:18+00:00
+R4228,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:18+00:00
+R4229,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:18+00:00
+R4230,10.34429/00004282,retrieved,pdf,https://yamanashi.repo.nii.ac.jp/record/4289/files/Nihon_Iden_Kango_15%281%29_81-94e.pdf,22531,14,check,,87e527763dfa6e8adaeb42b27c26a782e656167549990b45bcf5fc79ad9b5dcf,row rebuilt from the saved text,2026-12-23T03:44:06+00:00
+R4233,,retrieved,pdf,https://dmu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=2230&item_no=1&attribute_id=22&file_no=1,1750,1,check,,d2a6d2ce30e48847c2739a21b8049b444640e8022398e1ada15a03f0c7fb8a85,row rebuilt from the saved text,2026-12-23T03:44:06+00:00
+R4235,10.1111/jsr.26_12766,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:18+00:00
+R4242,10.1371/journal.pone.0194655.g005,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:no pdf link | core:none,2026-12-23T04:05:18+00:00
+R4243,10.5061/dryad.4775s65/1,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | core:none,2026-12-23T04:05:18+00:00
+R4266,10.6084/m9.figshare.6939386,not retrieved,,,0,,,3,,epmc:no pmcid | openalex:202 | openalex:202 | openalex:202 | record:202 | core:none | unpaywall:no OA location,2026-12-23T04:04:35+00:00
+R4267,10.1186/s11689-018-9242-0,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6091196/fullTextXML,33609,,yes,,371896c8eafac10dbcccbfdcad43bf60671bd3977721192b829db138b7561a36,row rebuilt from the saved text,2026-12-23T03:44:16+00:00
+R4268,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:04:41+00:00
+R4271,10.1186/s13023-018-0860-0,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6053704/fullTextXML,36492,,yes,,0c38c2907dd37789a802cc189b7c9892c68268b88328578a8db80e0d14c0c5fe,row rebuilt from the saved text,2026-12-23T03:44:17+00:00
+R4284,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:04:43+00:00
+R4304,10.1002/ajmg.a.38582,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC6065257/,33183,,yes,,99a310d37c5edbbe0816fa713ec76401e301b688bf18ffeec36990cde72bc686,row rebuilt from the saved text,2026-12-23T05:50:46+00:00
+R4324,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:04:45+00:00
+R4339,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:04:47+00:00
+R4369,10.70675/bb06c62fzecdbz4864z809bz7c247f59215e,retrieved,pdf,https://theses.hal.science/tel-02870623v1/file/Famelart_Nawelle.pdf,640496,281,yes,,9bd607e472cd031a81f2e2f45477f7da930ecdf2a2f8a7d5fb6525844135a386,row rebuilt from the saved text,2026-12-23T03:44:20+00:00
+R4375,,retrieved,core_fulltext,https://core.ac.uk/works/81296589,402741,,yes,,ac1d27f49e0916326f097228f438aa872dc0bc934fc90a98d34e87ed8eb3b671,row rebuilt from the saved text,2026-12-23T03:44:24+00:00
+R4376,,not retrieved,,,0,,,2,,epmc:no id | openalex:500 | openalex:403 | core:500 | core:none,2026-12-23T04:05:18+00:00
+R4443,10.1371/journal.pone.0194655,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5868812/fullTextXML,34744,,yes,,f6678baa44751b700d90294cc70f3e91bae1bd53e6bde68edff60a6034d87105,row rebuilt from the saved text,2026-12-23T03:44:26+00:00
+R4456,,retrieved,manual_pdf,https://web.archive.org/web/20240209130421/https://dash.harvard.edu/bitstream/handle/1/40050012/KOTLER-DISSERTATION-2018.pdf,263422,141,yes,1,a1ba7c99be765fa17f8861638f9ece8d61cb01ce4c9122f791d3e75efec5bd4a,epmc:no id | openalex:202 | core:none; core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:53+00:00
+R4458,10.1192/bjp.2017.7,retrieved,pdf,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D5ED7B073E5E7C711F04729F67906E9/S0007125017000071a.pdf/div-class-title-brain-stem-serotonin-transporter-availability-in-maternal-uniparental-disomy-and-deletion-prader-willi-syndrome-div.pdf,13999,2,yes,,915e7665a8db950cf23fcdd6617b9e2735654d2b13ae72ffcbdd1f5c6e35bb3b,row rebuilt from the saved text,2026-12-23T03:44:27+00:00
+R4484,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:04:55+00:00
+R4487,10.1111/cge.13142,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC5828945/,33686,,yes,,e3283f66cb87171a849ebc480a079b6df50f0f376bff9434df7191de3cf273e9,row rebuilt from the saved text,2026-12-23T05:50:53+00:00
+R4488,10.1038/gim.2017.92,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5756527/fullTextXML,22688,,yes,,a604e68db16fd35e2cbbe3c6871f29d2c38bf505f93e3131e48b8bdc124e638e,row rebuilt from the saved text,2026-12-23T05:50:53+00:00
+R4527,10.1016/j.ridd.2017.12.020,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/2260/files/32203-K719-S.pdf,5990,5,yes,,f43a59bfef0efe97de4a160aed9a454fc57845e32ace78201f43b340616f453c,row rebuilt from the saved text,2026-12-23T03:44:30+00:00
+R4536,10.1016/j.ando.2018.06.111,not retrieved,,,0,,,0,,epmc:no pmcid | record:no pdf link | core:none | unpaywall:no OA location,2026-12-23T04:04:59+00:00
+R4537,10.1530/ec-18-0089,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5952243/fullTextXML,34621,,yes,,d8ba9420ee201c6626b0e13e2ae3bfe732cbe89175059a570c0948b110357ff5,row rebuilt from the saved text,2026-12-23T03:44:32+00:00
+R4544,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:00+00:00
+R4546,10.1530/endoabs.56.p825,not retrieved,,,0,,,0,,epmc:no pmcid | record:blocked | core:none | unpaywall:no OA location,2026-12-23T04:05:01+00:00
+R4571,10.1002/ajmg.a.40480,retrieved,pdf,https://pure-oai.bham.ac.uk/ws/files/54069153/Rice_2018_temper_outbursts_PWS_ACCEPTED.pdf,55377,34,yes,,c9141caa5294038ce65da47993c5e43456080c25bf6e4ff2dfda4cce1ec7a699,row rebuilt from the saved text,2026-12-23T03:44:34+00:00
+R4583,10.1007/s10803-017-3319-6,retrieved,pdf,https://research-repository.griffith.edu.au/server/api/core/bitstreams/22ec50c3-058c-579d-bc27-5159b44f9192/content,26122,16,yes,,cd4e78906ac1d943cee5aeb78b8ce101437febb0cf694337939f99757786f951,row rebuilt from the saved text,2026-12-23T03:44:35+00:00
+R4584,,not retrieved,,,0,,,1,,epmc:no id | openalex:no pdf link | core:none,2026-12-23T04:05:18+00:00
+R4592,10.1002/ajmg.a.40665,retrieved,manual_pdf,saved by R1 from a browser,55442,9,yes,0,6207cdc53a259fb80c796c3698a7636f8315b5e2525f312a9ec7032514e159d0,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R4608,10.1530/endoabs.56.p688,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:18+00:00
+R4609,10.1055/s-0038-1674566,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:no pdf link | core:none,2026-12-23T04:05:18+00:00
+R4634,10.1002/ajmg.a.38525,retrieved,manual_pdf,saved by R1 from a browser,35480,7,yes,0,d3890d43b144f2c01103f433d7c7fdad56499f402283d0d0ec6a1a785852c4bc,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R4657,,retrieved,core_fulltext,https://core.ac.uk/works/405693470,280445,,yes,0,4d48cec6a325b8139ee4944cfe99ed88b77bfd59c4061ba1ad29058086b9e87d,epmc:no id | record:network | core:ok,2026-12-23T04:47:22+00:00
+R4705,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:19+00:00
+R4706,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:19+00:00
+R4707,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/2155/files/DJMS-45-2-43.pdf,2009,1,check,,c10bc88dc6270d2e73659f045edce9fbe9a60aa878d4e9d2a1585ea30ffdadd7,row rebuilt from the saved text,2026-12-23T03:44:42+00:00
+R4708,,retrieved,core_fulltext,https://core.ac.uk/works/350075205,2034,,check,0,00a34b189e2e202a8f7caeaabf755f9055c587e5dac987656d4af1c63fb30b4d,epmc:no id | core:ok,2026-12-23T04:16:06+00:00
+R4710,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:19+00:00
+R4714,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:19+00:00
+R4733,,not retrieved,,,0,,,2,,epmc:no id | openalex:network | openalex:no pdf link | record:blocked | core:none,2026-12-23T04:05:19+00:00
+R4734,10.21037/16646,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:no pdf link | openalex:blocked | landing:404 | core:none,2026-12-23T04:05:20+00:00
+R4756,10.3390/ijms18030517,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5372533/fullTextXML,44120,,yes,,be6832fba4ec2b4ba611059d319ccb84590766f84994fe0ee8aab6a8ec1bd11c,row rebuilt from the saved text,2026-12-23T03:46:29+00:00
+R4783,10.1038/gim.2016.178,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5435554/fullTextXML,28207,,yes,,b1313d99f38d8a84312f6efe6cf192d01ca3b619ede3c188448e01c59d840101,row rebuilt from the saved text,2026-12-23T05:50:53+00:00
+R4835,10.1186/s11689-017-9200-2,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5458479/fullTextXML,49608,,yes,,40cfdcfde7e4ffd4c62c7d97c41493aaebf0ef9212ddd8379d9c0da1cbfe66f7,row rebuilt from the saved text,2026-12-23T03:46:30+00:00
+R4845,10.1016/j.chest.2017.04.066,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:20+00:00
+R4857,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:20+00:00
+R4882,10.1111/jir.12368,retrieved,pdf,https://pureadmin.qub.ac.uk/ws/files/124763202/Haig_Woodcock_development_of_resistance_to_change_PWS_ACCEPTED_20170201.pdf,58361,21,yes,,57ad779330c275a41256b0cbaad53ebce28a0dece9d9d288aa27e81fb188a214,row rebuilt from the saved text,2026-12-23T03:46:35+00:00
+R4884,10.1038/ijo.2017.139,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:20+00:00
+R4899,10.1155/2017/4615451,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5758853/fullTextXML,30614,,yes,,58ac8c084a9694d784453dada7610948a0dd0b349aa2ef687c95c0bccbf56670,row rebuilt from the saved text,2026-12-23T03:46:35+00:00
+R4928,10.1055/s-0037-1601143,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:20+00:00
+R4954,10.1093/schbul/sbx052,retrieved,oa_html,https://pmc.ncbi.nlm.nih.gov/articles/PMC5581891/,50535,,yes,2,32429c9030695f3117a1aa23efb08afd33f2bfc17c5f7dfa376a490ca2a778c1,pmc:PMC5581891 no body | unpaywall:nothing new | openalex:blocked | openalex:html ok,2026-12-23T04:05:20+00:00
+R4986,10.1002/ajmg.a.38160,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC5828021/,29092,,yes,,cf7645f08abc9bda616feb8fd1e21aaf4fa45c21d54040dc1ce03cfd544925a8,row rebuilt from the saved text,2026-12-23T05:50:57+00:00
+R5002,10.4172/2378-5756-c1-021,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:05:21+00:00
+R5006,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:21+00:00
+R5061,10.1007/s12098-017-2386-1,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:22+00:00
+R5079,10.1016/j.eurpsy.2017.03.007,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:24+00:00
+R5096,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/1747/files/DJMS-44-2-19.pdf,2076,1,check,,e130a348b5f28d2fea86baa813a168738e66c65a748bc0ef202259bb3314b897,row rebuilt from the saved text,2026-12-23T03:48:16+00:00
+R5122,10.13140/rg.2.2.13375.61604,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | landing:blocked | core:none,2026-12-23T04:05:24+00:00
+R5163,,retrieved,core_fulltext,https://core.ac.uk/works/74924037,2109,,check,,cafb02c602ad8184e87faa26d947754c6fbefb9414dbde29fd7c90c51ffd5995,row rebuilt from the saved text,2026-12-23T03:48:21+00:00
+R5169,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:24+00:00
+R5187,10.1016/j.jaac.2016.09.339,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:24+00:00
+R5189,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:24+00:00
+R5191,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:25+00:00
+R5202,10.7363/060110,retrieved,pdf,https://jpnim.com/index.php/jpnim/article/download/060110/393,71150,18,yes,,9281e4c923ddef926057f010d534060cb3aed69b74cf45503592427350da8d0b,row rebuilt from the saved text,2026-12-23T03:48:37+00:00
+R5241,10.1530/endoabs.41.gp126,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | core:none,2026-12-23T04:05:25+00:00
+R5242,,not retrieved,,,0,,,0,,epmc:no id | record:no pdf link | core:500 | core:none,2026-12-23T04:05:25+00:00
+R5259,10.1111/jir.12288,retrieved,manual_pdf,saved by R1 from a browser,50649,12,yes,0,aef6dfea2cdccfa944277849cbf88298217c20dbd5a30ec38455fe53fa50368e,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R5317,,not retrieved,,,0,,,2,,epmc:no id | openalex:network | openalex:no pdf link | record:blocked | core:none,2026-12-23T04:05:26+00:00
+R5324,10.13140/rg.2.2.35484.95369,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | landing:blocked | core:none,2026-12-23T04:05:27+00:00
+R5370,,not retrieved,,,0,,,2,,epmc:no id | openalex:no pdf link | openalex:no pdf link | core:500 | core:none,2026-12-23T04:05:27+00:00
+R5378,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:28+00:00
+R5380,10.26226/morressier.5785edd1d462b80296c9a2b7,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:28+00:00
+R5384,10.3760/cma.j.issn.2095-428x.2016.08.004,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:05:28+00:00
+R5393,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:28+00:00
+R5404,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:29+00:00
+R5431,,retrieved,core_fulltext,https://core.ac.uk/works/304479956,408975,,yes,,2dacc0940a16b38dac5e218211342ba2484f1d218786b2ca75fbe6a10165dc7f,row rebuilt from the saved text,2026-12-23T03:49:52+00:00
+R5432,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:29+00:00
+R5433,10.1111/cen.13169,retrieved,core_fulltext,https://core.ac.uk/works/37448070,46293,,yes,,b0573d650380cbca96e1c08ee0482f2183fb9aa9a6ef2ecdfae4fcffc35bd9eb,row rebuilt from the saved text,2026-12-23T03:49:54+00:00
+R5484,10.57276/jjsgn.15.1_81,retrieved,pdf,https://www.jstage.jst.go.jp/article/jjsgn/15/1/15_81/_pdf,22172,14,check,,94420a01c34a50bebfba85599510d30928503644992dea42b32d3d02a9804e06,row rebuilt from the saved text,2026-12-23T03:49:55+00:00
+R5498,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:29+00:00
+R5540,10.1503/jpn.140338,retrieved,oa_html,https://pmc.ncbi.nlm.nih.gov/articles/PMC4915935/,64237,,yes,,dd71668fe4886cae5f2296ff4799e2486aa674dd6beb82d73141b366e658731f,row rebuilt from the saved text,2026-12-23T03:49:56+00:00
+R5551,10.1002/ajmg.b.32472,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:29+00:00
+R5552,10.3390/diseases4010009,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5456304/fullTextXML,19880,,yes,,db7bf7361c16ace41ee9e2cab5fbec8deea264c8996319dd248c6f14b53c8667,row rebuilt from the saved text,2026-12-23T03:49:57+00:00
+R5553,,not retrieved,,,0,,,0,,epmc:no id | record:403 | core:none,2026-12-23T04:05:29+00:00
+R5559,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:29+00:00
+R5569,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:29+00:00
+R5579,10.1007/s10803-016-2741-5,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:29+00:00
+R5585,,not retrieved,,,0,,,0,,epmc:no id | record:network | core:none; core:none,2026-12-23T04:05:29+00:00
+R5586,10.1515/jpem-2016-0085,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:202 | core:none,2026-12-23T04:05:29+00:00
+R5631,10.1016/j.ridd.2016.06.016,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:29+00:00
+R5632,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:05:30+00:00
+R5643,10.1371/journal.pone.0147824,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4739598/fullTextXML,25261,,yes,,6241cdad4becd29e86dc5ae0122e1724b250a32af4a2a72f2986c7c0e882044b,row rebuilt from the saved text,2026-12-23T03:50:11+00:00
+R5647,10.3760/cma.j.issn.2095-428x.2016.20.014,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:05:31+00:00
+R5655,,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/1797/files/DJMS-43-2-22.pdf,2152,1,check,,45d0d95ac4422e3015064ff82222e5070bdf80e17bbf52e7d207357a03832224,row rebuilt from the saved text,2026-12-23T03:50:12+00:00
+R5656,,retrieved,core_fulltext,https://core.ac.uk/works/350074298,2172,,check,,a5c7a086ec12e4102b924accdce440364d9c8e52c9766fec51d246793b845008,row rebuilt from the saved text,2026-12-23T03:50:13+00:00
+R5666,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:31+00:00
+R5669,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:32+00:00
+R5671,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:32+00:00
+R5678,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:32+00:00
+R5683,10.1016/j.jaad.2015.02.823,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:32+00:00
+R5697,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:32+00:00
+R5705,10.1016/j.comppsych.2014.12.005,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:403 | openalex:no pdf link | core:none,2026-12-23T04:05:32+00:00
+R5709,,retrieved,core_fulltext,https://core.ac.uk/works/25093742,1697,,yes,,03898bba96ccbca31a0b4f706c1c3d8c041349ae25885f649d9ff81a279f3f32,row rebuilt from the saved text,2026-12-23T03:50:19+00:00
+R5710,,retrieved,pdf,https://repub.eur.nl/pub/78276/150619_Bakker-Nienke-Eline.pdf,458305,231,yes,,36aeedb6c95c499bf6a293b58c1061feed8da9b29869de8ab97162e080121c8b,row rebuilt from the saved text,2026-12-23T03:50:20+00:00
+R5725,10.7939/r3tb0z12r,retrieved,pdf,https://ualberta.scholaris.ca/bitstreams/cb93bbab-b5ef-4041-9b79-b83a31130da7/download,209603,107,yes,,0c8b4e45cde7402773ba21d1bc3151fc8c2aa6ba25bc521e09f7e8e1639dfca7,row rebuilt from the saved text,2026-12-23T03:50:20+00:00
+R5736,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:32+00:00
+R5739,10.1530/endoabs.37.ep125,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | core:none,2026-12-23T04:05:32+00:00
+R5745,10.1007/s10882-015-9429-1,retrieved,pdf,https://pureadmin.qub.ac.uk/ws/files/33499046/bull_2015_J_Dev_Physical_Disab_TO_diary_validation_PREPRINT.pdf,58165,33,yes,,989cd323eb01bd5abbccc2a4eb76f76f50d91c7ee4181135a3759ca651e7b8df,row rebuilt from the saved text,2026-12-23T03:50:22+00:00
+R5747,,retrieved,pdf,https://etheses.bham.ac.uk//id/eprint/6147/1/Bull15ClinPsyD_Vol1.pdf,228744,144,yes,,e1972e649ad18f2b7934f8eff50bf274fb0efc342f52eafa90f75704ecffcbbb,row rebuilt from the saved text,2026-12-23T03:50:22+00:00
+R5756,10.1111/apa.12813,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:32+00:00
+R5768,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:32+00:00
+R5797,10.1097/01.mxe.0000465681.35933.7a,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:33+00:00
+R5800,10.1002/phar.1558,retrieved,manual_pdf,saved by R1 from a browser,39658,9,yes,0,5da3f0990ff9c1f55b0b2374fbafe3f6b082611eee89b53e5360d0d92b663d20,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R5802,,retrieved,pdf,https://www.tdx.cat/bitstream/10803/328426/1/sec1de1.pdf,1172386,315,yes,,fee714da8ec88fbd75c669dd8a34bb990142a1d3492bfdcc4969e4e7748cf4f4,row rebuilt from the saved text,2026-12-23T03:50:26+00:00
+R5816,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:34+00:00
+R5829,10.1177/0883073814532543,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:05:34+00:00
+R5833,10.1155/2015/294127,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4655018/fullTextXML,22404,,yes,,50637ff360fce3d26ff2af15989bf6d7a4d68cb17215e6cc29669a7709cb0eb3,row rebuilt from the saved text,2026-12-23T05:51:00+00:00
+R5866,10.1080/19315864.2015.1017893,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:34+00:00
+R5892,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:34+00:00
+R5894,10.19125/jmrd.2015.1.2.60,retrieved,pdf,https://koreascience.or.kr/article/JAKO201535151793885.pdf,7196,2,yes,,5d9ec00aab16a4572fa01322e88a4cdb1fec725bac700c2e4e8273d21011f484,row rebuilt from the saved text,2026-12-23T03:50:30+00:00
+R5914,10.1111/jir.12140,retrieved,manual_pdf,saved by R1 from a browser,47452,11,yes,0,3e3fb670be13356929f833f13371bf761e8b7de7ad5b871aa6d4f1a8494ae4f8,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R5931,10.1007/s00787-014-0662-4,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:35+00:00
+R5933,,retrieved,pdf,https://repub.eur.nl/pub/78075/150421_Lo-Sin-Ting-Sinddie-.pdf,364454,182,yes,,69ee55a7df5878297a3afd33ba646eb20611c9eb8efdac41292a28222bfe9c2b,row rebuilt from the saved text,2026-12-23T03:50:31+00:00
+R5934,10.1002/ajmg.a.36998,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:35+00:00
+R5963,10.1016/j.amepre.2014.09.032,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:05:35+00:00
+R6022,10.1111/jir.12147,retrieved,manual_pdf,saved by R1 from a browser,53802,12,yes,0,b5ab0eb7dac4ae995414ae78365f0e76360d302d106e16adc57221a460e1d2cc,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-28T08:13:40+00:00
+R6023,10.1007/s10897-015-9820-1,retrieved,manual_pdf,https://onlinelibrary.wiley.com/doi/pdfdirect/10.1007/s10897-015-9820-1,53005,11,yes,2,b315839af7ca63ee59e72f2f145d596f3116c34b4b6741ee29d2d51b82569954,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:53+00:00
+R6027,10.1002/ajmg.c.31442,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:36+00:00
+R6042,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:36+00:00
+R6060,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:36+00:00
+R6067,10.1002/ajmg.a.36787,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/77/files/32203-K655-S.pdf,5457,5,yes,,8ea2573367248e9e95dfe5a31443e1a1e73767714c9801b63e583338f3d9f4e9,row rebuilt from the saved text,2026-12-23T03:50:35+00:00
+R6078,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:36+00:00
+R6089,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:05:36+00:00
+R6093,10.3978/j.issn.2305-5839.2015.ab156,not retrieved,,,0,,,2,,pmc:PMC4563441 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | europepmc_render:blocked | landing:no pdf link | core:none,2026-12-23T04:05:37+00:00
+R6117,,retrieved,core_fulltext,https://core.ac.uk/works/144781388,242405,,yes,,1faf488bed3d0b74c290d33b7b584e7b796ac1d3fad9204f2b79a91dd2be0d03,row rebuilt from the saved text,2026-12-23T03:50:37+00:00
+R6123,10.1002/ajmg.a.36923,retrieved,core_fulltext,https://core.ac.uk/works/53948183,37910,,yes,,3426f1e5f56b00abd56997eb2b96a53c01f559813f8dce42f6304ceb5c1a276b,row rebuilt from the saved text,2026-12-23T03:50:38+00:00
+R6125,10.1017/s0033291714001755,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:37+00:00
+R6148,10.1007/s10803-014-2252-1,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:37+00:00
+R6159,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:38+00:00
+R6160,,retrieved,pdf,https://dmu.repo.nii.ac.jp/?action=repository_action_common_download&item_id=1579&item_no=1&attribute_id=21&file_no=1,1797,1,check,,743d4734815165c6361b9a757f43f40b35b43e02f0998e24581066a48fa7f11e,row rebuilt from the saved text,2026-12-23T03:50:41+00:00
+R6167,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:38+00:00
+R6168,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:38+00:00
+R6178,10.4324/9781315068503-9,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:network | core:none,2026-12-23T04:05:38+00:00
+R6188,10.1097/01.xme.0000444128.39964.77,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:38+00:00
+R6191,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:38+00:00
+R6229,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:05:38+00:00
+R6288,10.1007/s10803-012-1462-7,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC3473107/,30238,,yes,,79220fda8c24e5634130ba8073bccaccfda841ae79ad3d35dc606a896636ad91,row rebuilt from the saved text,2026-12-23T05:51:00+00:00
+R6291,10.1002/ajmg.a.36653,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:38+00:00
+R6298,10.1080/19315864.2013.857744,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:38+00:00
+R6325,10.1530/endoabs.35.p853,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | core:none,2026-12-23T04:05:39+00:00
+R6348,10.1111/jir.12156,retrieved,core_fulltext,https://core.ac.uk/works/8676903,4646,,check,,a45a6d03a7a580a52438751bc555de404649dc4d8ace1ecf51037d8975bf456a,row rebuilt from the saved text,2026-12-23T03:50:49+00:00
+R6385,10.3844/ojbsci.2014.218.229,retrieved,pdf,https://thescipub.com/pdf/10.3844/ojbsci.2014.218.229,46648,12,yes,,3dfb39f57e82061bc291f08734b998b1a6d8dd0d61f3ee51948ec86f1bb42f28,row rebuilt from the saved text,2026-12-23T03:50:50+00:00
+R6387,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:39+00:00
+R6412,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:39+00:00
+R6413,10.1007/s00431-013-2124-2,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:39+00:00
+R6429,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:39+00:00
+R6430,10.31505/rbtcc.v16i1.656,retrieved,pdf,https://rbtcc.com.br/RBTCC/article/download/656/403,31168,11,yes,,a01d074067405b756eb195383dbaa52b741155f0614680b29c158d2bfb30553d,row rebuilt from the saved text,2026-12-23T03:50:53+00:00
+R6446,10.1002/ajmg.a.36615,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4278412/fullTextXML,23940,,yes,,b3a8f0398b1b944ce52714eded32b695c8c6412738fd294af23586871896e81d,row rebuilt from the saved text,2026-12-23T03:50:53+00:00
+R6454,10.1007/978-1-4614-8250-5_8,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:05:39+00:00
+R6456,10.1016/j.jped.2013.06.010,retrieved,pdf,https://www.scielo.br/j/jped/a/YhRJKK8CrrkB7PcC54WNFCS/?format=pdf&lang=en,31298,6,yes,,ba857f5f04055bcf74fb6809f2c7ed0476c4a2a3e57035e00d0bf3648c254931,row rebuilt from the saved text | complete text found on 2026-12-24,2026-12-23T19:26:14+00:00
+R6475,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:05:40+00:00
+R6544,10.1111/jir.12010,retrieved,manual_pdf,saved by R1 from a browser,69812,17,yes,0,9b65084193ee36352e7d2a52a4f1c8b57052d07b90436dd07c455e9c30ade7a0,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R6633,10.1016/s0924-9338(13)76257-6,retrieved,pdf,https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4BB724B8796DCA5017163A569AC4FAFA/S0924933800115585a.pdf/div-class-title-1167-prader-willi-syndrome-psychobehavioral-profile-in-a-clinic-based-sample-div.pdf,2192,1,yes,,dbf7d8c9004fcfa533d5730cadd2dbf68211fc42dc47ac5c00f752dc0cf68882,row rebuilt from the saved text,2026-12-23T03:50:57+00:00
+R6657,10.1016/s1090-3798(13)70051-5,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:41+00:00
+R6658,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:05:41+00:00
+R6727,10.1007/s10803-012-1547-3,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:41+00:00
+R6740,10.1002/nau.22352,retrieved,manual_pdf,saved by R1 from a browser,36606,7,yes,0,1868fd2c3bc160c03921ab6a1079bfeea68f2ee2a4c5b20ff6d24112f2d5605d,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R6752,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:05:42+00:00
+R6782,10.1016/j.numecd.2012.11.006,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | record:no pdf link | core:none,2026-12-23T04:05:43+00:00
+R6808,10.1016/j.ridd.2013.06.014,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:43+00:00
+R6828,10.1186/1866-1955-5-18,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3751283/fullTextXML,39735,,yes,,de7e1a19a553fdadc6317c86fdcb14bec74db2be86c781fcaf348029f49a7a47,row rebuilt from the saved text,2026-12-23T03:51:00+00:00
+R6842,10.1002/ajmg.a.36048,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/1407/files/32203-K627-S.pdf,4555,4,yes,,f7e728dcc2861124a4433494ba65c3de28a3bd8ccb52dd84501c38cbf96d9ad2,row rebuilt from the saved text,2026-12-23T03:51:00+00:00
+R6866,10.1016/j.ridd.2013.05.024,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:43+00:00
+R6898,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:44+00:00
+R6902,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:44+00:00
+R6923,10.1016/j.braindev.2012.07.013,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:44+00:00
+R6937,10.1111/jar.12047,retrieved,manual_pdf,saved by R1 from a browser,47246,10,yes,0,8c207737c84cbea68fd76bc3d4a4579974ac17b320deca59968e04655c3693c8,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R6938,10.1037/t72166-000,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:403 | core:none,2026-12-23T04:05:45+00:00
+R6945,10.1016/b978-0-12-391494-1.00010-0,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:05:46+00:00
+R6971,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:46+00:00
+R6984,10.1016/j.ejmg.2013.05.011,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:46+00:00
+R6992,10.3109/13668250.2013.870330,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none,2026-12-23T04:05:47+00:00
+R6993,10.1002/ajmg.a.36015,retrieved,pdf,https://dmu.repo.nii.ac.jp/record/1428/files/32203-O711-S.pdf,4117,4,yes,,0edb27f1028db446c2b4ea0bf2e1b61f0bcb51707582c2e5ab495725da32521f,row rebuilt from the saved text,2026-12-23T03:51:08+00:00
+R6997,10.1186/1687-9856-2013-s1-p60,retrieved,pdf,https://ijpeonline.biomedcentral.com/track/pdf/10.1186/1687-9856-2013-S1-P60,2744,1,yes,,3868c841c44805d3986b90f83c204f05fdca72ae812278d42e8387348c89263d,row rebuilt from the saved text,2026-12-23T03:51:09+00:00
+R7032,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:47+00:00
+R7034,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:47+00:00
+R7035,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:47+00:00
+R7042,10.1530/endoabs.31.p112,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:05:47+00:00
+R7043,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:47+00:00
+R7110,10.4236/health.2012.412a222,retrieved,pdf,https://www.scirp.org/journal/PaperDownload.aspx?paperID=26133,26357,5,yes,,fd3e116c46de0f6754523f2fe64aa948934c1665afe03a17560f891338b8203d,row rebuilt from the saved text,2026-12-23T03:51:14+00:00
+R7117,10.1016/j.neurenf.2012.05.453,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:47+00:00
+R7137,,retrieved,manual_pdf,https://web.archive.org/web/20190216030825/http://pdfs.semanticscholar.org/0077/021209ec655fbd5fd303227000727a80ffb6.pdf,86681,34,yes,0,7cbdbd52ab984cfb5559d1803e962e2df499fc992bc81b670787adcb321424c5,epmc:no id | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:54+00:00
+R7151,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:47+00:00
+R7167,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:47+00:00
+R7168,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:47+00:00
+R7177,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:47+00:00
+R7178,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:48+00:00
+R7194,,not retrieved,,,0,,,0,,epmc:no id | record:403 | core:none,2026-12-23T04:05:48+00:00
+R7199,10.70675/b704f6b4zfee8z413azb252z2d035462b10b,retrieved,pdf,https://theses.hal.science/tel-00718614/document,637223,283,yes,,e76ada77fd598483e3646c9f352f6ba17619aeb07ad30a3b583cf778ea69d212,row rebuilt from the saved text,2026-12-23T03:51:23+00:00
+R7215,10.1176/appi.books.9781585629879,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:05:48+00:00
+R7238,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:49+00:00
+R7256,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:49+00:00
+R7272,10.1111/j.1440-1754.2011.02225.x,retrieved,manual_pdf,saved by R1 from a browser,29096,6,yes,0,83f897be6eb206f8677084a1f055e5efad53ea6cd3171c33c614f77e426bb97e,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R7292,10.4172/2165-7890.1000e103,retrieved,pdf,https://doi.org/10.4172/2165-7890.1000e103,11535,2,yes,,49bb80453ee56b4455d39c39d68ed376e77bdf5a26493ca0145deaf5252507a9,row rebuilt from the saved text,2026-12-23T03:51:25+00:00
+R7326,10.1016/j.neurenf.2012.05.454,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:49+00:00
+R7346,10.6061/clinics/2012(08)11,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3416898/fullTextXML,16729,,yes,,ae64d87593983865fe629d642c7dce72ebf4ded0790bac0ae68b12be42ca2241,row rebuilt from the saved text,2026-12-23T05:51:11+00:00
+R7370,10.1016/j.anpedi.2012.01.021,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:no pdf link | core:none,2026-12-23T04:05:49+00:00
+R7383,10.13109/prkk.2012.61.9.677,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:no pdf link | record:blocked | core:none,2026-12-23T04:05:49+00:00
+R7395,,retrieved,core_fulltext,https://core.ac.uk/works/333602489,2696,,yes,,cc7f9b907e97cd907bfb325f511b0ebeafa485993c4bcd44c401881e2a5ca51b,row rebuilt from the saved text,2026-12-23T03:51:28+00:00
+R7396,,retrieved,core_fulltext,https://core.ac.uk/works/145910230,2696,,yes,,cc7f9b907e97cd907bfb325f511b0ebeafa485993c4bcd44c401881e2a5ca51b,row rebuilt from the saved text,2026-12-23T03:51:29+00:00
+R7401,10.1002/ajmg.a.35333,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:05:49+00:00
+R7402,10.1016/s0924-9338(11)72063-6,retrieved,manual_pdf,https://web.archive.org/web/20221021211641/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3413469/pdf/ccap21_3p0194.pdf,47411,10,yes,,b95bc9679cd09fdc22d6053480bc0789036cadd78b3dd07243e0b0598a99249e,row rebuilt from the saved text | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:54+00:00
+R7423,10.1016/j.neurenf.2012.05.452,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:49+00:00
+R7464,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:05:51+00:00
+R7470,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:51+00:00
+R7485,10.1111/j.1365-2788.2010.01337.x,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | core:none,2026-12-23T04:05:51+00:00
+R7518,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:05:51+00:00
+R7526,10.1007/978-0-387-92271-3_195,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:51+00:00
+R7567,10.1016/j.psychres.2011.03.015,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:52+00:00
+R7573,10.1111/j.1469-7610.2011.02365.x,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC3353323/,27893,,yes,,89a58054552e50574c00b4d979164f7caa43857eef0f2a7fa3e0e47791cba985,row rebuilt from the saved text,2026-12-23T05:51:11+00:00
+R7577,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:52+00:00
+R7591,10.1007/s11689-011-9094-3,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3261264/fullTextXML,29437,,yes,,65980fb68f5c9ebf8430ac74c1c01fbff7df429bfbc9d2a9641e2c71d8f816fc,row rebuilt from the saved text,2026-12-23T03:51:36+00:00
+R7687,,retrieved,manual_pdf,https://adelpha-api.mackenzie.br/server/api/core/bitstreams/eabc174d-c583-4334-8d38-143d800df1af/content,169084,154,yes,2,6a9d725b30bd4cc93f8f665eca9a9bbeaad2193c8452ee129a23c3fabc266a7f,epmc:no id | openalex:network | openalex:no pdf link | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:54+00:00
+R7735,10.1016/j.ejmg.2010.09.015,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC3038245/,21042,,yes,,89164a19f479545e17304aa5706446f159e324a66ec24a0efae269b1e16c6b5d,row rebuilt from the saved text,2026-12-23T05:51:11+00:00
+R7744,10.1007/978-0-387-92271-3_93,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:52+00:00
+R7747,10.1007/s10803-010-1125-5,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:52+00:00
+R7757,10.47749/t/unicamp.2011.834165,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:503 | record:503 | core:none,2026-12-23T04:05:53+00:00
+R7820,10.1016/j.ridd.2010.12.014,not retrieved,,,0,,,3,,epmc:no pmcid | unpaywall:nothing new | openalex:403 | openalex:no pdf link | openalex:blocked | core:none,2026-12-23T04:05:54+00:00
+R7821,10.1002/ajmg.a.34171,retrieved,manual_pdf,saved by R1 from a browser,52466,13,yes,0,417a08584ec752c00bf48a42f4d0c5e73e1099e5cf0d49db2c2d7466c7bc147e,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R7822,10.26481/dis.20111209ms,retrieved,pdf,https://cris.maastrichtuniversity.nl/ws/files/744619/guid-f6b84f08-3354-46e8-9eef-c52e110b4edb-ASSET1.0.pdf,552150,273,yes,,8c1bee20b7c88ad6cedecd82ec3ccf7fcb60b12a95f437f2093a0c9392719bde,row rebuilt from the saved text,2026-12-23T03:51:42+00:00
+R7823,10.1016/j.ridd.2011.02.027,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:55+00:00
+R7845,10.1186/1750-1172-6-47,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3141367/fullTextXML,22026,,yes,,4b83f2aa79b8926b1d25427c841419aa864d1fb4929bad315da4867a9fd66168,row rebuilt from the saved text,2026-12-23T03:51:45+00:00
+R7869,10.1111/j.1365-2788.2010.01348.x,retrieved,manual_pdf,saved by R1 from a browser,39837,10,yes,0,6b16a23021e30ec0e70c3db96c7ff3126558719d1c8a5a7ab1e164e4c665f4ec,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R7896,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:05:58+00:00
+R7911,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:58+00:00
+R7913,,retrieved,pdf,https://annchildneurol.org/upload/pdf/JKCNS-19-2-150.pdf,18865,8,yes,,2371e65e0d531806e500120dfd91f47b6987f65322377f3de2d44c3048d65e6e,row rebuilt from the saved text,2026-12-23T03:51:47+00:00
+R7937,10.1016/j.pediatrneurol.2010.08.007,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-23T04:05:58+00:00
+R7955,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:05:58+00:00
+R7956,,retrieved,pdf,http://www.lifespan.it/client/abstract/ENG210_4.pdf,35829,16,yes,,396fbb6c7dc1bd5c152d589b0eb2f170f447e1a6400b9cf7ef2f3a38fc07b88b,row rebuilt from the saved text,2026-12-23T03:51:49+00:00
+R7973,,retrieved,core_fulltext,https://core.ac.uk/works/24042491,159860,,yes,,1f90942572adc6a3a366e1cba3d2cfc41a703f5384d361cb1d1ff5b59ad22b58,row rebuilt from the saved text,2026-12-23T03:51:49+00:00
+R7984,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:05:59+00:00
+R7993,10.1111/j.1365-2788.2010.01251.x,retrieved,manual_pdf,saved by R1 from a browser,52855,12,yes,0,9abb4a959cfb1f3f5f67e3a232b0b9d336e0f74ef2fa278fdfe0ce4ff505d1d7,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R7995,10.1016/j.rasd.2009.11.006,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:59+00:00
+R8019,10.1017/cbo9780511789977.026,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:05:59+00:00
+R8060,10.1002/ajmg.c.30276,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:05:59+00:00
+R8061,,retrieved,pdf,https://repository.nottingham.ac.uk/bitstreams/f983c067-1747-476d-89b9-ee633af175b0/download,316597,199,yes,,f221d8288c8daf7622448bf944ec13bd73655fc1ef30f6e75bccfd31cfed94f8,row rebuilt from the saved text,2026-12-23T03:51:52+00:00
+R8126,10.17615/ctqc-yc61,retrieved,core_fulltext,https://core.ac.uk/works/60759431,271351,,yes,1,1a932bf0c10a583aa6b0060857906d4f7d3536a2f5721706c435fafe58376f36,epmc:no pmcid | unpaywall:nothing new | openalex:network | record:network | core:ok,2026-12-23T04:57:36+00:00
+R8128,10.1111/j.1365-2788.2010.01306.x,retrieved,manual_pdf,https://web.archive.org/web/20250419135923/https://repository.ubn.ru.nl/bitstream/handle/2066/89221/89221.pdf,48185,13,yes,5,fdd8cd41cbd3f7f27023de9e8dfb779deaf6bf8a50bbdb4033669bde16c8e209,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | openalex:blocked | openalex:403 | openalex:no pdf link | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:54+00:00
+R8136,,retrieved,pdf,https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=case1252073810&disposition=inline,129939,94,yes,,09e98ea2bc053b933fd0f294acbf93a5e15e5b06080a54c53b354854cd6fc962,row rebuilt from the saved text,2026-12-23T03:51:54+00:00
+R8139,10.1590/s0103-05822010000100011,retrieved,pdf,https://www.scielo.br/j/rpp/a/sSCSGTbryZxz75HvBbyRxyk/?lang=pt&format=pdf,29006,7,yes,,9259ab05bb0af7ad226a09e5e15e29a3d028a1b80901d223f1c8a298c9aadfa0,row rebuilt from the saved text,2026-12-23T03:51:54+00:00
+R8146,10.1007/s10578-010-0180-7,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:00+00:00
+R8171,10.3109/09638281003797430,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:00+00:00
+R8218,10.1038/ejhg.2010.67,retrieved,oa_html,https://pmc.ncbi.nlm.nih.gov/articles/PMC2987424/,31837,,yes,,f29b523742bbeefaa9eb51c45363ecc0142c3e19ef6ae6d9e47f868c139c19d8,row rebuilt from the saved text,2026-12-23T03:51:56+00:00
+R8229,,retrieved,pdf,https://ruj.uj.edu.pl/server/api/core/bitstreams/fb04ff4c-9816-41a4-9ff8-78589f78ff76/content,36600,5,yes,,3af038272db6325f6180afc47991c58906f9b638a977a82781b43a2e962f79f8,row rebuilt from the saved text,2026-12-23T03:51:57+00:00
+R8257,10.1016/j.yebeh.2010.07.007,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none; core:none,2026-12-23T04:06:00+00:00
+R8261,10.1111/j.1464-410x.2010.09457.x,retrieved,manual_pdf,https://web.archive.org/web/20191128231836/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1464-410X.2010.09457.x,20436,5,yes,0,12b222d1f0ea2bcadcf4e8bf29c8417acbd338de872711a0522af00c1f7d2d7c,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:54+00:00
+R8285,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:01+00:00
+R8286,,retrieved,pdf,https://scholarlypublications.universiteitleiden.nl/download/1887/16038/1?col=81522199300002711&col=81522199220002711,342821,169,yes,,799dd158353217d8ac855a7817827573f8aca08c990e44b9f163828d40edd09b,row rebuilt from the saved text,2026-12-23T03:52:01+00:00
+R8287,10.3109/13668250.2010.499101,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:01+00:00
+R8301,,retrieved,pdf,https://kwansei.repo.nii.ac.jp/record/16177/files/60-3-6.PDF,18252,16,check,,e8f036f417b0cbf6d1191a28be93c379444866c019be9b331607a045449fdce2,row rebuilt from the saved text,2026-12-23T03:52:04+00:00
+R8302,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:02+00:00
+R8310,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:02+00:00
+R8311,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:03+00:00
+R8326,10.1111/j.1365-2788.2009.01169.x,retrieved,manual_pdf,saved by R1 from a browser,30192,8,yes,0,694b0add0e142b27978936ba2a1bf76dbc7bc3712ff9486e86560d5f70a8f3d5,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R8371,10.1515/jpem.2009.22.10.883,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | record:blocked | landing:202 | core:none; core:none,2026-12-23T04:06:03+00:00
+R8383,10.1080/19315860903052204,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:04+00:00
+R8409,,retrieved,pdf,https://editorarevistas.mackenzie.br/ptp/article/download/904/619,37899,12,yes,,cf8c60971775c5e6301e9a0bfeab7ad5a5a0fdbe8b2cc584e2382c469da6d4d8,row rebuilt from the saved text,2026-12-23T03:53:46+00:00
+R8410,,retrieved,manual_pdf,https://web.archive.org/web/20200213064608/https://pdfs.semanticscholar.org/7ba5/a103f06f7f88993a38eac06eee01a1a261df.pdf,139610,97,yes,2,83647afe09698d4a2ba91db0bec9d56cc3109a1fd769e5776c663c37140db768,epmc:no id | openalex:network | openalex:no pdf link | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:55+00:00
+R8411,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:06:04+00:00
+R8412,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:04+00:00
+R8450,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:04+00:00
+R8492,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:04+00:00
+R8494,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:04+00:00
+R8615,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:04+00:00
+R8621,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:04+00:00
+R8631,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:04+00:00
+R8633,,retrieved,core_fulltext,https://core.ac.uk/works/303485056,531591,,yes,,46f08c56c8008a635fbe871c930165e064215ba3a9e24d9ba3511b5e78c6ff7d,row rebuilt from the saved text,2026-12-23T03:55:32+00:00
+R8639,10.1111/j.1365-2788.2008.01122.x,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | core:none,2026-12-23T04:06:04+00:00
+R8641,10.1080/02643290802685921,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:04+00:00
+R8661,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:05+00:00
+R8676,10.1038/ncpendmet0803,retrieved,pdf,https://www.nature.com/articles/ncpendmet0803.pdf,4730,1,yes,,bcec3d0afebb11f56bf2acc3473916a8b057247a5e0c88588e5e2ba0101964ce,row rebuilt from the saved text,2026-12-23T03:55:41+00:00
+R8694,,not retrieved,,,0,,,0,,epmc:no id | record:no pdf link | core:none,2026-12-23T04:06:05+00:00
+R8696,10.3345/kjp.2008.51.3.315,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:no pdf link | core:none,2026-12-23T04:06:05+00:00
+R8756,10.1179/096979508799103260,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:05+00:00
+R8767,10.1111/j.1469-7610.2008.01913.x,retrieved,manual_pdf,https://cdn.vanderbilt.edu/t2-my/my-prd/wp-content/uploads/sites/322/2011/10/Behavior-in-Prader-Willi-syndrome-relationship-to-genetic-subtypes-and-age.pdf,39924,8,yes,0,65c9b9a042fcd7d09ffdec55294bb5e5ba410bbf84d795cd4dc62962243e4324,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:55+00:00
+R8775,10.1002/ajmg.a.32241,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none,2026-12-23T04:06:06+00:00
+R8805,10.1002/ajmg.a.32133,retrieved,manual_pdf,saved by R1 from a browser,57360,12,yes,1,ada70ae94b6e089771546564dfc65fc31d11fcd56084f9ed88b404705631dd0c,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | record:blocked | landing:blocked | core:none; core:none,2026-12-28T08:13:40+00:00
+R8808,10.1348/174866407x243305,retrieved,manual_pdf,https://web.archive.org/web/20190308093805/http://pdfs.semanticscholar.org/f0b4/47dd44505dcf8482fdb36c12e2c3771b9aeb.pdf,38673,13,yes,0,b35ab44934d421e695ea5758d467951d1eb388ee5331b15683f136adcea905ae,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:55+00:00
+R8820,10.20812/jpnjschhealth.50.1_18,retrieved,pdf,https://www.jstage.jst.go.jp/article/jpnjschhealth/50/1/50_18/_pdf,35341,9,yes,,7f25c01a625ad6c16a902f8b0d712477c9107f6c48c96f45d7f8a8c15c2d576a,row rebuilt from the saved text,2026-12-23T03:57:17+00:00
+R8829,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:06:07+00:00
+R8860,,not retrieved,,,0,,,0,,epmc:no id | core:no id,2026-12-23T04:06:07+00:00
+R8867,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:07+00:00
+R8883,,retrieved,manual_pdf,https://web.archive.org/web/20200318095631/http://tede.mackenzie.br/jspui/bitstream/tede/1683/1/Maria%20Luiza%20Mesquita.pdf,191429,120,yes,2,bce1e1d5630e81b12dcb0031ef6c3e9eb9e34bb50200004a8f2bdce41075f6ec,epmc:no id | openalex:network | openalex:no pdf link | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:55+00:00
+R8889,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:08+00:00
+R8891,10.1186/1471-2350-9-89,retrieved,europepmc_xml,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2569911/fullTextXML,29898,,yes,,e121db2d7edc237b78045eb1c0e4762a8d2ed9bb7bc367efb16c07f86afb8ad2,row rebuilt from the saved text,2026-12-23T03:57:22+00:00
+R8915,10.1016/j.braindev.2007.12.011,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:08+00:00
+R8940,10.15835/buasvmcn-vm:65:1:1250,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:404 | core:none,2026-12-23T04:06:08+00:00
+R8943,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:08+00:00
+R8977,10.1016/s1098-3015(10)66435-2,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:no pdf link | core:none,2026-12-23T04:06:08+00:00
+R8980,10.1017/s0033291707002504,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none; core:none,2026-12-23T04:06:08+00:00
+R8988,10.1007/s00439-008-0465-0,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:202 | openalex:202 | landing:no pdf link | core:none,2026-12-23T04:06:09+00:00
+R9014,10.1002/ajmg.a.32212,retrieved,manual_pdf,saved by R1 from a browser,51781,11,yes,0,5fe7b9ef069c090462b984392da290622e0c9084c26de14c8088909d2428df0c,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none,2026-12-28T08:13:40+00:00
+R9020,,not retrieved,,,0,,,0,,epmc:no id | record:pdf without text | core:none,2026-12-23T04:06:09+00:00
+R9025,10.1111/j.1365-2788.2008.01119_1.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none,2026-12-23T04:06:10+00:00
+R9026,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:06:10+00:00
+R9044,,retrieved,pdf,https://tohoku.repo.nii.ac.jp/record/86684/files/M1H202622.pdf,2886,4,yes,,738ace8a37b5320070dcf24b8518657e480aed7bbdf610f3d371f43f0f3e2fa2,row rebuilt from the saved text,2026-12-23T03:57:32+00:00
+R9076,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:11+00:00
+R9087,10.1111/j.1365-2788.2006.00878.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:11+00:00
+R9088,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:12+00:00
+R9103,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:06:13+00:00
+R9110,10.1111/j.1440-1754.2007.01200.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:13+00:00
+R9141,10.1111/j.1468-3148.2007.00388.x,retrieved,manual_pdf,saved by R1 from a browser,54837,11,yes,0,c64ba9a812cfeaadf09895dfc1a6be3e1e89c49b951a4e9058ebabc501e30fea,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R9151,10.1038/oby.2007.216,retrieved,manual_pdf,saved by R1 from a browser,48485,11,yes,2,e4b2a526d9ed861728b209bdf2d2a211367230f29ea7228d7e121a6585fa1cd0,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | core:none,2026-12-28T08:13:40+00:00
+R9153,10.1111/j.1365-2788.2006.00937.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:14+00:00
+R9163,,retrieved,core_fulltext,https://core.ac.uk/works/333601829,442565,,yes,,5e06321c1040a5bd5609461ebf17fe0b687c06b9b8818160adfc26f3cdd4980d,row rebuilt from the saved text,2026-12-23T03:57:42+00:00
+R9180,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:14+00:00
+R9199,10.1111/j.1365-2788.2007.00983.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:403 | landing:blocked | core:none,2026-12-23T04:06:14+00:00
+R9202,10.1016/j.braindev.2007.01.005,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:14+00:00
+R9207,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:15+00:00
+R9249,,not retrieved,,,0,,,0,,epmc:no id | record:no pdf link | core:none,2026-12-23T04:06:15+00:00
+R9262,10.1111/j.1651-2227.2007.00284.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:15+00:00
+R9264,10.1111/j.1442-200x.2007.02368.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:15+00:00
+R9303,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:06:15+00:00
+R9333,10.1007/s10803-006-0210-2,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:15+00:00
+R9353,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:06:16+00:00
+R9356,10.1002/ajmg.c.30136,retrieved,manual_pdf,saved by R1 from a browser,37792,7,yes,0,c1f90d2eddee04eb0b9b8f0f7b7922b9cf05cddd7d0bb4400f9cc9115f1a79e9,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R9359,10.1016/s0929-6646(09)60303-x,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:403 | openalex:no pdf link | core:none,2026-12-23T04:06:16+00:00
+R9363,10.1111/j.1365-2788.2006.00895.x,retrieved,manual_pdf,saved by R1 from a browser,47393,11,yes,0,60805ace36db966c1d32d073ff39f95820a85b1ddec2bc859bd61102986d3dc8,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none | old-style digits decoded,2026-12-28T08:13:40+00:00
+R9366,10.1002/ajmg.a.31502,retrieved,oa_html,https://pmc.ncbi.nlm.nih.gov/articles/PMC3243066/,19761,,yes,,3cd34a637ae3abdac0dbe10f7c1ada2dfa64eeac4e620c9a9556e81382e9e4f4,row rebuilt from the saved text,2026-12-23T03:57:54+00:00
+R9367,10.1097/mpg.0b013e31805b82b5,retrieved,oa_html,https://pmc.ncbi.nlm.nih.gov/articles/PMC3241991/,17457,,yes,2,9ffeea39646b2437cb6ac0c2592a8076b7b52529c2fc8486b00dc48942c8781c,pmc:PMC3241991 no body | unpaywall:nothing new | openalex:no pdf link | openalex:html ok,2026-12-23T04:06:17+00:00
+R9374,10.1352/0895-8017(2007)112[31:sfotdb]2.0.co;2,not retrieved,,,0,,,3,,pmc:PMC2424022 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | core:none,2026-12-23T04:06:19+00:00
+R9385,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:20+00:00
+R9386,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:20+00:00
+R9391,10.1002/ajmg.a.31520,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:20+00:00
+R9392,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:20+00:00
+R9393,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:21+00:00
+R9410,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:21+00:00
+R9413,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:21+00:00
+R9435,10.1111/j.1365-2788.2006.00916.x,retrieved,oa_html,https://pmc.ncbi.nlm.nih.gov/articles/PMC6706850/,36700,,yes,2,ac86cd55763b97098db336da0bdd9195549d955681381ce3e711c8a3a9477153,pmc:PMC6706850 no body | unpaywall:nothing new | openalex:no pdf link | openalex:html ok,2026-12-23T04:06:21+00:00
+R9451,,retrieved,pdf,https://repository.lib.tottori-u.ac.jp/record/5363/files/G11_15101B00219R.pdf,2645,3,yes,,48da3735f85f8cc3f9af20fe77346f1b2b312b0a80f683318aaf269c6676089b,row rebuilt from the saved text,2026-12-23T03:58:03+00:00
+R9465,10.1038/ncpneuro0336,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:21+00:00
+R9482,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:22+00:00
+R9487,10.1542/peds.2006-0424,retrieved,oa_html,https://pmc.ncbi.nlm.nih.gov/articles/PMC5453799/,32208,,yes,2,48b4ec32be873d89691472793701534147d4c70e65c0d26a232505960a72cef5,pmc:PMC5453799 no body | unpaywall:nothing new | openalex:blocked | openalex:html ok,2026-12-23T04:06:23+00:00
+R9526,10.1016/j.jpeds.2006.07.008,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:no pdf link | core:none,2026-12-23T04:06:24+00:00
+R9530,10.1002/ajmg.a.31235,retrieved,manual_pdf,saved by R1 from a browser,36552,7,yes,0,3d91a8136f2584a3ac544dbb78388c068814baffc242e7ae76583133e2bf1e11,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-28T08:13:40+00:00
+R9533,10.1016/j.ridd.2005.01.002,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:25+00:00
+R9544,10.1016/s0074-7750(06)33010-8,not retrieved,,,0,,,3,,pmc:PMC2424229 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:no pdf link | core:none,2026-12-23T04:06:25+00:00
+R9545,10.1352/0895-8017(2006)111[193:mips]2.0.co;2,retrieved,manual_pdf,https://web.archive.org/web/2024/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2422866/pdf/nihms-49140.pdf,20773,11,yes,2,5717117d4f508c7539016e3de76128aa34893cc1932de50ea596b09e92780b1f,pmc:PMC2422866 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:55+00:00
+R9561,10.1097/01.gim.0000232479.90268.40,not retrieved,,,0,,,1,,epmc:no pmcid | unpaywall:nothing new | openalex:no pdf link | core:none,2026-12-23T04:06:26+00:00
+R9571,10.1111/j.1365-2788.2005.00726.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:26+00:00
+R9587,10.1038/sj.ijo.0803412,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:28+00:00
+R9595,,not retrieved,,,0,,,0,,epmc:no id | core:none; core:none,2026-12-23T04:06:31+00:00
+R9598,10.1016/s1096-6374(07)70297-6,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:31+00:00
+R9599,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:32+00:00
+R9610,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none; core:none,2026-12-23T04:06:32+00:00
+R9622,10.1097/01.bpo.0000226282.01202.4f,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:32+00:00
+R9649,,retrieved,manual_pdf,https://web.archive.org/web/20190218155946/http://pdfs.semanticscholar.org/0dd6/d6c91d3fbeb167ee74dad791156c0921c8a1.pdf,49971,34,yes,0,4fd96f05bd2980c34c8037d094186e271d613e27df48f7b762515d0bddea8ca8,epmc:no id | core:none | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:55+00:00
+R9654,10.1016/j.jpeds.2006.04.013,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:32+00:00
+R9683,10.1002/ajmg.a.31223,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:32+00:00
+R9694,10.1038/npg.els.0005234,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:06:32+00:00
+R9707,,not retrieved,,,0,,,0,,epmc:no pmcid | record:403 | core:500 | core:none,2026-12-23T04:06:32+00:00
+R9708,10.33588/rn.42s02.2005831,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:35+00:00
+R9722,10.1007/s10882-006-9006-8,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:no pdf link | core:none,2026-12-23T04:06:41+00:00
+R9733,,not retrieved,,,0,,,0,,epmc:no id | core:500 | core:none,2026-12-23T04:06:41+00:00
+R9740,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:41+00:00
+R9744,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:41+00:00
+R9753,10.1111/j.1365-2788.2005.00770.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:41+00:00
+R9773,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:41+00:00
+R9792,10.1111/j.1365-2788.2005.00724.x,not retrieved,,,0,,,2,,pmc:PMC1535345 no body | unpaywall:nothing new | openalex:blocked | openalex:blocked | europepmc_render:blocked | record:blocked | core:none,2026-12-23T04:06:42+00:00
+R9800,,not retrieved,,,0,,,1,,epmc:no id | openalex:pdf without text | core:500 | core:none,2026-12-23T04:06:42+00:00
+R9830,,retrieved,core_fulltext,https://core.ac.uk/works/143748215,388832,,yes,,6dff2ce70211aa4db6dc556e519d742c6cf6550abb0373dd8a243c7afd4db2df,row rebuilt from the saved text,2026-12-23T03:58:39+00:00
+R9839,,not retrieved,,,0,,,0,,epmc:no id | record:network | core:500 | core:none,2026-12-23T04:06:42+00:00
+R9868,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:06:42+00:00
+R9869,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:06:42+00:00
+R9870,10.1111/j.1741-1130.2005.00038.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-23T04:06:47+00:00
+R9890,,not retrieved,,,0,,,0,,epmc:no id | record:blocked | core:none,2026-12-23T04:06:47+00:00
+R9891,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-23T04:06:47+00:00
+R9951,10.1002/ajmg.a.30543,not retrieved,,,0,,,2,,epmc:no pmcid | unpaywall:nothing new | openalex:blocked | openalex:blocked | core:none,2026-12-23T04:06:48+00:00
+R9959,10.1002/ajmg.a.30771,retrieved,manual_pdf,https://web.archive.org/web/20240622163616/https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1896317/pdf/nihms-11425.pdf,35996,13,yes,,3db6a4d48d802e63db524d2ffd352fe73e237fcc79e3950993d472d788e5502d,row rebuilt from the saved text | open copy found on 2026-12-24 (open_search_2026-12-24.md),2026-12-24T07:01:55+00:00
+R9968,10.1111/j.1365-2788.2005.00641.x,retrieved,manual_pdf,saved by R1 from a browser,36089,8,yes,0,fc2d5c1eba57a86e065f00ca5903a44ae7811f00ee6f3f2f44ad343179c9e234,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none; core:none | old-style digits decoded,2026-12-28T08:13:41+00:00
+R9984,10.1177/08830738050200021001,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | record:blocked | core:none,2026-12-23T04:06:49+00:00
+W0018,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0023,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0033,10.1186/s12887-026-07099-5,retrieved,pmc_efetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC13471272/,77118,,yes,,872eaecb52e82f22b5fb064548a82016688cd7b9e8b0d7fd28514ccd72b5a7f2,pmc_efetch:PMC13471272 ok,2026-12-29T06:52:59+00:00
+W0041,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0059,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0062,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0068,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0082,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0092,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0103,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0106,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0130,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0131,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0132,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0133,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0135,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0139,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0141,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0148,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0158,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0189,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0237,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0270,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0277,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0304,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0311,,retrieved,abstract_collection,https://doi.org/10.1111/jir.12869,4331,1,yes,,b3e765289a2197c78cc7e8fda0cbbf5927ede50e9fc7d2ff87b3cbd88340b4c2,collection,2026-12-29T07:09:29+00:00
+W0312,,retrieved,abstract_collection,https://doi.org/10.1111/jir.12869,4331,1,yes,,75b891f2d6ad1fbab476727a6f2da27a9b3919d88d0fac8f1e7250f756d34e59,collection,2026-12-29T07:09:29+00:00
+W0339,,retrieved,abstract_collection,https://doi.org/10.1002/oby.23329,4331,1,yes,,7cab5bf208c968ce261b497067381cb4c252e94d2c041e8115f1e82a59051e73,collection,2026-12-29T07:09:31+00:00
+W0354,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0378,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0406,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0408,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0409,10.1017/9781108617444,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-29T06:52:59+00:00
+W0411,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0422,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0423,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0424,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0471,,retrieved,abstract_collection,https://doi.org/10.1111/jar.12485,4331,1,yes,,53ac4348d066506b6e2b85853d8766d85d4cf64a8ac56e2f38d0e84244006439,collection,2026-12-29T07:09:30+00:00
+W0476,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0480,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0482,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0484,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0486,,retrieved,abstract_collection,https://doi.org/10.1002/ajmg.a.38698,4334,1,yes,,813a2ba37e7c6180182bf1efb60cd2c81f8c908b1cd379f72506893e37d0ee26,collection,2026-12-29T07:09:28+00:00
+W0535,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0552,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0556,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0571,,retrieved,abstract_collection,https://doi.org/10.1111/jir.12399,4331,1,yes,,9d899c75e788057e3b9713ea9f969c0f0b6a85745511bf9133ab8c0132861daa,collection,2026-12-29T07:09:29+00:00
+W0581,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0591,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0594,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0623,,retrieved,abstract_collection,https://doi.org/10.1111/jir.12400,4331,1,yes,,53784a4729d9d4155808fa4330a14c0fb2a2951e415f2c9460f077a0b3732b2e,collection,2026-12-29T07:09:29+00:00
+W0633,10.1136/jim-d-15-00013.173,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:404 | core:none,2026-12-29T06:52:59+00:00
+W0635,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0663,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0673,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0717,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0824,10.1002/9781118326077,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-29T06:52:59+00:00
+W0860,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0866,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0879,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W0880,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0883,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W0925,,retrieved,abstract_collection,https://doi.org/10.1111/j.1365-2788.2012.01583_2.x,4348,1,yes,,5b52ccdd79134a8d5af39f74856e8939ab8d4db781740aac694c242faa4cf98c,collection,2026-12-29T07:09:27+00:00
+W1052,,retrieved,abstract_collection,https://doi.org/10.1111/j.1468-3148.2010.00581.x,4010,1,yes,,eac14a24366c1b1140a78a5e4e0a90c33f8e7abf2fc9e7b4132352b2e658ddd9,collection,2026-12-29T07:09:26+00:00
+W1072,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1076,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1095,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1111,,retrieved,abstract_collection,https://doi.org/10.1111/j.1468-3148.2010.00580.x,4346,1,yes,,c144521bfbac55b36dd618747598ae7dfeead6b92341a94c99a6bbda3679459d,collection,2026-12-29T07:09:26+00:00
+W1147,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1162,,retrieved,abstract_collection,https://doi.org/10.1111/j.1741-1130.2009.00210.x,4346,1,yes,,8d27649658a90f91c40ab7ed4e84453c59adebc47ba05e2b4bdd02e1ee47eef1,collection,2026-12-29T07:09:28+00:00
+W1200,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1223,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1230,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1233,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1246,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1286,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1290,,retrieved,abstract_collection,https://doi.org/10.1111/j.1365-2788.2008.01083.x,4346,1,yes,,c313ba0ebcaaee42a8b1b8be88c722358b39f224a5f9a1b9e2614accfc49c7d9,collection,2026-12-29T07:09:26+00:00
+W1291,,retrieved,abstract_collection,https://doi.org/10.1111/j.1741-1130.2007.00136.x,4346,1,yes,,02227beb1c6833ec184ec693221d41ac1e3083363c36dceb4923a42fafa87831,collection,2026-12-29T07:09:28+00:00
+W1304,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1326,,retrieved,abstract_collection,https://doi.org/10.1002/ajmg.a.31469,4334,1,yes,,e2688ef77db82764bd5114c0fa4510033166f28e08c083facafef2f1e432dc43,collection,2026-12-29T07:09:26+00:00
+W1330,,retrieved,abstract_collection,https://doi.org/10.1002/ajmg.a.31469,4334,1,yes,,2842dea705b36c9f13f8f1282f86d11a439336c2708346577f8c2358c5d11833,collection,2026-12-29T07:09:26+00:00
+W1336,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1344,,retrieved,abstract_collection,https://doi.org/10.1002/ajmg.a.31469,4334,1,yes,,c97fb688f06cfa957e392977c71a979f67bcbdff8cd7bb329e0a999389bc98ce,collection,2026-12-29T07:09:26+00:00
+W1352,,retrieved,abstract_collection,https://doi.org/10.1002/ajmg.a.31469,4334,1,yes,,43613165b5ba3c0b0b29b114ce431e1b42ef3a135d3a14af12687b5daa95807c,collection,2026-12-29T07:09:26+00:00
+W1359,,retrieved,abstract_collection,https://doi.org/10.1111/j.1365-2788.2007.00983.x,4346,1,yes,,128902b849a6ad110e2aa646beb9775b511c6afc6469da96a6a8ad3500eca4e7,collection,2026-12-29T07:09:28+00:00
+W1373,,retrieved,abstract_collection,https://doi.org/10.1002/ajmg.a.31469,4334,1,yes,,ee83f9fa28f46286c883f2dec6e631b16596021c605dab2aec2af7958e912610,collection,2026-12-29T07:09:26+00:00
+W1378,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1385,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1386,,retrieved,abstract_collection,https://doi.org/10.1111/j.1468-3148.2006.00322_9.x,4348,1,yes,,746461eede67c0b2f4cc5c46f464c472a58147ae98d7be55228e8ea7a0977c50,collection,2026-12-29T07:09:23+00:00
+W1397,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1399,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1423,,retrieved,abstract_collection,https://doi.org/10.1111/j.1468-3148.2006.00324_3.x,2232,1,yes,,b229518180daac65c87937321b3369dd5edd833e06c486988203d045e0a05a0b,collection,2026-12-29T07:09:27+00:00
+W1439,,retrieved,abstract_collection,https://doi.org/10.1111/j.1468-3148.2006.00322_9.x,4348,1,yes,,b8d641c4c4179b0ffb04b330696f83884b10cf2dad626d87c44578ba13c04c52,collection,2026-12-29T07:09:23+00:00
+W1527,,retrieved,abstract_collection,https://doi.org/10.1111/j.1365-2788.2004.t01-1-00604.x,4352,1,yes,,00bcb10136c0c3cb7df8f779e6a9c3794c5564957b7ae6a9ad5dd21296821482,collection,2026-12-29T07:09:23+00:00
+W1528,,retrieved,abstract_collection,https://doi.org/10.1111/j.1365-2788.2004.t01-1-00604.x,4352,1,yes,,fca2e6dcf06fbb663d4741abbabd7caaf2b1267b19d7e75e52949eece567949c,collection,2026-12-29T07:09:23+00:00
+W1555,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1603,pii s0003-4487(02)00005-7,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:400 | core:none,2026-12-29T06:52:59+00:00
+W1669,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1674,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1692,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1728,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1779,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1810,,retrieved,abstract_collection,https://doi.org/10.1046/j.1365-2788.2000.00442.x,4346,1,yes,,e8682bb49bc0cb7b4980aafb313a593d064e284be07092af72b27db6c0e31546,collection,2026-12-29T07:09:26+00:00
+W1819,,retrieved,abstract_collection,https://doi.org/10.1046/j.1365-2788.2000.00442.x,4346,1,yes,,4a31511f6c0f2f69809e698910f1b023ef0b9e64ff77a269d715c4f2a8078af3,collection,2026-12-29T07:09:26+00:00
+W1820,,retrieved,abstract_collection,https://doi.org/10.1046/j.1365-2788.2000.00442.x,4346,1,yes,,c162d00f00d89a99f6abf116602ed259f87b83c3dda13ffe34bdc17f368f4024,collection,2026-12-29T07:09:26+00:00
+W1822,,retrieved,abstract_collection,https://doi.org/10.1046/j.1365-2788.2000.00442.x,4346,1,yes,,62079f9191c0d9151e27919552917cf4e202f1d65de42cd870b09645fe3ddcb1,collection,2026-12-29T07:09:26+00:00
+W1826,,retrieved,abstract_collection,https://doi.org/10.1046/j.1365-2788.2000.00442.x,4346,1,yes,,992c7c4c235ab7977235a57455068de5a920c3765adb3da876e65c03ed6de10b,collection,2026-12-29T07:09:26+00:00
+W1831,,retrieved,abstract_collection,https://doi.org/10.1046/j.1365-2788.2000.00442.x,4346,1,yes,,293e1910ed0b8aa7fb45900018430a6310f278e8b1ad7d1216f8df7e7a6c8eb4,collection,2026-12-29T07:09:26+00:00
+W1874,,retrieved,abstract_collection,https://doi.org/10.1046/j.1365-2788.2000.00442.x,4346,1,yes,,5aa8abd37cd368525bd9d4a40393e9046b416d9c4e0743a70befb7bee4176468,collection,2026-12-29T07:09:26+00:00
+W1881,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1889,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1904,10.1016/s0074-7750(08)60129-9,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:no pdf link | core:none,2026-12-29T06:52:59+00:00
+W1915,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1941,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1949,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W1988,10.1590/s1415-47571998000200018,retrieved,oa_html,http://www.scielo.br/j/gmb/a/cm3KPKLPkdjn5P8HzPLVLMD/?lang=en,25157,,yes,1,961931df996b0849d30298fcd0414f442ae2bec784cd790e8640abcab483b8e7,epmc:no pmcid | unpaywall:nothing new | openalex:html ok,2026-12-29T06:52:59+00:00
+W2030,,retrieved,abstract_collection,R12004,4320,1,yes,,056354759fad4e79f23f3efba88f8ae6b431f89eea9c67bfbd1408acdf23e0fa,collection,2026-12-29T07:09:22+00:00
+W2036,,retrieved,abstract_collection,R12004,4320,1,yes,,96e815d045c4dffdb8189ab57813fe97cfe74d4766dcc6140bd0050d56fbce07,collection,2026-12-29T07:09:22+00:00
+W2039,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2051,,retrieved,abstract_collection,R12004,4320,1,yes,,8c24402063335762a8107edbd4e4c51d2882a144189b492def79b4cdb6a18761,collection,2026-12-29T07:09:22+00:00
+W2053,,retrieved,abstract_collection,R12004,4320,1,yes,,901470788a07b142a3e1065d4b02cd8fa349a1578b05189ced8726cbdddd7938,collection,2026-12-29T07:09:22+00:00
+W2070,,retrieved,abstract_collection,R12004,2435,1,yes,,0f8dc58b2f11cc6b6f5388ad1a8cbaf38c7ed1f5dff8cc8b1e2c26c19fe767ac,collection,2026-12-29T07:09:22+00:00
+W2109,,retrieved,abstract_collection,R12091,4320,1,yes,,52e89f6df9b25f0baa9f290822440e7dcbb93fc3eab7dd21ec996895c84c6b57,collection,2026-12-29T07:09:22+00:00
+W2116,,retrieved,abstract_collection,R12091,4320,1,yes,,8b7989b57b8e8f3f36ffc1e35fe9a5a859f70957872594092fcf449a45ac959c,collection,2026-12-29T07:09:22+00:00
+W2120,,retrieved,abstract_collection,R12091,4320,1,yes,,c60510fd3168eb971ac68c2b3db9284a367b024a075e4ffa6f0760f1c98b148c,collection,2026-12-29T07:09:22+00:00
+W2134,,not retrieved,,,0,,,0,,epmc:no id | core:network,2026-12-29T06:52:59+00:00
+W2146,,retrieved,abstract_collection,R12073,4320,1,yes,,891aedbe4f49c06b7013ef40babe8381e8dc8afb1d098838b78c0a2f038e92c3,collection,2026-12-29T07:09:22+00:00
+W2154,,retrieved,abstract_collection,R12091,4320,1,yes,,f33f08f6299c669d1c485e10a88e371adad8f0efc33e38633f646c5264e8a93d,collection,2026-12-29T07:09:22+00:00
+W2170,,retrieved,abstract_collection,R12091,4320,1,yes,,fee4dcecc5fb06cc6d032c35034401217e27fdcecb8c442c344561ffd42c722b,collection,2026-12-29T07:09:22+00:00
+W2173,,retrieved,abstract_collection,R12091,4320,1,yes,,cec3019786ad8aa7bdffd8fcc1ec37bbabf187f128f556f99b7b56c8a7adeb26,collection,2026-12-29T07:09:22+00:00
+W2183,,retrieved,abstract_collection,R12073,4320,1,yes,,4140d685913d0eba0a86cadd2ff5ab6c2025b775ea31265c7665be14457a1a0d,collection,2026-12-29T07:09:22+00:00
+W2195,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2242,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2249,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2311,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2331,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2337,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2363,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2443,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2445,10.1111/j.1469-7610.1991.tb00002.x,not retrieved,,,0,,,0,,epmc:no pmcid | unpaywall:nothing new | landing:blocked | core:none,2026-12-29T06:52:59+00:00
+W2449,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2492,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2507,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2531,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2548,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2553,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2563,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00
+W2568,,not retrieved,,,0,,,0,,epmc:no id | core:none,2026-12-29T06:52:59+00:00

@@ -1,0 +1,21 @@
+sample_id,group,age,source
+S01,del,26.5,mean of the subgroup (p. 2)
+S01,nondel,11.1,mean of the subgroup (p. 2)
+S06,all,22.8,"approximation for people aged 12 or over: mean 16.3 of all 61, minus 8 under 4 years (taken as 2) and 15 aged 4-11 (taken as 7.5)"
+S09,all,22.6,mean of the sample
+S12,del,28.1,median of the subgroup (Table 1)
+S12,mupd,24.8,median of the subgroup (Table 1)
+S12,all,28.5,median of all 111 adults
+S17,all,27.3,mean of the sample
+S19,del,38,mean of the subgroup (Table IB)
+S19,mupd,35,mean of the subgroup (Table IB)
+S19,all,36,mean of the sample
+S20,all,11.8,median of the sample
+S21,all,36.2,mean of the sample
+S24,all,30.7,"approximation for adults: midpoints of the age bands of all adults with PWS identified in the region (thesis, chapter 2, Table 3)"
+S25,all,27.7,mean of those older than 13 years
+S26,all,14,median of the 893 registry participants
+S32,all,31.2,"approximation: mean of the 46 people with psychiatric illness at follow-up (32.3), minus one year of follow-up; the age of the whole sample is not given"
+S35,del,28.4,"mean of the ten people with a deletion (Table 1)"
+S35,mupd,43,"the one person with mUPD (Table 1)"
+S35,all,29.3,mean of the sample

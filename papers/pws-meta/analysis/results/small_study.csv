@@ -1,0 +1,5 @@
+"set","k","slope_logit_per_unit","lo","hi","p"
+"all people with PWS",15,3.53,-7.34,14.41,0.524
+"deletion",12,3.44,-2.49,9.38,0.256
+"mUPD",12,2.21,-2.94,7.36,0.4
+"odds ratio, mUPD versus deletion (standard error)",12,-0.01,-1.56,1.55,0.993

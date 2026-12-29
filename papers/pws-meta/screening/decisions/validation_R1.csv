@@ -1,0 +1,201 @@
+﻿rec_id,k,file,code,decision,reason,note
+R1380,1,validation_R1_01.md,-4,exclude,case,"пренатальный случай (делеция 15q11.2q13.1, прерывание)"
+R8494,2,validation_R1_01.md,-3,exclude,measure,качество жизни и уход в семьях детей с PWS
+R5400,3,validation_R1_01.md,-3,exclude,measure,
+R9020,4,validation_R1_01.md,?,unsure,,"нет аннотации; психиатрические проблемы при PWS, в репозитории возможна диссертация с первичными данными"
+R5428,5,validation_R1_01.md,-3,exclude,measure,
+R0744,6,validation_R1_01.md,-1,exclude,review,
+R4708,7,validation_R1_01.md,?,unsure,,нет аннотации; сравнение соматических заболеваний и психолого-поведенческих симптомов по генотипу и возрасту
+R10280,8,validation_R1_01.md,?,unsure,,"диссертация (n=19 взрослых, ГР); оценивалось психосоциальное и эмоциональное функционирование, проверить исходные характеристики выборки"
+R11659,9,validation_R1_01.md,-1,exclude,review,
+R1780,10,validation_R1_01.md,-1,exclude,review,
+R2662,11,validation_R1_01.md,?,unsure,,"диссертация по национальной базе Франции (вкл. смертность с медианой 30 лет); аннотация оборвана, возможны психиатрические данные"
+R9366,12,validation_R1_01.md,-3,exclude,measure,
+R6394,13,validation_R1_01.md,-3,exclude,measure,
+R5009,14,validation_R1_01.md,-6,exclude,offtopic,
+R11636,15,validation_R1_01.md,?,unsure,,"нет аннотации; автоматизированное выявление фенотипических различий при PWS (неясно, клиника/поведение или морфометрия)"
+R5371,16,validation_R1_01.md,-6,exclude,offtopic,"обучение при диабете, PWS упомянут однократно"
+R1070,17,validation_R1_01.md,-3,exclude,measure,
+R13629,18,validation_R1_01.md,-3,exclude,measure,
+R7246,19,validation_R1_01.md,-6,exclude,offtopic,"случай морбидного ожирения после ДТП, не PWS"
+R11611,20,validation_R1_01.md,-3,exclude,measure,
+R5006,21,validation_R1_01.md,-3,exclude,measure,
+R0839,22,validation_R1_01.md,-1,exclude,review,
+R12564,23,validation_R1_01.md,-3,exclude,measure,
+R10944,24,validation_R1_01.md,-3,exclude,measure,
+R2452,25,validation_R1_01.md,-4,exclude,case,
+R2682,26,validation_R1_01.md,-1,exclude,review,
+R3790,27,validation_R1_01.md,-1,exclude,review,
+R7573,28,validation_R1_01.md,?,unsure,,"n=92 (4-50 лет); TPH2, компульсивность, поведение и интернализирующие симптомы, психоз не упомянут"
+R11296,29,validation_R1_01.md,-6,exclude,offtopic,"3 случая атипичного синдрома, PWS исключён"
+R0969,30,validation_R1_01.md,?,unsure,,"n=527; GDS-CS и PROMIS, есть родительские сообщения о депрессии - проверить таблицу сопутствующих диагнозов"
+R6942,31,validation_R1_01.md,-1,exclude,review,
+R7227,32,validation_R1_01.md,-4,exclude,case,
+R0539,33,validation_R1_01.md,-3,exclude,measure,
+R1167,34,validation_R1_01.md,-3,exclude,measure,
+R1195,35,validation_R1_01.md,?,unsure,,"n=34 (12 лет и старше), CBCL и шкалы поведения, психоз не упомянут"
+R0199,36,validation_R1_01.md,-1,exclude,review,
+R12543,37,validation_R1_01.md,-1,exclude,review,
+R2970,38,validation_R1_01.md,-6,exclude,offtopic,"серия случаев MEN2B, не PWS"
+R2052,39,validation_R1_01.md,-3,exclude,measure,
+R12211,40,validation_R1_01.md,-4,exclude,case,
+R4176,41,validation_R1_01.md,-1,exclude,review,
+R5626,42,validation_R1_01.md,-3,exclude,measure,
+R8759,43,validation_R1_01.md,-1,exclude,review,
+R0405,44,validation_R1_01.md,-1,exclude,review,
+R7308,45,validation_R1_01.md,-1,exclude,review,
+R1670,46,validation_R1_01.md,-3,exclude,measure,опрос 27 опекунов о поведенческих проблемах и потребности в ABA-услугах
+R11771,47,validation_R1_01.md,-1,exclude,review,
+R8783,48,validation_R1_01.md,-2,exclude,nonempirical,
+R12459,49,validation_R1_01.md,-3,exclude,measure,
+R4733,50,validation_R1_01.md,?,unsure,,"диссертация (исслед. 1: n=40 опрошенных по мед. истории, приёму препаратов и BPM-P 6/18)"
+R6659,51,validation_R1_01.md,-1,exclude,review,
+R5859,52,validation_R1_01.md,-3,exclude,measure,
+R6006,53,validation_R1_01.md,-6,exclude,offtopic,"делеция 15q13.1-13.3 при нарушении речи, не PWS"
+R13757,54,validation_R1_01.md,-6,exclude,offtopic,"синдром Прадера (липоидная гиперплазия надпочечников), не PWS"
+R6306,55,validation_R1_01.md,-4,exclude,case,
+R11529,56,validation_R1_01.md,-2,exclude,nonempirical,
+R5850,57,validation_R1_01.md,-1,exclude,review,
+R9521,58,validation_R1_01.md,-1,exclude,review,
+R4752,59,validation_R1_01.md,-1,exclude,review,
+R3175,60,validation_R1_01.md,-1,exclude,review,
+R0003,61,validation_R1_01.md,+,include,,"n=30 (14 делеция, 16 неделеция; 3-45 лет), Prader-Willi Syndrome Mental Health Questionnaire, диагнозы и сравнение подтипов"
+R8122,62,validation_R1_01.md,-3,exclude,measure,
+R5896,63,validation_R1_01.md,-5,exclude,selected,выборка набрана по тяжёлому ковырянию кожи (фМРТ-корреляты)
+R1585,64,validation_R1_01.md,-3,exclude,measure,
+R10742,65,validation_R1_01.md,?,unsure,,"n=58 (5-18 лет), анкета родителей по клиническим и нейропсихиатрическим проблемам, психоз не упомянут"
+R12603,66,validation_R1_01.md,-3,exclude,measure,
+R1771,67,validation_R1_01.md,-1,exclude,review,
+R0833,68,validation_R1_01.md,-2,exclude,nonempirical,
+R7767,69,validation_R1_01.md,-2,exclude,nonempirical,"дупликация/маркер idic(15), не PWS"
+R5202,70,validation_R1_01.md,-3,exclude,measure,
+R7449,71,validation_R1_01.md,-6,exclude,offtopic,"оценка по шкале Прадера при нарушениях формирования пола, не PWS"
+R8680,72,validation_R1_01.md,-1,exclude,review,
+R7167,73,validation_R1_01.md,?,unsure,,"дипломное исследование (n=128, психопатология, самооценка и поведенческие методики) - проверить характеристики выборки"
+R0769,74,validation_R1_01.md,-3,exclude,measure,
+R3383,75,validation_R1_01.md,-6,exclude,offtopic,"глава о синдроме ROHHAD/NET, не PWS"
+R4075,76,validation_R1_01.md,-4,exclude,case,клиническое наблюдение (единичный случай)
+R11141,77,validation_R1_01.md,-1,exclude,review,
+R4099,78,validation_R1_01.md,-1,exclude,review,
+R5866,79,validation_R1_01.md,-3,exclude,measure,оценка исполнительных функций (BRIEF) у 25 детей и подростков
+R4984,80,validation_R1_01.md,-4,exclude,case,
+R4849,81,validation_R1_01.md,-1,exclude,review,
+R7135,82,validation_R1_01.md,-1,exclude,review,
+R3782,83,validation_R1_01.md,-3,exclude,measure,
+R5105,84,validation_R1_01.md,-3,exclude,measure,
+R7514,85,validation_R1_01.md,-3,exclude,measure,
+R8620,86,validation_R1_01.md,-1,exclude,review,
+R3044,87,validation_R1_01.md,-2,exclude,nonempirical,случай PWS-подобного синдрома (без PWS)
+R2731,88,validation_R1_01.md,-2,exclude,nonempirical,
+R0012,89,validation_R1_01.md,-1,exclude,review,
+R8825,90,validation_R1_01.md,-1,exclude,review,
+R3230,91,validation_R1_01.md,-3,exclude,measure,
+R1228,92,validation_R1_01.md,+,include,,диссертация; в главе 3 - национальный опрос опекунов с высокой распространённостью психических расстройств/коморбидности (уточнить n и психозы)
+R1852,93,validation_R1_01.md,?,unsure,,"опрос 425 пациентов в Японии (162 взрослых >=18 лет) о состоянии здоровья/сопутствующих заболеваниях, психоз не упомянут"
+R11457,94,validation_R1_01.md,-2,exclude,nonempirical,
+R4159,95,validation_R1_01.md,-4,exclude,case,"n=9 (<10), оценка просодики речи"
+R9333,96,validation_R1_01.md,?,unsure,,"n=73 детей и подростков, шкала психопатологических симптомов DSMD, психоз не упомянут"
+R3376,97,validation_R1_01.md,-4,exclude,case,
+R11911,98,validation_R1_01.md,?,unsure,,нет аннотации; статья в AJMR о поведенческих эффектах при разных генетических синдромах
+R4346,99,validation_R1_01.md,-1,exclude,review,
+R6271,100,validation_R1_01.md,-1,exclude,review,
+R9088,101,validation_R1_02.md,?,unsure,,нет аннотации; по названию - регуляция гипоталамуса и дезадаптивное/ОКР поведение при PWS
+R6159,102,validation_R1_02.md,?,unsure,,"нет аннотации; возрастное сравнение поведенческих проблем по CBCL (баллы и частота), яп."
+R2552,103,validation_R1_02.md,-7,exclude,other,протокол РКИ PRESTO без результатов (основной исход - мышечная сила)
+R5745,104,validation_R1_02.md,-3,exclude,measure,n=12; валидация дневника вспышек гнева и измерения ЧСС
+R3214,105,validation_R1_02.md,-3,exclude,measure,"анализ сервисных программ для взрослых с нарушениями нейроразвития, без данных по пациентам"
+R1377,106,validation_R1_02.md,?,unsure,,нет аннотации; ретроспективная когорта назначений препаратов у молодёжи с IDD (уточнить наличие подгруппы PWS и психиатрических диагнозов)
+R13227,107,validation_R1_02.md,-2,exclude,nonempirical,"изохромосома 15, указано отсутствие PWS (и 1 случай)"
+R7245,108,validation_R1_02.md,-1,exclude,review,
+R0938,109,validation_R1_02.md,-3,exclude,measure,
+R6148,110,validation_R1_02.md,-3,exclude,measure,
+R0975,111,validation_R1_02.md,?,unsure,,"помимо 8 доноров мозга есть живая когорта n=36 (1-45 лет, 16 дел / 20 недел); в названии психиатрические фенотипы - проверить таблицу выборки"
+R5655,112,validation_R1_02.md,?,unsure,,"нет аннотации; половые различия поведенческих симптомов при PWS, яп."
+R6463,113,validation_R1_02.md,-6,exclude,offtopic,
+R3991,114,validation_R1_02.md,-3,exclude,measure,
+R9456,115,validation_R1_02.md,-4,exclude,case,
+R11043,116,validation_R1_02.md,-1,exclude,review,
+R6426,117,validation_R1_02.md,-1,exclude,review,
+R12649,118,validation_R1_02.md,?,unsure,,"нет аннотации; клинические корреляты молекулярно-генетических дефектов при PWS, возможно сравнение подтипов"
+R6875,119,validation_R1_02.md,-4,exclude,case,
+R12343,120,validation_R1_02.md,-4,exclude,case,серия из 9 случаев (<10 человек)
+R9887,121,validation_R1_02.md,-1,exclude,review,
+R5980,122,validation_R1_02.md,-3,exclude,measure,качественное интервью 5 сотрудников по вопросам питания и автономии
+R2071,123,validation_R1_02.md,-3,exclude,measure,болезни почек и микроальбуминурия у 162 взрослых
+R5943,124,validation_R1_02.md,-1,exclude,review,
+R8681,125,validation_R1_02.md,-1,exclude,review,
+R6898,126,validation_R1_02.md,-1,exclude,review,
+R8901,127,validation_R1_02.md,-2,exclude,nonempirical,
+R9363,128,validation_R1_02.md,+,include,,"n=119, Великобритания, PAS-ADD и OPCRIT, течение психотических заболеваний по подтипам mUPD и делеция"
+R1012,129,validation_R1_02.md,-3,exclude,measure,
+R6218,130,validation_R1_02.md,-3,exclude,measure,
+R1048,131,validation_R1_02.md,-4,exclude,case,постер в Endocrine Abstracts - по названию единичный клинический случай
+R6459,132,validation_R1_02.md,-1,exclude,review,
+R5781,133,validation_R1_02.md,-4,exclude,case,серия из 3 случаев
+R13895,134,validation_R1_02.md,-6,exclude,offtopic,"эмпирические главы на здоровых испытуемых, про PWS только литературный обзор"
+R8898,135,validation_R1_02.md,-2,exclude,nonempirical,
+R4380,136,validation_R1_02.md,-3,exclude,measure,
+R4315,137,validation_R1_02.md,-4,exclude,case,2 случая бариатрической хирургии (1 с PWS)
+R8440,138,validation_R1_02.md,-7,exclude,other,описание структуры и регламента европейской базы данных PWS без клинических результатов выборки
+R7446,139,validation_R1_02.md,-1,exclude,review,
+R9958,140,validation_R1_02.md,-1,exclude,review,
+R6026,141,validation_R1_02.md,-1,exclude,review,
+R0828,142,validation_R1_02.md,-3,exclude,measure,
+R0133,143,validation_R1_02.md,?,unsure,,"n=27 взрослых (18 дел, 9 недел), Journal of Psychiatric Research; SDQ и SRS, проверить характеристики выборки на сопутствующие диагнозы"
+R11543,144,validation_R1_02.md,?,unsure,,нет аннотации; исследование взрослых с PWS
+R10420,145,validation_R1_02.md,?,unsure,,"сравнение делеции и UPD по чертам РАС и адаптивному поведению, объём выборки и наличие сведений о других диагнозах из аннотации неясны"
+R4528,146,validation_R1_02.md,-6,exclude,offtopic,"орхидометр Прадера у здоровых новорождённых, не PWS"
+R5171,147,validation_R1_02.md,-3,exclude,measure,
+R4891,148,validation_R1_02.md,-1,exclude,review,рекомендация/рецензия Faculty Opinions к чужой статье
+R0566,149,validation_R1_02.md,-3,exclude,measure,"протокол наблюдательного исследования ГР и состава тела у взрослых (результатов нет, психиатрия не заявлена)"
+R10372,150,validation_R1_02.md,-1,exclude,review,
+R3761,151,validation_R1_02.md,-3,exclude,measure,"n=8 (<10), диета и кардиометаболический риск у детей"
+R11787,152,validation_R1_02.md,-4,exclude,case,письмо в дерматологический журнал о флуоксетине при ковырянии кожи (вероятно единичный случай/малая серия)
+R5752,153,validation_R1_02.md,-3,exclude,measure,
+R4744,154,validation_R1_02.md,-2,exclude,nonempirical,
+R7576,155,validation_R1_02.md,-3,exclude,measure,
+R4868,156,validation_R1_02.md,-2,exclude,nonempirical,
+R9307,157,validation_R1_02.md,-3,exclude,measure,"n=4 (<10), только гормональный ответ на приём пищи"
+R2907,158,validation_R1_02.md,-1,exclude,review,
+R8261,159,validation_R1_02.md,-3,exclude,measure,недержание мочи у 118 детей и подростков; без психиатрических диагнозов
+R9451,160,validation_R1_02.md,?,unsure,,"нет аннотации; диссертация - популяционное исследование поведенческих и психических расстройств в Японии (по названию прямо по теме, уточнить размер выборки и диагнозы по полному тексту)"
+R0842,161,validation_R1_02.md,-3,exclude,measure,"диссертация о стрессе и психическом здоровье самих опекунов/родителей, а не пациентов с PWS"
+R9104,162,validation_R1_02.md,-3,exclude,measure,
+R11011,163,validation_R1_02.md,-4,exclude,case,описание одного клинического случая психоза (исп.)
+R6714,164,validation_R1_02.md,-6,exclude,offtopic,"9 пациентов с другими CNV, не PWS"
+R6994,165,validation_R1_02.md,-3,exclude,measure,
+R8876,166,validation_R1_02.md,-4,exclude,case,1 случай новорождённого с mUPD и маркерной хромосомой
+R1791,167,validation_R1_02.md,-4,exclude,case,"n=7 (<10), тренинг родительских навыков взаимодействия"
+R5163,168,validation_R1_02.md,?,unsure,,"нет аннотации; психолого-поведенческие симптомы у детей с PWS, яп."
+R12885,169,validation_R1_02.md,-3,exclude,measure,"эпидемиологическая распространённость самого PWS (n=17), без психиатрических исходов"
+R10827,170,validation_R1_02.md,-3,exclude,measure,
+R12711,171,validation_R1_02.md,-1,exclude,review,
+R11940,172,validation_R1_02.md,-1,exclude,review,
+R11038,173,validation_R1_02.md,-1,exclude,review,
+R2558,174,validation_R1_02.md,-1,exclude,review,глава книги о РАС при PWS с одним иллюстративным случаем
+R11255,175,validation_R1_02.md,?,unsure,,в поле аннотации только шаблон сайта журнала; обсессивно-компульсивные и дезадаптивные черты при PWS
+R9998,176,validation_R1_02.md,-4,exclude,case,в когорте ЭКО выявлено лишь 3 случая PWS (<10)
+R2777,177,validation_R1_02.md,?,unsure,,"нет аннотации; РКИ CARE-PWS (оценка гиперфагии, тревоги и дистресса) - проверить базовые характеристики выборки"
+R3119,178,validation_R1_02.md,-6,exclude,offtopic,"случай и обзор SPG6 (ген NIPA1), не PWS"
+R6702,179,validation_R1_02.md,-1,exclude,review,
+R0729,180,validation_R1_02.md,-3,exclude,measure,"когнитивно-лингвистическое исследование исполнительного контроля (Flanker/Stroop, n=15)"
+R7796,181,validation_R1_02.md,-1,exclude,review,"систематический обзор, из которого PWS прямо исключён"
+R4707,182,validation_R1_02.md,?,unsure,,"нет аннотации; сравнение соматических заболеваний и психолого-поведенческих симптомов по генотипу и возрасту, яп."
+R4058,183,validation_R1_02.md,-5,exclude,selected,"выборка отбирается по выраженной агрессии и самоповреждениям (кроме того, регистрация КИ метаболической безопасности без результатов)"
+R11663,184,validation_R1_02.md,-3,exclude,measure,
+R1326,185,validation_R1_02.md,-3,exclude,measure,фокус-группа со взрослыми сиблингами об их детском опыте
+R10701,186,validation_R1_02.md,-1,exclude,review,обзор о синдроме Вильямса - Бойрена
+R10318,187,validation_R1_02.md,-1,exclude,review,
+R0858,188,validation_R1_02.md,-1,exclude,review,
+R12317,189,validation_R1_02.md,-4,exclude,case,
+R3266,190,validation_R1_02.md,-4,exclude,case,серия из 4 случаев хирургии сколиоза
+R0629,191,validation_R1_02.md,-1,exclude,review,
+R0883,192,validation_R1_02.md,-1,exclude,review,
+R10254,193,validation_R1_02.md,-3,exclude,measure,
+R4607,194,validation_R1_02.md,-3,exclude,measure,
+R8430,195,validation_R1_02.md,-1,exclude,review,
+R13081,196,validation_R1_02.md,-1,exclude,review,
+R0409,197,validation_R1_02.md,-3,exclude,measure,
+R11458,198,validation_R1_02.md,-1,exclude,review,
+R1770,199,validation_R1_02.md,-6,exclude,offtopic,клиника атипичного диабета; PWS разово упомянут среди показаний к направлению
+R6831,200,validation_R1_02.md,-1,exclude,review,

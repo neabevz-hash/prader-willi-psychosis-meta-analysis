@@ -1,0 +1,283 @@
+{
+  "_phrase_sets": {
+    "pws_terms": [
+      "Prader-Willi",
+      "Prader Willi",
+      "Prader-Labhart-Willi",
+      "Prader Labhart Willi",
+      "Prader-Willi-Labhart",
+      "Labhart-Willi",
+      "Prader-Labhart-Willi-Fanconi"
+    ],
+    "pubmed_query": "\"Prader-Willi\"[tiab] OR \"Prader Willi\"[tiab] OR \"Prader-Labhart-Willi\"[tiab] OR \"Prader Labhart Willi\"[tiab] OR \"Prader-Willi-Labhart\"[tiab] OR \"Labhart-Willi\"[tiab] OR \"Prader-Labhart-Willi-Fanconi\"[tiab] OR \"Prader-Willi Syndrome\"[Mesh] OR prader*[tiab]",
+    "non_en": [
+      "プラダー・ウィリー",
+      "プラダーウィリー",
+      "プラダー・ウィリ",
+      "普拉德-威利",
+      "普拉德威利",
+      "小胖威利",
+      "普瑞德威利",
+      "Прадера-Вилли",
+      "Прадера–Вилли",
+      "Прадера — Вилли",
+      "프라더-윌리",
+      "프래더-윌리",
+      "프라더윌리"
+    ],
+    "core_phrases": [
+      "Prader-Willi",
+      "Prader Labhart Willi"
+    ],
+    "crossref_queries": [
+      "Prader-Willi syndrome",
+      "Prader-Willi syndrome psychosis",
+      "Prader-Willi syndrome psychiatric",
+      "Prader-Willi syndrome mental health",
+      "Prader-Willi syndrome behaviour",
+      "Prader-Willi syndrome adults"
+    ],
+    "scopus_query": "TITLE-ABS-KEY(\"Prader-Willi\" OR \"Prader Willi\" OR \"Prader-Labhart-Willi\" OR \"Labhart-Willi\")",
+    "scopus_slices": [
+      " AND PUBYEAR < 2006",
+      " AND PUBYEAR > 2005 AND PUBYEAR < 2016",
+      " AND PUBYEAR > 2015"
+    ],
+    "syntheses_cited": [
+      "10.1186/s13023-024-03026-y",
+      "10.1371/journal.pone.0072640",
+      "10.1108/amhid-08-2015-0037",
+      "10.3390/jcm11144033",
+      "10.1016/j.jpsychires.2026.09.002",
+      "10.1016/s2215-0366(18)30009-9",
+      "10.1007/s00431-015-2670-x"
+    ]
+  },
+  "pubmed": {
+    "records": 5557,
+    "meta": {
+      "queries": [
+        {
+          "query": "\"Prader-Willi\"[tiab] OR \"Prader Willi\"[tiab] OR \"Prader-Labhart-Willi\"[tiab] OR \"Prader Labhart Willi\"[tiab] OR \"Prader-Willi-Labhart\"[tiab] OR \"Labhart-Willi\"[tiab] OR \"Prader-Labhart-Willi-Fanconi\"[tiab] OR \"Prader-Willi Syndrome\"[Mesh] OR prader*[tiab]",
+          "count": 5557,
+          "warnings": null
+        }
+      ],
+      "unique_pmids": 5557
+    },
+    "searched_at_utc": "2026-12-22T09:14:42+00:00",
+    "seconds": 57.3
+  },
+  "europepmc": {
+    "records": 5025,
+    "meta": {
+      "queries": [
+        {
+          "query": "TITLE_ABS:\"Prader-Willi\" OR TITLE_ABS:\"Prader Willi\" OR TITLE_ABS:\"Prader-Labhart-Willi\" OR TITLE_ABS:\"Prader Labhart Willi\" OR TITLE_ABS:\"Prader-Willi-Labhart\" OR TITLE_ABS:\"Labhart-Willi\" OR TITLE_ABS:\"Prader-Labhart-Willi-Fanconi\"",
+          "count": 5025
+        }
+      ]
+    },
+    "searched_at_utc": "2026-12-22T09:14:37+00:00",
+    "seconds": 50.8
+  },
+  "openalex": {
+    "records": 9294,
+    "meta": {
+      "filters": [
+        {
+          "filter": "title_and_abstract.search:\"Prader-Willi\"|\"Prader Willi\"|\"Prader-Labhart-Willi\"|\"Prader Labhart Willi\"|\"Prader-Willi-Labhart\"|\"Labhart-Willi\"|\"Prader-Labhart-Willi-Fanconi\"",
+          "count": 9294
+        }
+      ]
+    },
+    "searched_at_utc": "2026-12-22T09:15:28+00:00",
+    "seconds": 104.8
+  },
+  "openalex_non_en": {
+    "records": 112,
+    "meta": {
+      "filters": [
+        {
+          "filter": "title_and_abstract.search:\"プラダー・ウィリー\"",
+          "count": 28
+        },
+        {
+          "filter": "title_and_abstract.search:\"プラダーウィリー\"",
+          "count": 7
+        },
+        {
+          "filter": "title_and_abstract.search:\"プラダー・ウィリ\"",
+          "count": 12
+        },
+        {
+          "filter": "title_and_abstract.search:\"普拉德-威利\"",
+          "count": 4
+        },
+        {
+          "filter": "title_and_abstract.search:\"普拉德威利\"",
+          "count": 4
+        },
+        {
+          "filter": "title_and_abstract.search:\"小胖威利\"",
+          "count": 7
+        },
+        {
+          "filter": "title_and_abstract.search:\"普瑞德威利\"",
+          "count": 7
+        },
+        {
+          "filter": "title_and_abstract.search:\"Прадера-Вилли\"",
+          "count": 45
+        },
+        {
+          "filter": "title_and_abstract.search:\"Прадера–Вилли\"",
+          "count": 45
+        },
+        {
+          "filter": "title_and_abstract.search:\"Прадера — Вилли\"",
+          "count": 45
+        },
+        {
+          "filter": "title_and_abstract.search:\"프라더-윌리\"",
+          "count": 0
+        },
+        {
+          "filter": "title_and_abstract.search:\"프래더-윌리\"",
+          "count": 3
+        },
+        {
+          "filter": "title_and_abstract.search:\"프라더윌리\"",
+          "count": 0
+        }
+      ]
+    },
+    "searched_at_utc": "2026-12-22T09:14:00+00:00",
+    "seconds": 13.3
+  },
+  "s2": {
+    "records": 8566,
+    "meta": {
+      "queries": [
+        {
+          "query": "\"Prader-Willi\" | \"Prader Willi\" | \"Prader-Labhart-Willi\" | \"Prader Labhart Willi\" | \"Prader-Willi-Labhart\" | \"Labhart-Willi\" | \"Prader-Labhart-Willi-Fanconi\"",
+          "count": 8566
+        }
+      ]
+    },
+    "searched_at_utc": "2026-12-22T09:42:28+00:00",
+    "seconds": 328.4
+  },
+  "crossref": {
+    "records": 3038,
+    "meta": {
+      "queries": {
+        "Prader-Willi syndrome": {
+          "scanned": 3000,
+          "kept_new": 2850
+        },
+        "Prader-Willi syndrome psychosis": {
+          "scanned": 3000,
+          "kept_new": 14
+        },
+        "Prader-Willi syndrome psychiatric": {
+          "scanned": 3000,
+          "kept_new": 20
+        },
+        "Prader-Willi syndrome mental health": {
+          "scanned": 3000,
+          "kept_new": 49
+        },
+        "Prader-Willi syndrome behaviour": {
+          "scanned": 3000,
+          "kept_new": 13
+        },
+        "Prader-Willi syndrome adults": {
+          "scanned": 3000,
+          "kept_new": 92
+        }
+      }
+    },
+    "searched_at_utc": "2026-12-22T09:16:40+00:00",
+    "seconds": 174.4
+  },
+  "datacite": {
+    "records": 763,
+    "meta": {
+      "queries": [
+        {
+          "query": "titles.title:(\"Prader-Willi\" OR \"Prader Willi\" OR \"Prader-Labhart-Willi\" OR \"Prader Labhart Willi\" OR \"Prader-Willi-Labhart\" OR \"Labhart-Willi\" OR \"Prader-Labhart-Willi-Fanconi\") OR descriptions.description:(\"Prader-Willi\" OR \"Prader Willi\" OR \"Prader-Labhart-Willi\" OR \"Prader Labhart Willi\" OR \"Prader-Willi-Labhart\" OR \"Labhart-Willi\" OR \"Prader-Labhart-Willi-Fanconi\") OR subjects.subject:(\"Prader-Willi\" OR \"Prader Willi\" OR \"Prader-Labhart-Willi\" OR \"Prader Labhart Willi\" OR \"Prader-Willi-Labhart\" OR \"Labhart-Willi\" OR \"Prader-Labhart-Willi-Fanconi\")",
+          "total": 763
+        }
+      ]
+    },
+    "searched_at_utc": "2026-12-22T09:14:01+00:00",
+    "seconds": 13.9
+  },
+  "openaire": {
+    "records": 8252,
+    "meta": {
+      "type": "publication",
+      "queries": {
+        "\"Prader-Willi\" OR \"Prader Labhart Willi\"": {
+          "numFound": 8252,
+          "retrieved": 8272
+        }
+      }
+    },
+    "searched_at_utc": "2026-12-22T09:15:57+00:00",
+    "seconds": 130.7
+  },
+  "core": {
+    "records": 6203,
+    "meta": {
+      "queries": {
+        "title:\"Prader-Willi\" OR abstract:\"Prader-Willi\"": {
+          "totalHits": 7906,
+          "scanned": 7906,
+          "dropped_phrase_not_in_title_or_abstract": 1703
+        },
+        "title:\"Prader Labhart Willi\" OR abstract:\"Prader Labhart Willi\"": {
+          "totalHits": 115,
+          "scanned": 100,
+          "dropped_phrase_not_in_title_or_abstract": 100
+        }
+      },
+      "authenticated": true
+    },
+    "searched_at_utc": "2026-12-22T09:35:36+00:00",
+    "seconds": 1308.9
+  },
+  "scopus": {
+    "records": 7703,
+    "meta": {
+      "query": "TITLE-ABS-KEY(\"Prader-Willi\" OR \"Prader Willi\" OR \"Prader-Labhart-Willi\" OR \"Labhart-Willi\")",
+      "slices": {
+        "TITLE-ABS-KEY(\"Prader-Willi\" OR \"Prader Willi\" OR \"Prader-Labhart-Willi\" OR \"Labhart-Willi\") AND PUBYEAR < 2006": 2509,
+        "TITLE-ABS-KEY(\"Prader-Willi\" OR \"Prader Willi\" OR \"Prader-Labhart-Willi\" OR \"Labhart-Willi\") AND PUBYEAR > 2005 AND PUBYEAR < 2016": 2274,
+        "TITLE-ABS-KEY(\"Prader-Willi\" OR \"Prader Willi\" OR \"Prader-Labhart-Willi\" OR \"Labhart-Willi\") AND PUBYEAR > 2015": 2920
+      }
+    },
+    "searched_at_utc": "2026-12-22T09:20:41+00:00",
+    "seconds": 414.2
+  },
+  "citations": {
+    "records": 231,
+    "meta": {
+      "referenced_works_per_synthesis": {
+        "10.1186/s13023-024-03026-y": 63,
+        "10.1371/journal.pone.0072640": 46,
+        "10.1108/amhid-08-2015-0037": 33,
+        "10.3390/jcm11144033": 67,
+        "10.1016/j.jpsychires.2026.09.002": 96,
+        "10.1016/s2215-0366(18)30009-9": 81,
+        "10.1007/s00431-015-2670-x": 59
+      },
+      "unique_references": 352,
+      "kept_pws": 231,
+      "dropped_no_pws_term": 119
+    },
+    "searched_at_utc": "2026-12-22T09:13:59+00:00",
+    "seconds": 11.7
+  }
+}

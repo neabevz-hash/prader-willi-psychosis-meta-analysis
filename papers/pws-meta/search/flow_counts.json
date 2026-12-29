@@ -1,0 +1,28 @@
+{
+ "records_per_source": {
+  "pubmed": 5557,
+  "europepmc": 5025,
+  "openalex": 9294,
+  "openalex_non_en": 112,
+  "s2": 8566,
+  "scopus": 7703,
+  "crossref": 3038,
+  "citations": 231,
+  "datacite": 763,
+  "openaire": 8252,
+  "core": 6203,
+  "wos": 7562
+ },
+ "records_total": 62306,
+ "duplicates_removed": 45798,
+ "auto_removed_non_study_records": 170,
+ "removed_outside_concept_b": 11154,
+ "unique_records": 16508,
+ "records_to_screen": 5184,
+ "disagreements": 293,
+ "kappa": 0.809,
+ "kept_by_a_model": 1083,
+ "to_full_text": 1084,
+ "screened_again_with_abstract": 52,
+ "wos_double_exclusions": 571
+}

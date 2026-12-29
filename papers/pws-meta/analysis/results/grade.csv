@@ -1,0 +1,8 @@
+outcome,k,n,estimate,risk_of_bias,inconsistency,imprecision,indirectness,publication_bias,certainty
+"L2 lifetime, deletion",12,744,9.2% (5.7-14.7),serious (70% of participants),serious (PI 2.4-29.5%),not serious,serious (58%),not detected,very low
+"L2 lifetime, mUPD",12,474,24.8% (13.2-41.8),serious (70% of participants),very serious (PI 2.9-78.7%),serious,serious (64%),not detected,very low
+"L2 lifetime, all people with PWS",15,1818,10.5% (6.4-16.7),serious (75% of participants),serious (PI 1.7-44.9%),not serious,serious (70%),not detected,very low
+"L2 lifetime, deletion, adults",6,269,13.4% (9.8-18.0),not serious (39% of participants),not serious (PI 9.8-18.0%),not serious,not serious (13%),not assessed (k < 10),moderate
+"L2 lifetime, mUPD, adults",6,142,46.3% (34.5-58.6),not serious (29% of participants),serious (PI 26.3-67.6%),serious,not serious (20%),not assessed (k < 10),low
+"Odds ratio, mUPD vs deletion",12,1218,4.0 (1.8-9.2),serious (70% of participants),serious (PI 0.42-38.4),serious,serious (61%),not detected,very low
+"Odds ratio, mUPD vs deletion, adults",6,411,6.4 (3.9-10.7),not serious (36% of participants),not serious (PI 3.87-10.7),not serious,not serious (16%),not assessed (k < 10),moderate

@@ -1,0 +1,3 @@
+﻿rec_id,k,file,code,decision,reason,note,ai_code
+W1439,,,-7,not_eligible,E6_duplicate,"та же выборка, что R9363 (Soni 2007), в тезисе только история психических болезней; согласие автора в чате 2026-12-29",+
+W1810,,,-6,not_eligible,no_extractable_counts,"чисел нет, результаты вышли в R10790 (Boer 2002); согласие автора в чате 2026-12-29",?

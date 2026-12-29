@@ -1,0 +1,5 @@
+[
+  {"job_id": "R2526", "study_id": "PILOT1", "main": "R2526", "attached": [], "links": [], "samples": "adults with PWS of the Rotterdam centre whose medical files were reviewed (the literature review in the same article is not a sample)"},
+  {"job_id": "R1569", "study_id": "PILOT2", "main": "R1569", "attached": [], "links": [], "samples": "the people with PWS described by carers in the online survey"},
+  {"job_id": "R4487", "study_id": "PILOT3", "main": "R4487", "attached": [], "links": [], "samples": "the people with PWS in residential care whose diagnoses are reported"}
+]

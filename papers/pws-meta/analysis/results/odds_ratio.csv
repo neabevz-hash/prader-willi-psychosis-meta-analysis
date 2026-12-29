@@ -1,0 +1,3 @@
+"analysis","k","k_informative","OR","lo","hi","pi_lo","pi_hi","tau2","p"
+"L2 lifetime, mUPD vs deletion",12,12,4.03,1.77,9.17,0.42,38.39,1.147,0.000903
+"L1, mUPD vs deletion",8,8,1.77,0.81,3.84,0.33,9.43,0.573,0.15

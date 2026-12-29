@@ -1,0 +1,47 @@
+{
+  "records": 4511,
+  "double_excluded": 3582,
+  "kept": 929,
+  "passes": {
+    "sonnet_kept": 785,
+    "deepseek_kept": 825,
+    "disagreements": 248,
+    "kappa": 0.813
+  },
+  "missed_in_sample": {
+    "n": 150,
+    "full_text_for_R1": 1,
+    "clear_include": 0,
+    "rec_ids": [
+      "R1377"
+    ],
+    "share": 0.0067,
+    "ci95": [
+      0.0002,
+      0.0366
+    ],
+    "projected_records": [
+      24,
+      1,
+      131
+    ]
+  },
+  "rule_vs_R1_weighted": {
+    "sensitivity": [
+      0.959,
+      0.862,
+      1.0
+    ],
+    "specificity": [
+      0.905,
+      0.876,
+      0.936
+    ],
+    "kappa": [
+      0.689,
+      0.555,
+      0.803
+    ]
+  },
+  "escalation_to_third_model": false
+}

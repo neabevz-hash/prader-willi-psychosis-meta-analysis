@@ -1,0 +1,6 @@
+﻿sample,target,field,ai_value,r1_value
+ST035-1,new,*,,"subtype=all; age_group=all (16-51 years); sex=all; level=L2; method=interview; time_frame=lifetime; author_label=current or past psychotic illness; cases=5; n=23; derived=yes; derivation=cases 1, 5, 10, 13, 14; primary_for_authors=no; location=Table 1 (PDF)"
+ST035-1,new,*,,subtype=del; age_group=all (16-51 years); sex=all; level=L2; method=interview; time_frame=lifetime; author_label=current or past psychotic illness; cases=2; n=10; derived=yes; derivation=cases 5 and 13 of the ten with a deletion; primary_for_authors=no; location=Table 1 (PDF)
+ST035-1,new,*,,subtype=mupd; age_group=all (16-51 years); sex=all; level=L2; method=interview; time_frame=lifetime; author_label=current or past psychotic illness; cases=1; n=1; derived=yes; derivation=case 1; primary_for_authors=no; location=Table 1 (PDF)
+ST036-1,sample,age_min,NR,16
+ST036-1,sample,age_max,NR,51

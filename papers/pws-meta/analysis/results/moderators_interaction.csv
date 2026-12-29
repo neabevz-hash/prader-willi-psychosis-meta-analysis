@@ -1,0 +1,5 @@
+"term","OR","lo","hi","p_interaction","variance"
+"mUPD versus deletion, interview or clinical diagnosis",7.42,4.53,12.16,0.00098,"sample_id 0.087"
+"mUPD versus deletion, case records or caregivers' reports",1.48,0.82,2.65,0.00098,"sample_id 0.087"
+"ratio of the two odds ratios",5.02,2.35,10.71,0.00098,"sample_id 0.087"
+"age, per 10 years",3.05,1.88,4.94,0.00098,"sample_id 0.087"

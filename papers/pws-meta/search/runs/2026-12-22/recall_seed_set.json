@@ -1,0 +1,151 @@
+{
+  "run": "2026-12-22",
+  "seed_studies": 16,
+  "in_screening_list": 16,
+  "studies": [
+    {
+      "study": "Clarke et al.",
+      "year": "1998",
+      "doi": "10.1046/j.1365-2788.1998.4260451.x",
+      "found": true,
+      "rec_id": "R11675",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire;core",
+      "to_screen": true
+    },
+    {
+      "study": "Beardsmore et al.",
+      "year": "1998",
+      "doi": "10.1046/j.1365-2788.1998.4260463.x",
+      "found": true,
+      "rec_id": "R11652",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire;core",
+      "to_screen": true
+    },
+    {
+      "study": "Boer et al.",
+      "year": "2002",
+      "doi": "10.1016/s0140-6736(02)07340-3",
+      "found": true,
+      "rec_id": "R10790",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire",
+      "to_screen": true
+    },
+    {
+      "study": "Vogels et al.",
+      "year": "2003",
+      "doi": "10.1136/jmg.40.1.72",
+      "found": true,
+      "rec_id": "R10724",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire",
+      "to_screen": true
+    },
+    {
+      "study": "Verhoeven et al.",
+      "year": "2003",
+      "doi": "10.1136/jmg.40.10.e112",
+      "found": true,
+      "rec_id": "R10719",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire;core",
+      "to_screen": true
+    },
+    {
+      "study": "Vogels et al.",
+      "year": "2004",
+      "doi": "10.1002/ajmg.a.30004",
+      "found": true,
+      "rec_id": "R10428",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;citations;openaire;core",
+      "to_screen": true
+    },
+    {
+      "study": "Soni et al.",
+      "year": "2007",
+      "doi": "10.1111/j.1365-2788.2006.00895.x",
+      "found": true,
+      "rec_id": "R9363",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire;core",
+      "to_screen": true
+    },
+    {
+      "study": "Soni et al.",
+      "year": "2008",
+      "doi": "10.1017/s0033291707002504",
+      "found": true,
+      "rec_id": "R8980",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire;core",
+      "to_screen": true
+    },
+    {
+      "study": "Sinnema et al.",
+      "year": "2011",
+      "doi": "10.1016/j.ridd.2011.02.027",
+      "found": true,
+      "rec_id": "R7823",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire;core",
+      "to_screen": true
+    },
+    {
+      "study": "Larson et al.",
+      "year": "2014",
+      "doi": "10.1017/s0033291713002961",
+      "found": true,
+      "rec_id": "R6398",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire",
+      "to_screen": true
+    },
+    {
+      "study": "Lo et al.",
+      "year": "2015",
+      "doi": "10.1002/ajmg.a.36998",
+      "found": true,
+      "rec_id": "R5934",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire",
+      "to_screen": true
+    },
+    {
+      "study": "Shriki-Tal et al.",
+      "year": "2017",
+      "doi": "10.1016/j.eurpsy.2017.03.007",
+      "found": true,
+      "rec_id": "R5079",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire",
+      "to_screen": true
+    },
+    {
+      "study": "Manzardo et al.",
+      "year": "2018",
+      "doi": "10.1111/cge.13142",
+      "found": true,
+      "rec_id": "R4487",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire;core",
+      "to_screen": true
+    },
+    {
+      "study": "Thuilleaux et al.",
+      "year": "2018",
+      "doi": "10.1002/ajmg.a.38525",
+      "found": true,
+      "rec_id": "R4634",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire;core",
+      "to_screen": true
+    },
+    {
+      "study": "Feighan et al.",
+      "year": "2020",
+      "doi": "10.1111/jir.12707",
+      "found": true,
+      "rec_id": "R3351",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;crossref;citations;openaire",
+      "to_screen": true
+    },
+    {
+      "study": "Rosenberg et al.",
+      "year": "2022",
+      "doi": "10.3390/jcm11144033",
+      "found": true,
+      "rec_id": "R2526",
+      "sources": "pubmed;europepmc;openalex;s2;scopus;citations;openaire",
+      "to_screen": true
+    }
+  ]
+}

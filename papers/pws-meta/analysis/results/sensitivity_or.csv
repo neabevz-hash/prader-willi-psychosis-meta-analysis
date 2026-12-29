@@ -1,0 +1,22 @@
+"analysis","k","k_informative","OR","lo","hi","pi_lo","pi_hi","tau2","p"
+"Main analysis",12,12,4.03,1.77,9.17,0.42,38.39,1.147,0.000903
+"S2 interview or clinical diagnosis only",8,8,7.87,3.98,15.54,2.85,21.73,0.148,2.87e-09
+"S2b caregivers' reports of a diagnosis only",4,4,1.29,0.72,2.33,0.72,2.33,0,0.388
+"S3 genetically confirmed samples only",8,8,6.29,2.34,16.91,0.64,61.98,1.108,0.000269
+"S4 mUPD only, no mixed non-deletion groups",9,9,4.19,1.46,12.02,0.4,44.43,1.162,0.00768
+"S5 adult samples only",6,6,6.42,3.87,10.67,3.87,10.67,0,6.86e-13
+"S5b samples with all participants aged 18 or older",4,4,5.45,2.74,10.87,2.28,13.05,0.074,1.44e-06
+"S6 census, consecutive or population sampling (JBI 2 = yes)",6,6,8.44,2.97,24,1.44,49.59,0.532,6.29e-05
+"S7 smaller sample of possibly overlapping pairs left out",9,9,3.85,1.32,11.25,0.25,60.22,1.669,0.0138
+"S7 other report of the same study (4 pairs)",12,12,4.19,1.62,10.86,0.32,54.77,1.483,0.00317
+"S8 current-only estimates added",13,13,4.33,2.1,8.9,0.57,32.91,0.936,6.84e-05
+"S9 published in journals only",12,12,4.03,1.77,9.17,0.42,38.39,1.147,0.000903
+"S12 'history of psychosis' without criteria counted as L2",15,15,3.64,1.85,7.18,0.54,24.73,0.835,0.000191
+"S13 S09 with subtypes as in its text",12,12,4.26,1.93,9.43,0.5,36.33,1.031,0.000347
+"S14 S21 with five people not examined",12,12,3.99,1.77,9.01,0.43,36.97,1.118,0.000871
+"S15 S25 restricted to people older than 13",12,12,4.1,1.74,9.66,0.38,43.94,1.273,0.00123
+"S16 with counts quoted in a systematic review (1 cohort)",13,13,3.87,1.84,8.1,0.5,29.97,0.949,0.000341
+"S17 registry with unverified diagnoses left out",11,11,4.65,1.84,11.75,0.41,52.56,1.307,0.00117
+"S18 S32 with cases that appeared during follow-up",12,12,4.01,1.77,9.09,0.43,37.64,1.131,0.000886
+"S10 inverse variance, REML, Hartung-Knapp",12,12,3.56,1.53,8.3,0.46,27.33,0.71,0.00701
+"S10 random study effects, all studies (UM.RS)",12,12,3.65,1.68,7.93,0.42,31.98,1.07,0.00108

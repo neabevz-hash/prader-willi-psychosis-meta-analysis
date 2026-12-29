@@ -1,0 +1,8 @@
+{
+  "file": "2026-12-25-citations_sonnet.jsonl",
+  "sha256": "f1571bfc3f1db9403edc1e19a4559524fe1ff7e59ff82a6fe80bb01f2ffd1636",
+  "records": 10,
+  "written_at_utc": "2026-12-25T05:01:05+00:00",
+  "model": "claude-sonnet-5-5",
+  "system_prompt_sha": "324fec556b3f03e9"
+}

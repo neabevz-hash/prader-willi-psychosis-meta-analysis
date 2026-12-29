@@ -1,0 +1,13 @@
+"set","moderator","k","term","OR","lo","hi","p"
+"L2, all people with PWS","clinical",15,"clinical",1.65,0.58,4.72,0.348
+"L2, all people with PWS","registry",15,"registry",0.46,0.17,1.28,0.137
+"L2, all people with PWS","genetic",15,"genetic",0.96,0.31,3,0.942
+"L2, all people with PWS","europe",15,"europe",0.95,0.31,2.95,0.929
+"L2, all people with PWS","year10",15,"year10",0.74,0.41,1.35,0.326
+"L2, all people with PWS","male10",13,"male10",0.61,0.27,1.4,0.244
+"L2, all people with PWS","gh10",5,"fewer than 10 samples or no contrast",,,,
+"L2, all people with PWS","jbi2",15,"jbi2",1.58,0.56,4.43,0.386
+"L2, all people with PWS","jbi6",15,"jbi6",3,1.25,7.21,0.0143
+"L2, all people with PWS","jbi9",15,"jbi9",1.13,0.39,3.28,0.819
+"L2, all people with PWS","published",15,"published",7.17,0.46,112.78,0.161
+"L2, all people with PWS","adult",15,"adult",3.96,1.94,8.07,0.000153
